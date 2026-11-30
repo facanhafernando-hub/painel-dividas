@@ -19,7 +19,7 @@ print("certificados:", cert)
 # também as linhas que citam o CNPJ do devedor (outras emissões da GTF que não negociam)
 for n, rows in tabs.items():
     for r in rows:
-        if "85070068000108" in "".join(ch for ch in " ".join(r.values()) if ch.isdigit()):
+        if "85070068000108" in "".join(ch for ch in " ".join(v for v in r.values() if isinstance(v, str)) if ch.isdigit()):
             cert.setdefault(r.get("Codigo_Identificacao_Certificado"), "?")
 print("certificados (com CNPJ):", cert)
 for n, rows in tabs.items():
@@ -31,6 +31,6 @@ for n, rows in tabs.items():
     print(f"\n===== {n}: {len(sel)} linhas; competências {datas[0]}..{datas[-1]}")
     for r in sel:
         if (r.get("Data_Referencia") or r.get("Data_Competencia") or "") in ult or "_classe_" not in n and len(sel) < 60:
-            r2 = {k: v for k, v in r.items() if v not in ("", None)}
+            r2 = {k: v for k, v in r.items() if k and v not in ("", None)}
             r2["_cod"] = cert.get(r.get("Codigo_Identificacao_Certificado"))
             print(json.dumps(r2, ensure_ascii=False)[:1500])
