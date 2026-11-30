@@ -11,10 +11,10 @@
   "yield_faltando": 1,
   "fora_da_curva_emissor": 6,
   "na_securitizadora": 21,
-  "sem_nome_curto": 8
+  "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5274,
+  "itens": 5275,
   "com_negocio_30d": 3354,
   "com_pct_par": 1909,
   "com_yield": 1857,
@@ -496,7 +496,7 @@
    {
     "c": "21D0457416",
     "t": "CRI",
-    "emp": "ABIOYE EMPREENDIMENTOS E PARTICIPACOES S.A",
+    "emp": "Abioye",
     "k": "ABIOYE EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 11601948.32
@@ -592,7 +592,7 @@
    {
     "c": "21G0759091",
     "t": "CRI",
-    "emp": "BFABBRIANI INCORPORADORA LTDA",
+    "emp": "BFabbriani",
     "k": "BFABBRIANI INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 2506966.83
@@ -1032,7 +1032,7 @@
    {
     "c": "22E1314511",
     "t": "CRI",
-    "emp": "PLAENGE EMPREENDIMENTOS LTDA",
+    "emp": "Plaenge Empreendimentos",
     "k": "PLAENGE EMPREENDIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9653162.95
@@ -1456,7 +1456,7 @@
    {
     "c": "22J0311263",
     "t": "CRI",
-    "emp": "INDIANOPOLIS EMPREENDIMENTOS IMOBILIARIOS SPE LTDA.",
+    "emp": "Indianópolis Empreendimentos Imobiliários",
     "k": "INDIANOPOLIS EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 47778798.16
@@ -1880,7 +1880,7 @@
    {
     "c": "23C1668294",
     "t": "CRI",
-    "emp": "MTR ESSENCIA BRASILEIRA EMPREENDIMENTOS SPE LTDA",
+    "emp": "MTR Essência Brasileira",
     "k": "MTR ESSENCIA BRASILEIRA EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 95573596.81
@@ -2248,7 +2248,7 @@
    {
     "c": "23H1487992",
     "t": "CRI",
-    "emp": "VILLA ART INDAIA EMPREENDIMENTO SPE LTDA",
+    "emp": "Villa Art Indaiá",
     "k": "VILLA ART INDAIA EMPREENDIMENTO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 13140138.75
@@ -3368,7 +3368,7 @@
    {
     "c": "24E2213960",
     "t": "CRI",
-    "emp": "MAISON VISCONDE EMPREENDIMENTOS SPE LTDA",
+    "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 2736196.57
@@ -3392,7 +3392,7 @@
    {
     "c": "24E2256646",
     "t": "CRI",
-    "emp": "MAISON VISCONDE EMPREENDIMENTOS SPE LTDA",
+    "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9265471.26
@@ -3400,7 +3400,7 @@
    {
     "c": "24E2256761",
     "t": "CRI",
-    "emp": "MAISON VISCONDE EMPREENDIMENTOS SPE LTDA",
+    "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 3015579.36
@@ -3408,7 +3408,7 @@
    {
     "c": "24E2261281",
     "t": "CRI",
-    "emp": "MAISON VISCONDE EMPREENDIMENTOS SPE LTDA",
+    "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1431124.9
@@ -3416,7 +3416,7 @@
    {
     "c": "24E2262952",
     "t": "CRI",
-    "emp": "MAISON VISCONDE EMPREENDIMENTOS SPE LTDA",
+    "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 469717.91
@@ -4328,7 +4328,7 @@
    {
     "c": "24K3051531",
     "t": "CRI",
-    "emp": "SPE CASAS FAICALVILLE INCORPORADORA LTDA",
+    "emp": "Casas Faiçalville",
     "k": "SPE CASAS FAICALVILLE INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 358067.8
@@ -12577,15 +12577,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "ABIOYE EMPREENDIMENTOS E PARTICIPACOES",
-   "BFABBRIANI INCORPORADORA",
-   "INDIANOPOLIS EMPREENDIMENTOS IMOBILIARIOS SPE",
-   "MAISON VISCONDE EMPREENDIMENTOS SPE",
-   "MTR ESSENCIA BRASILEIRA EMPREENDIMENTOS SPE",
-   "PLAENGE EMPREENDIMENTOS",
-   "SPE CASAS FAICALVILLE INCORPORADORA",
-   "VILLA ART INDAIA EMPREENDIMENTO SPE"
-  ]
+  "sem_nome_curto": []
  }
 }
