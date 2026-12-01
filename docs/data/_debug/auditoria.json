@@ -10,7 +10,7 @@
   "yield_faltando": 1,
   "fora_da_curva_emissor": 7,
   "na_securitizadora": 21,
-  "sem_nome_curto": 7
+  "sem_nome_curto": 5
  },
  "cobertura": {
   "itens": 5290,
@@ -3871,7 +3871,7 @@
    {
     "c": "24H2012907",
     "t": "CRI",
-    "emp": "CITY INCORPORADORA LTDA",
+    "emp": "City Incorporadora",
     "k": "CITY INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 35747.5
@@ -4007,8 +4007,8 @@
    {
     "c": "24I1715165",
     "t": "CRI",
-    "emp": "RESIDENCIAL LUIZ MENDES EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
-    "k": "RESIDENCIAL LUIZ MENDES EMPREENDIMENTOS IMOBILIARIOS SPE",
+    "emp": "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    "k": "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 25764.22
    },
@@ -5391,8 +5391,8 @@
    {
     "c": "25E7662079",
     "t": "CRI",
-    "emp": "ITAMINAS COMERCIO DE MINERIOS SA",
-    "k": "ITAMINAS COMERCIO DE MINERIOS",
+    "emp": "Vert Companhia Securitizadora",
+    "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 784387.73
    },
@@ -5839,8 +5839,8 @@
    {
     "c": "25H5089180",
     "t": "CRI",
-    "emp": "Realiza Construtora",
-    "k": "REALIZA CONSTRUTORA",
+    "emp": "Habitasec Securitizadora",
+    "k": "HABITASEC SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 5000075.09
    },
@@ -5975,8 +5975,8 @@
    {
     "c": "25I3974985",
     "t": "CRI",
-    "emp": "Longitude Jaguariúna CVA 1",
-    "k": "LONGITUDE JAGUARIUNA CVA 1 EMPREENDIMENTOS IMOBILIARIOS SPE",
+    "emp": "Longitude Incorporação & Urbanismo",
+    "k": "LONGITUDE INCORPORACAO URBANISMO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 5615168.69
    },
@@ -6383,7 +6383,7 @@
    {
     "c": "25K2729143",
     "t": "CRI",
-    "emp": "POLLO ENGENHARIA E EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    "emp": "Pollo Engenharia",
     "k": "POLLO ENGENHARIA E EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 36092.78
@@ -6783,7 +6783,7 @@
    {
     "c": "25L2624927",
     "t": "CRI",
-    "emp": "BAUTEN MIRAMAR LTDA",
+    "emp": "Bauten Miramar",
     "k": "BAUTEN MIRAMAR",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 15807.85
@@ -7031,8 +7031,8 @@
    {
     "c": "26A4645254",
     "t": "CRI",
-    "emp": "RPMEL Cam das Árvores",
-    "k": "RPMEL CAM DAS ARVORES SPE",
+    "emp": "Exes Securitizadora",
+    "k": "EXES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 500701.85
    },
@@ -7431,8 +7431,8 @@
    {
     "c": "26D4571142",
     "t": "CRI",
-    "emp": "Habitasec Securitizadora",
-    "k": "HABITASEC SECURITIZADORA",
+    "emp": "ECON HOLDING S/A.",
+    "k": "ECON HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 40635.96
    },
@@ -7495,8 +7495,8 @@
    {
     "c": "26D6575149",
     "t": "CRI",
-    "emp": "Melnick",
-    "k": "MELNICK DESENVOLVIMENTO IMOBILIARIO",
+    "emp": "Vert Companhia Securitizadora",
+    "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 92337.57
    },
@@ -7703,8 +7703,8 @@
    {
     "c": "26E4887119",
     "t": "CRI",
-    "emp": "Habitasec Securitizadora",
-    "k": "HABITASEC SECURITIZADORA",
+    "emp": "Prima Empreendimentos Inovadores",
+    "k": "PRIMA EMPREENDIMENTOS INOVADORES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1216533.75
    },
@@ -7775,8 +7775,8 @@
    {
     "c": "26F3802891",
     "t": "CRI",
-    "emp": "BTG Pactual Renda Metropolitana FII",
-    "k": "BTG PACTUAL RENDA METROPOLITANA FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
+    "emp": "Vert Companhia Securitizadora",
+    "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 541367.83
    },
@@ -7807,8 +7807,8 @@
    {
     "c": "26F4012917",
     "t": "CRI",
-    "emp": "GNS Construtora",
-    "k": "GNS CONSTRUTORA E INCORPORADORA",
+    "emp": "CIDADE JARDIM SPE EMPREENDIMENTO IMOBILIARIO LTDA",
+    "k": "CIDADE JARDIM SPE EMPREENDIMENTO IMOBILIARIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 16000535.88
    },
@@ -8095,8 +8095,8 @@
    {
     "c": "26H5582329",
     "t": "CRI",
-    "emp": "Log CP",
-    "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
+    "emp": "Vert Companhia Securitizadora",
+    "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1915337.52
    },
@@ -9015,7 +9015,7 @@
    {
     "c": "CRA02200DKY",
     "t": "CRA",
-    "emp": "BELAGRICOLA COMERCIO E REPRESENTACOES DE PRODUTOS AGRICOLAS S.A.",
+    "emp": "Belagrícola",
     "k": "BELAGRICOLA COMERCIO E REPRESENTACOES DE PRODUTOS AGRICOLAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 15195193.68
@@ -10135,7 +10135,7 @@
    {
     "c": "CRA02400ACD",
     "t": "CRA",
-    "emp": "GRANJA ECONOMICA AVICOLA LTDA",
+    "emp": "Granja Econômica Avícola",
     "k": "GRANJA ECONOMICA AVICOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 13423.59
@@ -11159,32 +11159,32 @@
    {
     "c": "CRA02500B9L",
     "t": "CRA",
-    "emp": "Griffood",
-    "k": "GRIFFOOD BRASIL ALIMENTOS",
+    "emp": "Minerva",
+    "k": "MINERVA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 636998.27
    },
    {
     "c": "CRA02500B9M",
     "t": "CRA",
-    "emp": "Griffood",
-    "k": "GRIFFOOD BRASIL ALIMENTOS",
+    "emp": "Minerva",
+    "k": "MINERVA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 7780.61
    },
    {
     "c": "CRA02500B9N",
     "t": "CRA",
-    "emp": "Griffood",
-    "k": "GRIFFOOD BRASIL ALIMENTOS",
+    "emp": "Minerva",
+    "k": "MINERVA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 186891.23
    },
    {
     "c": "CRA02500B9O",
     "t": "CRA",
-    "emp": "Griffood",
-    "k": "GRIFFOOD BRASIL ALIMENTOS",
+    "emp": "Minerva",
+    "k": "MINERVA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 57286.36
    },
@@ -11879,8 +11879,8 @@
    {
     "c": "MEHO01DV30",
     "t": "CRI",
-    "emp": "Habitasec Securitizadora",
-    "k": "HABITASEC SECURITIZADORA",
+    "emp": "MHOUSESPE4 EMPREENDIMENTOS LTDA",
+    "k": "MHOUSESPE4 EMPREENDIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 11001704.68
    },
@@ -11895,8 +11895,8 @@
    {
     "c": "MVEI01IV29",
     "t": "CRI",
-    "emp": "Habitasec Securitizadora",
-    "k": "HABITASEC SECURITIZADORA",
+    "emp": "MSB BARCELONA EMPREENDIMENTOS IMOBILIARIOS LTDA",
+    "k": "MSB BARCELONA EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 3812185.71
    },
@@ -12592,12 +12592,12 @@
     "n": 27
    },
    {
-    "k": "TRAVESSIA SECURITIZADORA",
-    "n": 17
+    "k": "VERT SECURITIZADORA",
+    "n": 18
    },
    {
-    "k": "VERT SECURITIZADORA",
-    "n": 14
+    "k": "TRAVESSIA SECURITIZADORA",
+    "n": 17
    },
    {
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
@@ -12612,10 +12612,6 @@
     "n": 10
    },
    {
-    "k": "HABITASEC SECURITIZADORA",
-    "n": 5
-   },
-   {
     "k": "B SEC DE SECURITIZACAO",
     "n": 3
    },
@@ -12624,11 +12620,11 @@
     "n": 3
    },
    {
-    "k": "REIT SECURITIZADORA",
-    "n": 2
+    "k": "EXES SECURITIZADORA",
+    "n": 3
    },
    {
-    "k": "EXES SECURITIZADORA",
+    "k": "REIT SECURITIZADORA",
     "n": 2
    },
    {
@@ -12637,6 +12633,10 @@
    },
    {
     "k": "BSI CAPITAL SECURITIZADORA",
+    "n": 1
+   },
+   {
+    "k": "HABITASEC SECURITIZADORA",
     "n": 1
    },
    {
@@ -12653,13 +12653,11 @@
    }
   ],
   "sem_nome_curto": [
-   "BAUTEN MIRAMAR",
-   "BELAGRICOLA COMERCIO E REPRESENTACOES DE PRODUTOS AGRICOLAS",
-   "CITY INCORPORADORA",
-   "GRANJA ECONOMICA AVICOLA",
-   "ITAMINAS COMERCIO DE MINERIOS",
-   "POLLO ENGENHARIA E EMPREENDIMENTO IMOBILIARIO SPE",
-   "RESIDENCIAL LUIZ MENDES EMPREENDIMENTOS IMOBILIARIOS SPE"
+   "CIDADE JARDIM SPE EMPREENDIMENTO IMOBILIARIO",
+   "ECON HOLDING",
+   "MHOUSESPE4 EMPREENDIMENTOS",
+   "MSB BARCELONA EMPREENDIMENTOS IMOBILIARIOS",
+   "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE"
   ]
  }
 }
