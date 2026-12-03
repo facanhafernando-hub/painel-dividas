@@ -10,7 +10,7 @@
   "yield_faltando": 1,
   "fora_da_curva_emissor": 9,
   "na_securitizadora": 21,
-  "sem_nome_curto": 1
+  "sem_nome_curto": 0
  },
  "cobertura": {
   "itens": 5274,
@@ -12276,8 +12276,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "REVITA ENGENHARIA"
-  ]
+  "sem_nome_curto": []
  }
 }
