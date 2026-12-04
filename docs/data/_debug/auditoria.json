@@ -11,16 +11,16 @@
   "yield_faltando": 1,
   "fora_da_curva_emissor": 8,
   "na_securitizadora": 22,
-  "sem_nome_curto": 9
+  "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5299,
+  "itens": 5301,
   "com_negocio_30d": 3372,
   "com_pct_par": 1941,
   "com_yield": 1882,
   "garantia_lida": 165,
   "com_evento": {
-   "re": 37,
+   "re": 38,
    "rp": 35,
    "rj": 25,
    "va": 3,
@@ -2832,7 +2832,7 @@
    {
     "c": "24B0013201",
     "t": "CRI",
-    "emp": "SOMA",
+    "emp": "Grupo Soma",
     "k": "SOMA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 38535.65
@@ -3744,7 +3744,7 @@
    {
     "c": "24H0022052",
     "t": "CRI",
-    "emp": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
+    "emp": "Plano&Plano Desenvolvimento Imobiliário S.A.",
     "k": "PLANO PLANO DESENVOLVIMENTO IMOBILIARIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 166124.08
@@ -4096,7 +4096,7 @@
    {
     "c": "24J4614457",
     "t": "CRI",
-    "emp": "JABOH EDIFICIO RESIDENCIAL SPE LTDA",
+    "emp": "Jaboh Edifício Residencial",
     "k": "JABOH EDIFICIO RESIDENCIAL SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1001328.85
@@ -5376,7 +5376,7 @@
    {
     "c": "25F0010202",
     "t": "CRI",
-    "emp": "RL80 DIRECIONAL",
+    "emp": "RL80 Direcional",
     "k": "RL80 DIRECIONAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 18966.24
@@ -5688,7 +5688,7 @@
    {
     "c": "25H0008802",
     "t": "CRI",
-    "emp": "CPR8 SANTA BARBARA DO OESTE EMPREENDIMENTO IMOBILIARIO SPE LTDA.",
+    "emp": "CPR8 Santa Bárbara do Oeste",
     "k": "CPR8 SANTA BARBARA DO OESTE EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 28253.13
@@ -6896,7 +6896,7 @@
    {
     "c": "25L3758199",
     "t": "CRI",
-    "emp": "TECNISA S/A",
+    "emp": "Tecnisa",
     "k": "TECNISA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 2005390.57
@@ -8056,7 +8056,7 @@
    {
     "c": "26H4175115",
     "t": "CRI",
-    "emp": "B007 EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    "emp": "B007 Empreendimento Imobiliário",
     "k": "B007 EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 40452.26
@@ -8104,7 +8104,7 @@
    {
     "c": "26H5593131",
     "t": "CRI",
-    "emp": "M ZACARO EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+    "emp": "M Zacaro Empreendimentos Imobiliários",
     "k": "M ZACARO EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1001034.0
@@ -12478,16 +12478,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "B007 EMPREENDIMENTO IMOBILIARIO SPE",
-   "CPR8 SANTA BARBARA DO OESTE EMPREENDIMENTO IMOBILIARIO SPE",
-   "EPR INFRAESTRUTURA 2",
-   "JABOH EDIFICIO RESIDENCIAL SPE",
-   "M ZACARO EMPREENDIMENTOS IMOBILIARIOS SPE",
-   "PLANO PLANO DESENVOLVIMENTO IMOBILIARIO",
-   "RL80 DIRECIONAL",
-   "SOMA",
-   "TECNISA"
-  ]
+  "sem_nome_curto": []
  }
 }
