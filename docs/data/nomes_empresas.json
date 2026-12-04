@@ -924,6 +924,11 @@
   "razao": "B006 EMPREENDIMENTO IMOBILIARIO SPE LTDA",
   "fonte": "modelo"
  },
+ "B007 EMPREENDIMENTO IMOBILIARIO SPE": {
+  "nome": "B007 Empreendimento Imobiliário",
+  "razao": "B007 EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+  "fonte": "modelo"
+ },
  "B3 BRASIL BOLSA BALCAO": {
   "nome": "B3",
   "razao": "B3 S.A. - BRASIL BOLSA BALCAO",
@@ -2419,6 +2424,11 @@
   "razao": "CPR7 CAMPINAS EMPREENDIMENTO IMOBILIARIO SPE LTDA",
   "fonte": "modelo"
  },
+ "CPR8 SANTA BARBARA DO OESTE EMPREENDIMENTO IMOBILIARIO SPE": {
+  "nome": "CPR8 Santa Bárbara do Oeste",
+  "razao": "CPR8 SANTA BARBARA DO OESTE EMPREENDIMENTO IMOBILIARIO SPE LTDA.",
+  "fonte": "modelo"
+ },
  "CPS DE PRODUCAO SUSTENTAVEL": {
   "nome": "CPS",
   "razao": "CPS CIA. DE PRODUCAO SUSTENTAVEL S.A.",
@@ -3327,6 +3337,11 @@
  "EPR IGUACU": {
   "nome": "EPR Iguaçu",
   "razao": "EPR IGUACU S.A",
+  "fonte": "modelo"
+ },
+ "EPR INFRAESTRUTURA 2": {
+  "nome": "EPR Infraestrutura 2",
+  "razao": "EPR INFRAESTRUTURA 2 S.A",
   "fonte": "modelo"
  },
  "EPR INFRAESTRUTURA LOTE 4 PR": {
@@ -4619,6 +4634,11 @@
   "razao": "J. MACÊDO S.A.",
   "fonte": "modelo"
  },
+ "JABOH EDIFICIO RESIDENCIAL SPE": {
+  "nome": "Jaboh Edifício Residencial",
+  "razao": "JABOH EDIFICIO RESIDENCIAL SPE LTDA",
+  "fonte": "modelo"
+ },
  "JAGUAR INDUSTRIA E COMERCIO DE PLASTICOS": {
   "nome": "Jaguar Plásticos",
   "razao": "JAGUAR INDUSTRIA E COMERCIO DE PLASTICOS S.A.",
@@ -5037,6 +5057,11 @@
  "M INVEST PLANEJAMENTO E ADMINISTRACAO DE SHOPPING CENTER": {
   "nome": "M.Invest",
   "razao": "M.INVEST PLANEJAMENTO E ADMINISTRACAO DE SHOPPING CENTER S/A",
+  "fonte": "modelo"
+ },
+ "M ZACARO EMPREENDIMENTOS IMOBILIARIOS SPE": {
+  "nome": "M Zacaro Empreendimentos Imobiliários",
+  "razao": "M ZACARO EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
   "fonte": "modelo"
  },
  "MADERO INDUSTRIA E COMERCIO": {
@@ -6021,13 +6046,18 @@
   "fonte": "modelo"
  },
  "PLANO E PLANO DESENVOLVIMENTO IMOBILIARIO": {
-  "nome": "Plano&Plano",
+  "nome": "Plano&Plano Desenvolvimento Imobiliário (CNPJ 24.230.275)",
   "razao": "PLANO E PLANO DESENVOLVIMENTO IMOBILIARIO S.A",
   "fonte": "modelo"
  },
  "PLANO E PLANO II": {
   "nome": "Plano&Plano II",
   "razao": "PLANO E PLANO II",
+  "fonte": "modelo"
+ },
+ "PLANO PLANO DESENVOLVIMENTO IMOBILIARIO": {
+  "nome": "Plano&Plano Desenvolvimento Imobiliário S.A.",
+  "razao": "PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.",
   "fonte": "modelo"
  },
  "PLANTAR E COLHER REPRESENTACOES COMERCIO DE PRODUTOS AGRICOLAS": {
@@ -6523,6 +6553,11 @@
  "RIZA SECURITIZADORA": {
   "nome": "Riza Securitizadora",
   "razao": "RIZA SECURITIZADORA S.A.",
+  "fonte": "modelo"
+ },
+ "RL80 DIRECIONAL": {
+  "nome": "RL80 Direcional",
+  "razao": "RL80 DIRECIONAL",
   "fonte": "modelo"
  },
  "RODOBENS": {
@@ -7030,6 +7065,11 @@
   "razao": "SOLVI ESSENCIS AMBIENTAL S.A.",
   "fonte": "modelo"
  },
+ "SOMA": {
+  "nome": "Grupo Soma",
+  "razao": "SOMA",
+  "fonte": "modelo"
+ },
  "SONEVA ENERGIAS RENOVAVEIS": {
   "nome": "Soneva Energias Renováveis",
   "razao": "SONEVA ENERGIAS RENOVAVEIS S.A.",
@@ -7263,6 +7303,11 @@
  "TCX RENOVAVEIS E PARTICIPACOES": {
   "nome": "TCX Renováveis",
   "razao": "TCX RENOVAVEIS E PARTICIPACOES S.A.",
+  "fonte": "modelo"
+ },
+ "TECNISA": {
+  "nome": "Tecnisa",
+  "razao": "TECNISA S/A",
   "fonte": "modelo"
  },
  "TECNOGERA LOCACAO O E TRANSFORMACAO DE ENERGIA": {
