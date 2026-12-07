@@ -8,18 +8,18 @@
   "garantia_conflito": 5,
   "preco_vs_anbima": 1,
   "yield_faltando": 1,
-  "fora_da_curva_emissor": 9,
+  "fora_da_curva_emissor": 8,
   "na_securitizadora": 22,
-  "sem_nome_curto": 0
+  "sem_nome_curto": 1
  },
  "cobertura": {
-  "itens": 5263,
+  "itens": 5265,
   "com_negocio_30d": 3325,
   "com_pct_par": 1944,
   "com_yield": 1886,
   "garantia_lida": 165,
   "com_evento": {
-   "re": 38,
+   "re": 39,
    "rp": 35,
    "rj": 25,
    "va": 3,
@@ -12023,14 +12023,6 @@
     "dif": 4.16
    },
    {
-    "c": "JSLGA5",
-    "t": "DEB",
-    "emp": "JSL",
-    "k": "JSL",
-    "msg": "yield 2.68 × mediana do emissor 7.12 (DI+, 3 títulos)",
-    "dif": -4.44
-   },
-   {
     "c": "RBRAI7",
     "t": "DEB",
     "emp": "Opea Securitizadora",
@@ -12153,6 +12145,8 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": []
+  "sem_nome_curto": [
+   "BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA"
+  ]
  }
 }
