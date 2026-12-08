@@ -74,7 +74,31 @@
   ]
  },
  {
-  "codigo": "22F1135958",
+  "codigo": "21H0953104",
+  "certificado": "BRHBSCCRI759",
+  "nome_emissao": "Oferta do CRI_0001E_0245S_0246S_Aura Vila Mariana",
+  "cnpj_informado": "07845532000179",
+  "nome_cnpj": "FIDES COMERCIO DE ALIMENTOS LTDA EM RECUPERACAO JUDICIAL",
+  "cita": [
+   "VILA MADALENA RESIDENCE EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+   "VILA MARIANA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+   "VILA OLIMPIA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA"
+  ]
+ },
+ {
+  "codigo": "21H0953114",
+  "certificado": "BRHBSCCRI759",
+  "nome_emissao": "Oferta do CRI_0001E_0245S_0246S_Aura Vila Mariana",
+  "cnpj_informado": "07845532000179",
+  "nome_cnpj": "FIDES COMERCIO DE ALIMENTOS LTDA EM RECUPERACAO JUDICIAL",
+  "cita": [
+   "VILA MADALENA RESIDENCE EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+   "VILA MARIANA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+   "VILA OLIMPIA EMPREENDIMENTOS IMOBILIARIOS SPE LTDA"
+  ]
+ },
+ {
+  "codigo": "22F1162246",
   "certificado": "BRHBSCCRI8Z2",
   "nome_emissao": "Oferta do CRI_0003E_0001S_0002S_VIC IV",
   "cnpj_informado": "09252516000106",
@@ -84,7 +108,7 @@
   ]
  },
  {
-  "codigo": "22F1162246",
+  "codigo": "22F1135958",
   "certificado": "BRHBSCCRI8Z2",
   "nome_emissao": "Oferta do CRI_0003E_0001S_0002S_VIC IV",
   "cnpj_informado": "09252516000106",
@@ -137,17 +161,6 @@
   ]
  },
  {
-  "codigo": "22B0555800",
-  "certificado": "BROSECCRI155",
-  "nome_emissao": "CRI Ekko",
-  "cnpj_informado": "39730894000100",
-  "nome_cnpj": "SAO CAMILO II EMPREENDIMENTO IMOBILIARIO SPE LTDA.",
-  "cita": [
-   "EKKO GROUP INCORPORACOES E PARTICIPACOES S.A",
-   "EKKO GROUP S.A."
-  ]
- },
- {
   "codigo": "22B0555782",
   "certificado": "BROSECCRI155",
   "nome_emissao": "CRI Ekko",
@@ -159,7 +172,18 @@
   ]
  },
  {
-  "codigo": "25F1757987",
+  "codigo": "22B0555800",
+  "certificado": "BROSECCRI155",
+  "nome_emissao": "CRI Ekko",
+  "cnpj_informado": "39730894000100",
+  "nome_cnpj": "SAO CAMILO II EMPREENDIMENTO IMOBILIARIO SPE LTDA.",
+  "cita": [
+   "EKKO GROUP INCORPORACOES E PARTICIPACOES S.A",
+   "EKKO GROUP S.A."
+  ]
+ },
+ {
+  "codigo": "25F1756909",
   "certificado": "25F1756909",
   "nome_emissao": "11ª emissão em três séries de certificados recebíveis imobiliários da Reit Securitizadora S.A.",
   "cnpj_informado": "55109006000193",
@@ -179,7 +203,7 @@
   ]
  },
  {
-  "codigo": "25F1756909",
+  "codigo": "25F1757987",
   "certificado": "25F1756909",
   "nome_emissao": "11ª emissão em três séries de certificados recebíveis imobiliários da Reit Securitizadora S.A.",
   "cnpj_informado": "55109006000193",
@@ -406,7 +430,7 @@
  {
   "codigo": "26C2971464",
   "certificado": "BRHBSCCRIE56",
-  "nome_emissao": "Cidade Verde",
+  "nome_emissao": "Oferta do CRI_0113E_0001S_0002S_Cidade Verde",
   "cnpj_informado": "23196809000136",
   "nome_cnpj": "SPE APARECIDA LESTE LTDA",
   "cita": [
@@ -418,7 +442,7 @@
  {
   "codigo": "26C2996517",
   "certificado": "BRHBSCCRIE56",
-  "nome_emissao": "Cidade Verde",
+  "nome_emissao": "Oferta do CRI_0113E_0001S_0002S_Cidade Verde",
   "cnpj_informado": "23196809000136",
   "nome_cnpj": "SPE APARECIDA LESTE LTDA",
   "cita": [
@@ -464,7 +488,7 @@
   ]
  },
  {
-  "codigo": "MEHO01DZ30",
+  "codigo": "MEHO01DV30",
   "certificado": "BRHBSCCRIEW1",
   "nome_emissao": "Casa Elle",
   "cnpj_informado": "17176071000142",
@@ -488,7 +512,7 @@
   ]
  },
  {
-  "codigo": "MEHO01DV30",
+  "codigo": "MEHO01DZ30",
   "certificado": "BRHBSCCRIEW1",
   "nome_emissao": "Casa Elle",
   "cnpj_informado": "17176071000142",
@@ -744,26 +768,6 @@
   "nome_cnpj": "OUROFERTIL NORDESTE LTDA",
   "cita": [
    "OURO SAFRA S/A"
-  ]
- },
- {
-  "codigo": "CRA0260038P",
-  "certificado": "BRASECCRA086",
-  "nome_emissao": "CRA Artesanal",
-  "cnpj_informado": "19192939000123",
-  "nome_cnpj": "CERES CONFINAMENTO LTDA",
-  "cita": [
-   "ARTESANAL RECEBIVEIS IMOBILIARIOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE L"
-  ]
- },
- {
-  "codigo": "CRA0260038Q",
-  "certificado": "BRASECCRA086",
-  "nome_emissao": "CRA Artesanal",
-  "cnpj_informado": "19192939000123",
-  "nome_cnpj": "CERES CONFINAMENTO LTDA",
-  "cita": [
-   "ARTESANAL RECEBIVEIS IMOBILIARIOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE L"
   ]
  }
 ]
