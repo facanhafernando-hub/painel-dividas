@@ -11,10 +11,10 @@
   "par_incoerente": 7,
   "fora_da_curva_emissor": 9,
   "na_securitizadora": 23,
-  "sem_nome_curto": 4
+  "sem_nome_curto": 2
  },
  "cobertura": {
-  "itens": 5274,
+  "itens": 5275,
   "com_negocio_30d": 3354,
   "com_pct_par": 1961,
   "com_yield": 1901,
@@ -1320,7 +1320,7 @@
    {
     "c": "22I1560033",
     "t": "CRI",
-    "emp": "PROMONTORIA IMOVEIS 5 S.A",
+    "emp": "Promontoria Imóveis 5",
     "k": "PROMONTORIA IMOVEIS 5",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 943658.34
@@ -1608,7 +1608,7 @@
    {
     "c": "22L1116745",
     "t": "CRI",
-    "emp": "POTI S/A",
+    "emp": "Poti",
     "k": "POTI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 578.96
@@ -9200,7 +9200,7 @@
    {
     "c": "CRA02300TBL",
     "t": "CRA",
-    "emp": "LAVORO AGRO HOLDING S.A.",
+    "emp": "Lavoro",
     "k": "LAVORO AGRO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 6480.0
@@ -9872,7 +9872,7 @@
    {
     "c": "CRA02400DL7",
     "t": "CRA",
-    "emp": "TIMBRO TRADING S.A.",
+    "emp": "Timbro",
     "k": "TIMBRO TRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 345668.19
@@ -12277,10 +12277,8 @@
    }
   ],
   "sem_nome_curto": [
-   "LAVORO AGRO HOLDING",
-   "POTI",
-   "PROMONTORIA IMOVEIS 5",
-   "TIMBRO TRADING"
+   "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO I",
+   "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO II"
   ]
  }
 }
