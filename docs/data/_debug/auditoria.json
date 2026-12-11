@@ -9,10 +9,10 @@
   "preco_vs_anbima": 5,
   "fora_da_curva_emissor": 11,
   "na_securitizadora": 24,
-  "sem_nome_curto": 6
+  "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5293,
+  "itens": 5295,
   "com_negocio_30d": 3377,
   "com_pct_par": 1965,
   "com_yield": 1905,
@@ -582,7 +582,7 @@
    {
     "c": "21G0511751",
     "t": "CRI",
-    "emp": "SPE PORTO SEGURO 02 EMPREENDIMENTOS IMOBILIARIOS S.A",
+    "emp": "SPE Porto Seguro 02",
     "k": "SPE PORTO SEGURO 02 EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 43045328.4
@@ -1206,7 +1206,7 @@
    {
     "c": "22G1233040",
     "t": "CRI",
-    "emp": "VANGUARDA ENGENHARIA LTDA",
+    "emp": "Vanguarda Engenharia",
     "k": "VANGUARDA ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 3850170.88
@@ -1214,7 +1214,7 @@
    {
     "c": "22G1233041",
     "t": "CRI",
-    "emp": "VANGUARDA ENGENHARIA LTDA",
+    "emp": "Vanguarda Engenharia",
     "k": "VANGUARDA ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 462638.68
@@ -4838,7 +4838,7 @@
    {
     "c": "25B2167192",
     "t": "CRI",
-    "emp": "SPE INFINITY EXTREMA EMPREENDIMENTOS IMOBILIARIOS LTDA",
+    "emp": "SPE Infinity Extrema",
     "k": "SPE INFINITY EXTREMA EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 65717178.42
@@ -7590,7 +7590,7 @@
    {
     "c": "26E4773356",
     "t": "CRI",
-    "emp": "CCISA232 INCORPORADORA S.A.",
+    "emp": "CCISA232 Incorporadora",
     "k": "CCISA232 INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1644190.08
@@ -12383,13 +12383,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "CCISA232 INCORPORADORA",
-   "SPE INFINITY EXTREMA EMPREENDIMENTOS IMOBILIARIOS",
-   "SPE PORTO SEGURO 02 EMPREENDIMENTOS IMOBILIARIOS",
-   "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO I",
-   "USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO II",
-   "VANGUARDA ENGENHARIA"
-  ]
+  "sem_nome_curto": []
  }
 }
