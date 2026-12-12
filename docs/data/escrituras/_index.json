@@ -99,7 +99,8 @@
     "AZLAA3",
     "AZLAB3",
     "AZLAC3",
-    "AZLAD3"
+    "AZLAD3",
+    "AZLAE3"
    ],
    "status": "sem_documentos_cvm"
   },
@@ -1286,6 +1287,12 @@
   "20512213000100_1": {
    "codigos": [
     "CHPA11"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "41811375000119_3": {
+   "codigos": [
+    "CASC13"
    ],
    "status": "sem_documentos_cvm"
   }
