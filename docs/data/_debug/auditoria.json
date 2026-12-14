@@ -10,10 +10,10 @@
   "preco_vs_anbima": 1,
   "fora_da_curva_emissor": 13,
   "na_securitizadora": 24,
-  "sem_nome_curto": 2
+  "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5283,
+  "itens": 5288,
   "com_negocio_30d": 3354,
   "com_pct_par": 1962,
   "com_yield": 1903,
@@ -287,7 +287,7 @@
    {
     "c": "20F0718010",
     "t": "CRI",
-    "emp": "SPE INFINITA TOWN CO INCORPORACAO IMOBILIARIA LTDA",
+    "emp": "Infinita Town Co",
     "k": "SPE INFINITA TOWN CO INCORPORACAO IMOBILIARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 2464762.1
@@ -295,7 +295,7 @@
    {
     "c": "20F0718722",
     "t": "CRI",
-    "emp": "SPE INFINITA TOWN CO INCORPORACAO IMOBILIARIA LTDA",
+    "emp": "Infinita Town Co",
     "k": "SPE INFINITA TOWN CO INCORPORACAO IMOBILIARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 2623779.0
@@ -1871,7 +1871,7 @@
    {
     "c": "23E1206892",
     "t": "CRI",
-    "emp": "GVIVART 300 EMPREENDIMENTO IMOBILIARIO SPE LTDA",
+    "emp": "Gvivart 300",
     "k": "GVIVART 300 EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1615144.69
@@ -12187,9 +12187,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "GVIVART 300 EMPREENDIMENTO IMOBILIARIO SPE",
-   "SPE INFINITA TOWN CO INCORPORACAO IMOBILIARIA"
-  ]
+  "sem_nome_curto": []
  }
 }
