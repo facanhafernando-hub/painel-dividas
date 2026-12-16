@@ -10,10 +10,10 @@
   "preco_vs_anbima": 1,
   "fora_da_curva_emissor": 13,
   "na_securitizadora": 24,
-  "sem_nome_curto": 0
+  "sem_nome_curto": 3
  },
  "cobertura": {
-  "itens": 5288,
+  "itens": 5289,
   "com_negocio_30d": 3354,
   "com_pct_par": 1962,
   "com_yield": 1903,
@@ -12187,6 +12187,10 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": []
+  "sem_nome_curto": [
+   "ARAGUAIA SANEAMENTO",
+   "BRASIL HIDRO PARTICIPACOES",
+   "PASSAWA PARTICIPACOES"
+  ]
  }
 }
