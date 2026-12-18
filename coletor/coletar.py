@@ -761,10 +761,12 @@ class Curva:
     def ipca(self, t):
         return _svensson(self.p_ipca, t)
 
-    def fator_di(self, t):          # DI acumulado de hoje até t (anos)
+    def fator_di(self, t):          # DI acumulado de hoje até t (anos); t limitado a 60 anos
+        t = min(t, 60.0)
         return (1 + self.pre(t)) ** t if t > 0 else 1.0
 
     def fator_ipca(self, t):        # inflação implícita acumulada de hoje até t
+        t = min(t, 60.0)
         return ((1 + self.pre(t)) / (1 + self.ipca(t))) ** t if t > 0 else 1.0
 
 
@@ -965,11 +967,20 @@ def tir_moic(fluxo, pu_par: float, preco: float) -> dict:
             "prazo": round(prazo, 2) if prazo else None}
 
 
+def _venc_ok(venc, d) -> bool:
+    """Vencimento utilizável para projetar fluxo: futuro e a menos de 60 anos (31/12/9999 = perpétuo/sem data)."""
+    return bool(venc and d < venc and (venc - d).days <= 60 * 366)
+
+
 def calcular_preco_e_yield(t: str | None, d: date, neg: dict | None, anb: dict | None,
                            snd: dict | None, curva: dict | None, cv: "Curva | None" = None,
                            ev: list | None = None) -> dict:
     """% do par e yield; descarta o PU par do SND quando ele é claramente inconsistente com o mercado."""
-    out = _calcular_preco_e_yield(t, d, neg, anb, snd, curva, cv, ev)
+    try:
+        out = _calcular_preco_e_yield(t, d, neg, anb, snd, curva, cv, ev)
+    except (OverflowError, ZeroDivisionError, ValueError) as e:   # um título com dado absurdo não derruba a coleta
+        log(f"  aviso: cálculo de yield falhou ({type(e).__name__}: {e}); seguindo sem yield")
+        out = {}
     pct, y = out.get("pct_par_neg"), out.get("y")
     if pct is None and (anb or {}).get("pu") and out.get("pu_par"):
         pct = (anb or {}).get("pct_par")
@@ -1037,7 +1048,7 @@ def _calcular_preco_e_yield(t: str | None, d: date, neg: dict | None, anb: dict 
     if snd and snd.get("taxa") is not None:
         base = base_indexador(snd.get("indice"), snd.get("mult"))
         venc = _data(snd.get("venc"))
-        if base and base != "%DI" and venc and venc > d:
+        if base and base != "%DI" and _venc_ok(venc, d):
             jm = _meses(snd.get("juros_cada"), snd.get("juros_un")) or 6
             jd = _datas(_data(snd.get("juros_car")), jm, venc, d)
             ad = [venc]
@@ -1059,7 +1070,7 @@ def _calcular_preco_e_yield(t: str | None, d: date, neg: dict | None, anb: dict 
                                     pu_par, pmed))
             if y is not None:
                 return out
-        elif base == "%DI" and venc and venc > d and cv:
+        elif base == "%DI" and _venc_ok(venc, d) and cv:
             # % do DI: sem spread contratual, mas a curva permite TIR/MOIC
             jm = _meses(snd.get("juros_cada"), snd.get("juros_un")) or 6
             jd = _datas(_data(snd.get("juros_car")), jm, venc, d)
@@ -1081,7 +1092,7 @@ def _calcular_preco_e_yield(t: str | None, d: date, neg: dict | None, anb: dict 
                 out.update(y=y, y_base=base, y_met="duration")
                 cup = taxa_do_texto(anb.get("indice"))
                 venc = _data(anb.get("vencimento"))
-                if cv and cup is not None and venc and venc > d:
+                if cv and cup is not None and _venc_ok(venc, d):
                     out.update(tir_moic(fluxo_nominal(d, venc, base, cup / 100, None, [venc], [venc], cv), pu_par, pmed))
                 elif base == "PRE":
                     out["tir"] = y          # prefixado: a TIR nominal é o próprio yield
@@ -1091,13 +1102,13 @@ def _calcular_preco_e_yield(t: str | None, d: date, neg: dict | None, anb: dict 
         base = base_indexador(anb.get("indice"))
         cup = taxa_do_texto(anb.get("indice")) if base in ("DI+", "IPCA+", "IGPM+") else None
         venc = _data(anb.get("vencimento"))
-        if base == "%DI" and cv and venc and venc > d:
+        if base == "%DI" and cv and _venc_ok(venc, d):
             mm = re.search(r"([\d.,]+)\s*%", anb.get("indice") or "")
             mult = num(mm.group(1)) if mm else 100.0
             out.update(tir_moic(fluxo_nominal(d, venc, "%DI", 0.0, mult, [venc], [venc], cv), pu_par, pmed),
                        y_base="%DI", y_est=True)
             return out
-        if base and base != "%DI" and cup is not None and venc and venc > d:
+        if base and base != "%DI" and cup is not None and _venc_ok(venc, d):
             cf = fluxo_caixa(d, venc, cup / 100, [venc], [venc])
             y = ytm_pela_razao(cf, cup / 100, pct)
             if y is not None:
