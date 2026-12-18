@@ -1,25 +1,26 @@
 {
- "data": "2026-12-11",
+ "data": "2026-12-17",
  "resumo": {
-  "negocio_sem_par": 1454,
-  "abaixo50_sem_evento": 12,
-  "yield_vs_anbima": 9,
+  "negocio_sem_par": 1482,
+  "yield_vs_anbima": 12,
   "preco_extremo": 10,
   "yield_faltando": 1,
-  "garantia_conflito": 5,
-  "preco_vs_anbima": 1,
-  "fora_da_curva_emissor": 13,
+  "garantia_conflito": 9,
+  "negocio_defasado": 2,
+  "preco_vs_anbima": 5,
+  "abaixo50_sem_evento": 12,
+  "fora_da_curva_emissor": 12,
   "na_securitizadora": 24,
   "sem_nome_curto": 3
  },
  "cobertura": {
-  "itens": 5289,
-  "com_negocio_30d": 3354,
-  "com_pct_par": 1962,
-  "com_yield": 1903,
+  "itens": 5325,
+  "com_negocio_30d": 3397,
+  "com_pct_par": 1973,
+  "com_yield": 1908,
   "garantia_lida": 165,
   "com_evento": {
-   "re": 38,
+   "re": 39,
    "rp": 34,
    "rj": 25,
    "va": 3,
@@ -29,12 +30,20 @@
  "casos": {
   "negocio_sem_par": [
    {
+    "c": "11L0018829",
+    "t": "CRI",
+    "emp": "Petrobras",
+    "k": "PETROLEO BRASILEIRO PETROBRAS",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 547246.43
+   },
+   {
     "c": "12E0025287",
     "t": "CRI",
     "emp": "Vibra Energia",
     "k": "VIBRA ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 87511.81
+    "uv": 19211.48
    },
    {
     "c": "12F0036335",
@@ -58,7 +67,15 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41308.8
+    "uv": 125760.14
+   },
+   {
+    "c": "13J0119974",
+    "t": "CRI",
+    "emp": "B Sec",
+    "k": "B SEC DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 595859.8
    },
    {
     "c": "15L0676664",
@@ -74,7 +91,7 @@
     "emp": "Apex Group DTVM",
     "k": "APEX GROUP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8698.34
+    "uv": 21378.43
    },
    {
     "c": "16I0881660",
@@ -98,7 +115,7 @@
     "emp": "Saneatins",
     "k": "DE SANEAMENTO DO TOCANTINS SANEATINS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 443391.09
+    "uv": 21146.98
    },
    {
     "c": "17I0181659",
@@ -106,7 +123,7 @@
     "emp": "Prometeon",
     "k": "PROMETEON TYRE GROUP INDUSTRIA BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 151289.82
+    "uv": 67148.6
    },
    {
     "c": "17K0231156",
@@ -114,7 +131,7 @@
     "emp": "Localiza Fleet",
     "k": "LOCALIZA FLEET",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 161723.31
+    "uv": 31703.95
    },
    {
     "c": "19F0922610",
@@ -130,7 +147,7 @@
     "emp": "BTG Pactual Shoppings FII",
     "k": "BTG PACTUAL SHOPPINGS FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4077.32
+    "uv": 220071.76
    },
    {
     "c": "19H0135701",
@@ -146,7 +163,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 28569.0
+    "uv": 48775.45
    },
    {
     "c": "19H0262186",
@@ -154,7 +171,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1086300.93
+    "uv": 2935437.78
    },
    {
     "c": "19I0360674",
@@ -162,7 +179,7 @@
     "emp": "Latam (TAM)",
     "k": "TAM LINHAS AEREAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3585.64
+    "uv": 5338.91
    },
    {
     "c": "19I0737680",
@@ -170,7 +187,7 @@
     "emp": "Calila",
     "k": "CALILA ADMINISTRACAO E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2990.44
+    "uv": 118743.78
    },
    {
     "c": "19I0737681",
@@ -178,7 +195,7 @@
     "emp": "Calila",
     "k": "CALILA ADMINISTRACAO E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 46901.01
+    "uv": 104085.2
    },
    {
     "c": "19I0737682",
@@ -226,7 +243,7 @@
     "emp": "Carvalho Hosken",
     "k": "CARVALHO HOSKEN ENGENHARIA E CONSTRUCOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 53122.78
+    "uv": 4070.8
    },
    {
     "c": "19K1145372",
@@ -234,7 +251,7 @@
     "emp": "Votorantim Cimentos",
     "k": "VOTORANTIM CIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 198128.81
+    "uv": 1583526.13
    },
    {
     "c": "19L0816266",
@@ -266,7 +283,15 @@
     "emp": "Tocantins Participações e Empreendimentos",
     "k": "TOCANTINS PARTICIPACOES E EMPREENDIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 674.86
+    "uv": 79183.05
+   },
+   {
+    "c": "20E0896474",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 2142089.84
    },
    {
     "c": "20F0165468",
@@ -370,7 +395,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 191129.15
+    "uv": 28809.59
    },
    {
     "c": "20L0653519",
@@ -402,7 +427,7 @@
     "emp": "Ascenty",
     "k": "ASCENTY DATA CENTERS E TELECOMUNICACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 17345.38
+    "uv": 4541.03
    },
    {
     "c": "20L0766583",
@@ -482,7 +507,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 180247.88
+    "uv": 418622.32
    },
    {
     "c": "21D0456641",
@@ -490,7 +515,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2856961.6
+    "uv": 1207664.18
    },
    {
     "c": "21D0457416",
@@ -514,7 +539,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1586011.81
+    "uv": 7271338.27
    },
    {
     "c": "21E0407810",
@@ -605,6 +630,14 @@
     "uv": 23330.15
    },
    {
+    "c": "21H0926710",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 5407011.54
+   },
+   {
     "c": "21H0976574",
     "t": "CRI",
     "emp": "Riza Securitizadora",
@@ -634,7 +667,7 @@
     "emp": "Bem Brasil",
     "k": "BEM BRASIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9001.88
+    "uv": 29553.5
    },
    {
     "c": "21I0682465",
@@ -706,7 +739,7 @@
     "emp": "Beach Park",
     "k": "BEACH PARK HOTEIS E TURISMO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 495191.33
+    "uv": 11254.56
    },
    {
     "c": "21L0002653",
@@ -722,7 +755,7 @@
     "emp": "MS FII",
     "k": "MS FUNDO DE INVESTIMENTO IMOBILIARIO FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2991935.72
+    "uv": 504462.07
    },
    {
     "c": "21L0668295",
@@ -730,7 +763,7 @@
     "emp": "FLFC FII",
     "k": "FLFC FUNDO DE INVESTIMENTO IMOBILIARIO FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1479979.42
+    "uv": 2267273.14
    },
    {
     "c": "21L0668716",
@@ -738,7 +771,7 @@
     "emp": "MS FII",
     "k": "MS FUNDO DE INVESTIMENTO IMOBILIARIO FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 341255.42
+    "uv": 961284.57
    },
    {
     "c": "21L0694148",
@@ -746,7 +779,7 @@
     "emp": "JK 1455 FII",
     "k": "JK 1455 FUNDO DE INVESTIMENTO IMOBILIARIO FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2227297.46
+    "uv": 201593.14
    },
    {
     "c": "21L0823062",
@@ -770,7 +803,7 @@
     "emp": "Vinci Offices FII",
     "k": "VINCI OFFICES FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 470943.7
+    "uv": 147897.24
    },
    {
     "c": "22A0699149",
@@ -794,7 +827,7 @@
     "emp": "Village",
     "k": "VILLAGE PARTICIPACOES E INVESTIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 28761.63
+    "uv": 11526.39
    },
    {
     "c": "22A0933881",
@@ -842,7 +875,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 55282.92
+    "uv": 87788.83
    },
    {
     "c": "22C0508888",
@@ -850,7 +883,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21703.25
+    "uv": 65937.78
    },
    {
     "c": "22C0509641",
@@ -858,7 +891,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 174247.82
+    "uv": 108393.0
    },
    {
     "c": "22C0899517",
@@ -874,7 +907,7 @@
     "emp": "Futura Energia Projeto Alpha",
     "k": "FUTURA ENERGIA PROJETO ALPHA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2961.82
+    "uv": 2974.54
    },
    {
     "c": "22D0376329",
@@ -898,7 +931,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 92596.52
+    "uv": 18927.39
    },
    {
     "c": "22D1289011",
@@ -906,7 +939,7 @@
     "emp": "Cyrela Empreendimentos e Participações",
     "k": "CYRELA BRAZIL REALTY EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 69990.38
+    "uv": 71409.86
    },
    {
     "c": "22E0640809",
@@ -922,7 +955,7 @@
     "emp": "Vila Olímpia",
     "k": "VILA OLIMPIA EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4713.5
+    "uv": 47215.92
    },
    {
     "c": "22E1095521",
@@ -930,7 +963,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 47961.19
+    "uv": 206276.6
    },
    {
     "c": "22E1211649",
@@ -939,6 +972,14 @@
     "k": "HABITASEC SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 6615898.94
+   },
+   {
+    "c": "22E1284967",
+    "t": "CRI",
+    "emp": "INDT - INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
+    "k": "INDT INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 6544091.1
    },
    {
     "c": "22E1314511",
@@ -954,7 +995,7 @@
     "emp": "Cogna Educação",
     "k": "COGNA EDUCACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 336100.26
+    "uv": 190645.52
    },
    {
     "c": "22E1321750",
@@ -962,7 +1003,7 @@
     "emp": "Cogna Educação",
     "k": "COGNA EDUCACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 47996.83
+    "uv": 8181.61
    },
    {
     "c": "22E1338401",
@@ -978,7 +1019,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 17963.0
+    "uv": 320491.0
    },
    {
     "c": "22F0009410",
@@ -1002,7 +1043,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 123295.32
+    "uv": 47821.6
    },
    {
     "c": "22F0636862",
@@ -1034,7 +1075,7 @@
     "emp": "PDC II FII",
     "k": "PDC II FUNDO DE INVESTIMENTO IMOBILIARIO FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2155.04
+    "uv": 259218.83
    },
    {
     "c": "22G0279834",
@@ -1042,7 +1083,7 @@
     "emp": "Alph Tower FII",
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1785541.97
+    "uv": 2596755.42
    },
    {
     "c": "22G0282170",
@@ -1050,7 +1091,7 @@
     "emp": "Alph Tower FII",
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1672578.94
+    "uv": 1847091.14
    },
    {
     "c": "22G0282285",
@@ -1066,7 +1107,7 @@
     "emp": "Alph Tower FII",
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2091685.18
+    "uv": 1230815.06
    },
    {
     "c": "22G0282296",
@@ -1082,7 +1123,7 @@
     "emp": "Alph Tower FII",
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 853100.98
+    "uv": 704220.36
    },
    {
     "c": "22G0282329",
@@ -1106,7 +1147,7 @@
     "emp": "Alph Tower FII",
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1833390.93
+    "uv": 441734.26
    },
    {
     "c": "22G0282362",
@@ -1130,7 +1171,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 88231.69
+    "uv": 5224.38
    },
    {
     "c": "22G0859034",
@@ -1154,7 +1195,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 353310.09
+    "uv": 743066.63
    },
    {
     "c": "22G1136492",
@@ -1162,7 +1203,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 383933.54
+    "uv": 35138.41
    },
    {
     "c": "22G1232724",
@@ -1170,7 +1211,7 @@
     "emp": "PPP Habitacional SP Lote 1",
     "k": "PPP HABITACIONAL SP LOTE 1",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2426064.8
+    "uv": 909.27
    },
    {
     "c": "22G1233040",
@@ -1194,7 +1235,7 @@
     "emp": "Assaí (Sendas)",
     "k": "SENDAS DISTRIBUIDORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 271415.23
+    "uv": 567490.56
    },
    {
     "c": "22H0718730",
@@ -1210,7 +1251,7 @@
     "emp": "You Inc",
     "k": "YOU INC INCORPORADORA E PARTICIPACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 350563.85
+    "uv": 2350275.72
    },
    {
     "c": "22H1422842",
@@ -1218,7 +1259,7 @@
     "emp": "You Inc",
     "k": "YOU INC INCORPORADORA E PARTICIPACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 210067.53
+    "uv": 606949.47
    },
    {
     "c": "22H1522146",
@@ -1226,7 +1267,7 @@
     "emp": "Mercado Envios",
     "k": "MERCADO ENVIOS SERVICOS DE LOGISTICA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2089.23
+    "uv": 2102.14
    },
    {
     "c": "22H1522692",
@@ -1234,7 +1275,15 @@
     "emp": "Mercado Envios",
     "k": "MERCADO ENVIOS SERVICOS DE LOGISTICA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 506369.14
+    "uv": 389284.3
+   },
+   {
+    "c": "22H1582777",
+    "t": "CRI",
+    "emp": "Opea Securitizadora",
+    "k": "OPEA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 319513.55
    },
    {
     "c": "22H1631360",
@@ -1242,7 +1291,7 @@
     "emp": "Grupo Mateus",
     "k": "ARMAZEM MATEUS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7113.8
+    "uv": 1771.52
    },
    {
     "c": "22H1664933",
@@ -1306,7 +1355,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 51616.83
+    "uv": 38869.77
    },
    {
     "c": "22I0020390",
@@ -1314,7 +1363,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2090.22
+    "uv": 147207.44
    },
    {
     "c": "22I0097904",
@@ -1386,7 +1435,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1022.06
+    "uv": 6142.84
    },
    {
     "c": "22J0000801",
@@ -1394,7 +1443,7 @@
     "emp": "Trisul",
     "k": "TRISUL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7248.12
+    "uv": 28752.58
    },
    {
     "c": "22J0000802",
@@ -1402,7 +1451,7 @@
     "emp": "Trisul",
     "k": "TRISUL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 27231.46
+    "uv": 22733.11
    },
    {
     "c": "22J0311263",
@@ -1418,7 +1467,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7388.16
+    "uv": 499929.8
    },
    {
     "c": "22J0346704",
@@ -1426,7 +1475,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 217868.05
+    "uv": 92065.59
    },
    {
     "c": "22J0978144",
@@ -1450,7 +1499,7 @@
     "emp": "Dufrio",
     "k": "REFRIGERACAO DUFRIO COMERCIO E IMPORTACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 73090.55
+    "uv": 49199.53
    },
    {
     "c": "22J1295549",
@@ -1458,7 +1507,7 @@
     "emp": "Dufrio",
     "k": "REFRIGERACAO DUFRIO COMERCIO E IMPORTACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4683.08
+    "uv": 22445.37
    },
    {
     "c": "22J1379218",
@@ -1498,7 +1547,7 @@
     "emp": "Petrobras",
     "k": "PETROLEO BRASILEIRO PETROBRAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 154495.39
+    "uv": 31202.69
    },
    {
     "c": "22K0640841",
@@ -1514,7 +1563,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 215007.39
+    "uv": 686103.51
    },
    {
     "c": "22K1360944",
@@ -1538,7 +1587,7 @@
     "emp": "AXS Energia Unidade 03",
     "k": "AXS ENERGIA UNIDADE 03",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1618208.76
+    "uv": 105066.35
    },
    {
     "c": "22K1418733",
@@ -1546,7 +1595,7 @@
     "emp": "Casa São Paulo Jardins",
     "k": "CASA SAO PAULO JARDINS EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 40617.43
+    "uv": 1882119.35
    },
    {
     "c": "22K1457799",
@@ -1554,7 +1603,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21430.23
+    "uv": 994663.74
    },
    {
     "c": "22K1520003",
@@ -1562,15 +1611,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 239060.71
-   },
-   {
-    "c": "22K1520055",
-    "t": "CRI",
-    "emp": "Rede D'Or",
-    "k": "REDE DOR SAO LUIZ",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7300.96
+    "uv": 494665.55
    },
    {
     "c": "22K1520058",
@@ -1578,7 +1619,7 @@
     "emp": "Rede D'Or",
     "k": "REDE DOR SAO LUIZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 30611.8
+    "uv": 22987.96
    },
    {
     "c": "22K1684666",
@@ -1610,7 +1651,7 @@
     "emp": "Cibrafértil",
     "k": "CIBRAFERTIL BRASILEIRA DE FERTILIZANTES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 176925.1
+    "uv": 194262.92
    },
    {
     "c": "22L0004001",
@@ -1626,7 +1667,7 @@
     "emp": "Hospital Alemão Oswaldo Cruz",
     "k": "HOSPITAL ALEMAO OSWALDO CRUZ",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 101677.91
+    "uv": 11967.77
    },
    {
     "c": "22L0297660",
@@ -1650,7 +1691,7 @@
     "emp": "JK B II FII",
     "k": "FUNDO DE INVESTIMENTO IMOBILIARIO JK B II FII RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 111526.76
+    "uv": 13295.44
    },
    {
     "c": "22L1106631",
@@ -1682,7 +1723,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7414.28
+    "uv": 1589.37
    },
    {
     "c": "22L1212138",
@@ -1706,7 +1747,7 @@
     "emp": "Lar",
     "k": "LAR COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 34732.05
+    "uv": 7470.36
    },
    {
     "c": "22L1469805",
@@ -1714,7 +1755,7 @@
     "emp": "Ânima",
     "k": "ANIMA HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 183979.34
+    "uv": 1620507.02
    },
    {
     "c": "22L1668408",
@@ -1730,7 +1771,7 @@
     "emp": "Allpark",
     "k": "ALLPARK EMPREENDIMENTOS PARTICIPACOES E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 217169.91
+    "uv": 174478.2
    },
    {
     "c": "22L2288683",
@@ -1738,7 +1779,7 @@
     "emp": "Automob",
     "k": "AUTOMOB",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 82467.04
+    "uv": 43284.66
    },
    {
     "c": "22L2288690",
@@ -1746,7 +1787,7 @@
     "emp": "Automob",
     "k": "AUTOMOB",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 36437.98
+    "uv": 60984.91
    },
    {
     "c": "23A1510278",
@@ -1765,6 +1806,22 @@
     "uv": 2595.6
    },
    {
+    "c": "23B0493519",
+    "t": "CRI",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 6969.68
+   },
+   {
+    "c": "23B0494120",
+    "t": "CRI",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 508.7
+   },
+   {
     "c": "23B0509671",
     "t": "CRI",
     "emp": "Bari Securitizadora",
@@ -1778,7 +1835,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 81261.96
+    "uv": 838597.27
    },
    {
     "c": "23B0587522",
@@ -1786,7 +1843,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 753003.2
+    "uv": 1161822.61
    },
    {
     "c": "23B1476702",
@@ -1850,7 +1907,7 @@
     "emp": "Automob",
     "k": "AUTOMOB",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 172964.67
+    "uv": 340088.12
    },
    {
     "c": "23D1175169",
@@ -1882,7 +1939,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4493.74
+    "uv": 4448.3
    },
    {
     "c": "23E1820194",
@@ -1906,7 +1963,7 @@
     "emp": "Nissei",
     "k": "FARMACIA E DROGARIA NISSEI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 67751.42
+    "uv": 59780.79
    },
    {
     "c": "23F0013404",
@@ -1914,7 +1971,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4474663.22
+    "uv": 9620452.41
    },
    {
     "c": "23F0013602",
@@ -1922,7 +1979,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1817331.0
+    "uv": 165292.0
    },
    {
     "c": "23F1240696",
@@ -1954,7 +2011,7 @@
     "emp": "Movida",
     "k": "MOVIDA PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 62813.14
+    "uv": 116089.96
    },
    {
     "c": "23F1688312",
@@ -2026,7 +2083,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11014.75
+    "uv": 58003.45
    },
    {
     "c": "23G0006601",
@@ -2042,7 +2099,7 @@
     "emp": "Banco Pan",
     "k": "BANCO PAN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 249152.18
+    "uv": 189700.9
    },
    {
     "c": "23G0009601",
@@ -2050,7 +2107,7 @@
     "emp": "Dimed",
     "k": "DIMED DISTRIBUIDORA DE MEDICAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 410367.99
+    "uv": 126885.13
    },
    {
     "c": "23G0990636",
@@ -2074,7 +2131,7 @@
     "emp": "Drogal",
     "k": "DROGAL FARMACEUTICA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16321.0
+    "uv": 8175.93
    },
    {
     "c": "23G1511349",
@@ -2090,7 +2147,7 @@
     "emp": "Bradesco",
     "k": "BANCO BRADESCO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3255275.31
+    "uv": 12923093.81
    },
    {
     "c": "23G1697526",
@@ -2138,7 +2195,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20523.95
+    "uv": 59556.09
    },
    {
     "c": "23H0190135",
@@ -2146,7 +2203,7 @@
     "emp": "Itaú Unibanco",
     "k": "ITAU UNIBANCO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1479992.62
+    "uv": 876066.01
    },
    {
     "c": "23H1070006",
@@ -2210,7 +2267,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2037173.6
+    "uv": 9352803.64
    },
    {
     "c": "23I0013201",
@@ -2226,7 +2283,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 134360.8
+    "uv": 15345.52
    },
    {
     "c": "23I1257218",
@@ -2242,7 +2299,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 587173.72
+    "uv": 323414.01
    },
    {
     "c": "23I1260682",
@@ -2250,7 +2307,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 72202.48
+    "uv": 361350.92
    },
    {
     "c": "23I1270600",
@@ -2274,7 +2331,7 @@
     "emp": "Iguatemi",
     "k": "IGUATEMI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 50158.02
+    "uv": 121080.48
    },
    {
     "c": "23J0019602",
@@ -2282,7 +2339,7 @@
     "emp": "Iguatemi",
     "k": "IGUATEMI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2070.59
+    "uv": 318872.05
    },
    {
     "c": "23J0019603",
@@ -2290,7 +2347,7 @@
     "emp": "Iguatemi",
     "k": "IGUATEMI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 82873.4
+    "uv": 3080.42
    },
    {
     "c": "23J0019604",
@@ -2298,7 +2355,7 @@
     "emp": "Iguatemi",
     "k": "IGUATEMI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2047.88
+    "uv": 36229.34
    },
    {
     "c": "23J0108650",
@@ -2306,7 +2363,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 29838.14
+    "uv": 37364.58
    },
    {
     "c": "23J1042731",
@@ -2322,7 +2379,7 @@
     "emp": "Movida",
     "k": "MOVIDA PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 98921.08
+    "uv": 9698.15
    },
    {
     "c": "23J1127331",
@@ -2330,7 +2387,7 @@
     "emp": "Movida",
     "k": "MOVIDA PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8962.75
+    "uv": 25178.76
    },
    {
     "c": "23J1142107",
@@ -2346,7 +2403,7 @@
     "emp": "Yduqs",
     "k": "YDUQS PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 103733.31
+    "uv": 35759.65
    },
    {
     "c": "23J1253082",
@@ -2354,7 +2411,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 126388.32
+    "uv": 215940.7
    },
    {
     "c": "23J1333602",
@@ -2362,7 +2419,15 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20485.45
+    "uv": 69610.1
+   },
+   {
+    "c": "23J1338137",
+    "t": "CRI",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 4245.58
    },
    {
     "c": "23J1428588",
@@ -2370,7 +2435,7 @@
     "emp": "Movida",
     "k": "MOVIDA PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1012100.93
+    "uv": 232520.54
    },
    {
     "c": "23J1654998",
@@ -2378,7 +2443,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10366.15
+    "uv": 101065.36
    },
    {
     "c": "23J1655144",
@@ -2386,7 +2451,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 33741.44
+    "uv": 3937.8
    },
    {
     "c": "23J1801379",
@@ -2394,7 +2459,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 901567.24
+    "uv": 115755.17
    },
    {
     "c": "23J2077851",
@@ -2410,7 +2475,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 114065.7
+    "uv": 15699.38
    },
    {
     "c": "23J2272828",
@@ -2434,7 +2499,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 287521.86
+    "uv": 278758.33
    },
    {
     "c": "23K0022037",
@@ -2450,7 +2515,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 22451.06
+    "uv": 10847.03
    },
    {
     "c": "23K0022065",
@@ -2482,7 +2547,7 @@
     "emp": "Aché",
     "k": "ACHE LABORATORIOS FARMACEUTICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 13515.54
+    "uv": 18508.49
    },
    {
     "c": "23K0344581",
@@ -2490,7 +2555,7 @@
     "emp": "Aché",
     "k": "ACHE LABORATORIOS FARMACEUTICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 27187.33
+    "uv": 159816.4
    },
    {
     "c": "23K1507871",
@@ -2514,7 +2579,7 @@
     "emp": "Elevações Portuárias",
     "k": "ELEVACOES PORTUARIAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 37634.53
+    "uv": 113408.72
    },
    {
     "c": "23K2348010",
@@ -2546,7 +2611,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 242413.17
+    "uv": 99578.47
    },
    {
     "c": "23L0014005",
@@ -2554,7 +2619,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 198320.68
+    "uv": 2260875.45
    },
    {
     "c": "23L0016008",
@@ -2562,7 +2627,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 455594.68
+    "uv": 181088.73
    },
    {
     "c": "23L0016009",
@@ -2570,7 +2635,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1893869.52
+    "uv": 151415.84
    },
    {
     "c": "23L0016205",
@@ -2626,7 +2691,7 @@
     "emp": "Faro Energy",
     "k": "FARO ENERGY PROJETOS SOLARES HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2730295.0
+    "uv": 2398120.72
    },
    {
     "c": "23L1279637",
@@ -2650,7 +2715,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5390.19
+    "uv": 5097.4
    },
    {
     "c": "23L2043099",
@@ -2658,7 +2723,7 @@
     "emp": "Unidas Locadora",
     "k": "UNIDAS LOCADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 13067.11
+    "uv": 766534.45
    },
    {
     "c": "23L2043165",
@@ -2666,7 +2731,7 @@
     "emp": "Unidas Locadora",
     "k": "UNIDAS LOCADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 74096.7
+    "uv": 542600.34
    },
    {
     "c": "23L2290714",
@@ -2690,7 +2755,7 @@
     "emp": "Apex Group DTVM",
     "k": "APEX GROUP DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 141824.98
+    "uv": 329614.39
    },
    {
     "c": "24A1781654",
@@ -2714,7 +2779,7 @@
     "emp": "BPGM PDC",
     "k": "BPGM PDC EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8117.14
+    "uv": 339443.46
    },
    {
     "c": "24A2532710",
@@ -2722,7 +2787,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 114643.51
+    "uv": 1824.7
    },
    {
     "c": "24A2721507",
@@ -2730,7 +2795,7 @@
     "emp": "Dasa",
     "k": "DIAGNOSTICOS DA AMERICA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 14530.18
+    "uv": 47707.64
    },
    {
     "c": "24A2947672",
@@ -2754,7 +2819,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 141981.06
+    "uv": 365290.58
    },
    {
     "c": "24B0011602",
@@ -2762,7 +2827,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1288840.28
+    "uv": 810278.79
    },
    {
     "c": "24B0011603",
@@ -2778,7 +2843,7 @@
     "emp": "Itaú Unibanco Holding",
     "k": "ITAU UNIBANCO HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 345147.32
+    "uv": 227681.0
    },
    {
     "c": "24B0012801",
@@ -2794,7 +2859,7 @@
     "emp": "Lavvi",
     "k": "LAVVI EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 30823.43
+    "uv": 49930.38
    },
    {
     "c": "24B0012803",
@@ -2802,7 +2867,7 @@
     "emp": "Lavvi",
     "k": "LAVVI EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 109457.92
+    "uv": 721404.49
    },
    {
     "c": "24B0013201",
@@ -2810,7 +2875,7 @@
     "emp": "Grupo Soma",
     "k": "SOMA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4100.91
+    "uv": 153514.28
    },
    {
     "c": "24B0013202",
@@ -2818,7 +2883,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 249505.3
+    "uv": 467904.08
    },
    {
     "c": "24B0013801",
@@ -2826,7 +2891,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 690.52
+    "uv": 38609.18
    },
    {
     "c": "24B1276213",
@@ -2850,7 +2915,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 211169.83
+    "uv": 99597.34
    },
    {
     "c": "24B1905156",
@@ -2858,7 +2923,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 171382.43
+    "uv": 58889.3
    },
    {
     "c": "24B2011344",
@@ -2882,7 +2947,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 608418.56
+    "uv": 924288.15
    },
    {
     "c": "24C0006003",
@@ -2890,7 +2955,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 154379.9
+    "uv": 1891403.29
    },
    {
     "c": "24C0006004",
@@ -2898,7 +2963,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10401.04
+    "uv": 23798.71
    },
    {
     "c": "24C0006005",
@@ -2906,7 +2971,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 409341.12
+    "uv": 428360.91
    },
    {
     "c": "24C1476175",
@@ -2938,7 +3003,7 @@
     "emp": "Helbor",
     "k": "HELBOR EMPREENDIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5814.53
+    "uv": 109007.79
    },
    {
     "c": "24C1638623",
@@ -2978,7 +3043,7 @@
     "emp": "Grupo Salta Educação",
     "k": "GRUPO SALTA EDUCACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 391787.66
+    "uv": 1724569.3
    },
    {
     "c": "24C2078604",
@@ -2986,7 +3051,7 @@
     "emp": "Grupo Salta Educação",
     "k": "GRUPO SALTA EDUCACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10926.75
+    "uv": 473901.48
    },
    {
     "c": "24C2144441",
@@ -2994,7 +3059,7 @@
     "emp": "Agibank",
     "k": "BANCO AGIBANK",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 441894.33
+    "uv": 14524.96
    },
    {
     "c": "24C2144589",
@@ -3002,7 +3067,7 @@
     "emp": "Agibank",
     "k": "BANCO AGIBANK",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2094105.0
+    "uv": 4041872.9
    },
    {
     "c": "24C2617029",
@@ -3018,7 +3083,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 737204.83
+    "uv": 644958.85
    },
    {
     "c": "24D0006603",
@@ -3026,7 +3091,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 102612.5
+    "uv": 500847.78
    },
    {
     "c": "24D0007011",
@@ -3034,7 +3099,23 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 155.44
+    "uv": 104.77
+   },
+   {
+    "c": "24D0781832",
+    "t": "CRI",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 49278.44
+   },
+   {
+    "c": "24D0781914",
+    "t": "CRI",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 15997.96
    },
    {
     "c": "24D2688431",
@@ -3058,15 +3139,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8138.96
-   },
-   {
-    "c": "24D2765715",
-    "t": "CRI",
-    "emp": "Cyrela Brazil Realty",
-    "k": "CYRELA BRAZIL REALTY",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2047507.78
+    "uv": 43872.84
    },
    {
     "c": "24D2858481",
@@ -3082,7 +3155,7 @@
     "emp": "Kallas",
     "k": "KALLAS INCORPORACOES E CONSTRUCOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4050.91
+    "uv": 99159.72
    },
    {
     "c": "24D2944110",
@@ -3101,20 +3174,12 @@
     "uv": 78027.16
    },
    {
-    "c": "24D3313378",
-    "t": "CRI",
-    "emp": "Província Securitizadora",
-    "k": "PROVINCIA DE SECURITIZACAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2442082.5
-   },
-   {
     "c": "24D3313855",
     "t": "CRI",
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2009.3
+    "uv": 44689.36
    },
    {
     "c": "24D3314465",
@@ -3133,12 +3198,36 @@
     "uv": 8112493.3
    },
    {
-    "c": "24D3464295",
+    "c": "24D3681252",
     "t": "CRI",
-    "emp": "Província Securitizadora",
-    "k": "PROVINCIA DE SECURITIZACAO",
+    "emp": "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+    "k": "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12332721.83
+    "uv": 19317.27
+   },
+   {
+    "c": "24D3691423",
+    "t": "CRI",
+    "emp": "True Securitizadora",
+    "k": "TRUE SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 83398.34
+   },
+   {
+    "c": "24D3691425",
+    "t": "CRI",
+    "emp": "True Securitizadora",
+    "k": "TRUE SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 44247.27
+   },
+   {
+    "c": "24D3691426",
+    "t": "CRI",
+    "emp": "True Securitizadora",
+    "k": "TRUE SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 44841.43
    },
    {
     "c": "24D5109591",
@@ -3170,7 +3259,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 18523325.26
+    "uv": 17984864.27
    },
    {
     "c": "24E1516530",
@@ -3210,7 +3299,7 @@
     "emp": "Hospital Sírio-Libanês",
     "k": "SOCIEDADE BENEFICENTE DE SENHORAS HOSPITAL SIRIO LIBANES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1357962.38
+    "uv": 1126856.04
    },
    {
     "c": "24E2205602",
@@ -3218,7 +3307,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 390222.24
+    "uv": 59862.31
    },
    {
     "c": "24E2213960",
@@ -3226,7 +3315,7 @@
     "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2736196.57
+    "uv": 47254.31
    },
    {
     "c": "24E2256413",
@@ -3266,7 +3355,7 @@
     "emp": "Maison Visconde",
     "k": "MAISON VISCONDE EMPREENDIMENTOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1431124.9
+    "uv": 6055.87
    },
    {
     "c": "24E2262952",
@@ -3290,7 +3379,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 42551.2
+    "uv": 52227.61
    },
    {
     "c": "24E2531061",
@@ -3298,7 +3387,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 761976.62
+    "uv": 353295.67
    },
    {
     "c": "24E2538087",
@@ -3306,7 +3395,15 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3.34
+    "uv": 5876.58
+   },
+   {
+    "c": "24E3066291",
+    "t": "CRI",
+    "emp": "Laticínio Deale",
+    "k": "LATICINIO DEALE",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 6824.26
    },
    {
     "c": "24E3617804",
@@ -3314,7 +3411,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 215191947.6
+    "uv": 137041766.86
    },
    {
     "c": "24E4671425",
@@ -3378,7 +3475,7 @@
     "emp": "Iguatemi Empresa de Shopping Centers",
     "k": "IGUATEMI EMPRESA DE SHOPPING CENTERS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 826699.53
+    "uv": 289042.81
    },
    {
     "c": "24F1126524",
@@ -3386,7 +3483,7 @@
     "emp": "Iguatemi Empresa de Shopping Centers",
     "k": "IGUATEMI EMPRESA DE SHOPPING CENTERS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1132383.62
+    "uv": 146714.3
    },
    {
     "c": "24F1236456",
@@ -3403,14 +3500,6 @@
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 78047.38
-   },
-   {
-    "c": "24F1532998",
-    "t": "CRI",
-    "emp": "Yuny",
-    "k": "YUNY INCORPORADORA HOLDING",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 88486603.82
    },
    {
     "c": "24F1584133",
@@ -3482,7 +3571,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5440204.93
+    "uv": 7103867.44
    },
    {
     "c": "24G02736838",
@@ -3490,7 +3579,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 287849.44
+    "uv": 296587.02
    },
    {
     "c": "24G02736839",
@@ -3498,7 +3587,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 338356.19
+    "uv": 257983.19
    },
    {
     "c": "24G02736840",
@@ -3506,7 +3595,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 526541.47
+    "uv": 799517.41
    },
    {
     "c": "24G02736841",
@@ -3514,7 +3603,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 43678.4
+    "uv": 151766.8
    },
    {
     "c": "24G02736842",
@@ -3522,7 +3611,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1030525.74
+    "uv": 290997.26
    },
    {
     "c": "24G02736843",
@@ -3530,7 +3619,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 225964.57
+    "uv": 1363787.49
    },
    {
     "c": "24G02736844",
@@ -3538,7 +3627,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1029631.13
+    "uv": 458620.79
    },
    {
     "c": "24G02736845",
@@ -3546,7 +3635,7 @@
     "emp": "BTG Pactual Commodities (BTG Sertrading)",
     "k": "BTG PACTUAL COMMODITIES SERTRADING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1111699.63
+    "uv": 2220588.08
    },
    {
     "c": "24G1249772",
@@ -3554,7 +3643,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 28972.96
+    "uv": 33605.44
    },
    {
     "c": "24G1255391",
@@ -3562,7 +3651,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3411.99
+    "uv": 17129.94
    },
    {
     "c": "24G1557250",
@@ -3570,7 +3659,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12565085.21
+    "uv": 130851.58
    },
    {
     "c": "24G1627395",
@@ -3586,7 +3675,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 323845.59
+    "uv": 18219.5
    },
    {
     "c": "24G1674003",
@@ -3594,7 +3683,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1803671.48
+    "uv": 12041.03
    },
    {
     "c": "24G1674077",
@@ -3602,7 +3691,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1060593.96
+    "uv": 31807.55
    },
    {
     "c": "24G1769360",
@@ -3610,7 +3699,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 18787.7
+    "uv": 3782.72
    },
    {
     "c": "24G1896218",
@@ -3634,7 +3723,7 @@
     "emp": "Laticínio Deale",
     "k": "LATICINIO DEALE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3023.87
+    "uv": 74581.1
    },
    {
     "c": "24G1970700",
@@ -3642,7 +3731,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11604.86
+    "uv": 7761.66
    },
    {
     "c": "24G2100031",
@@ -3650,7 +3739,7 @@
     "emp": "Almeida Junior",
     "k": "ALMEIDA JUNIOR SHOPPING CENTERS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 201758.21
+    "uv": 347365.74
    },
    {
     "c": "24G2730555",
@@ -3667,6 +3756,14 @@
     "k": "BAUTEN CABO BRANCO MAR",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 199163.23
+   },
+   {
+    "c": "24G2741428",
+    "t": "CRI",
+    "emp": "Bauten Cabo Branco Mar",
+    "k": "BAUTEN CABO BRANCO MAR",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 159771.16
    },
    {
     "c": "24G2741429",
@@ -3698,7 +3795,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8029.08
+    "uv": 4025.5
    },
    {
     "c": "24G4060990",
@@ -3722,7 +3819,7 @@
     "emp": "Plano&Plano Desenvolvimento Imobiliário S.A.",
     "k": "PLANO PLANO DESENVOLVIMENTO IMOBILIARIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 336074.91
+    "uv": 400329.31
    },
    {
     "c": "24H0022053",
@@ -3730,7 +3827,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 58903.03
+    "uv": 1437209.29
    },
    {
     "c": "24H0022054",
@@ -3738,7 +3835,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 58032.68
+    "uv": 68353.49
    },
    {
     "c": "24H0031235",
@@ -3762,7 +3859,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 101812.04
+    "uv": 386414.48
    },
    {
     "c": "24H1685087",
@@ -3770,7 +3867,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 72464.46
+    "uv": 114598.29
    },
    {
     "c": "24H2012907",
@@ -3794,7 +3891,15 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 22320.28
+    "uv": 89575.96
+   },
+   {
+    "c": "24H2367531",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 412936.89
    },
    {
     "c": "24H2379427",
@@ -3818,7 +3923,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 61544.69
+    "uv": 5816051.89
    },
    {
     "c": "24I01531624",
@@ -3826,7 +3931,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12600.26
+    "uv": 152041.26
    },
    {
     "c": "24I1177541",
@@ -3834,15 +3939,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 482418.92
-   },
-   {
-    "c": "24I1243199",
-    "t": "CRI",
-    "emp": "Província Securitizadora",
-    "k": "PROVINCIA DE SECURITIZACAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2681550.6
+    "uv": 273735.44
    },
    {
     "c": "24I1345178",
@@ -3850,7 +3947,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7319.96
+    "uv": 76153.0
    },
    {
     "c": "24I1419236",
@@ -3858,7 +3955,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11.12
+    "uv": 10.69
    },
    {
     "c": "24I1475522",
@@ -3901,6 +3998,14 @@
     "uv": 28551.9
    },
    {
+    "c": "24I1656558",
+    "t": "CRI",
+    "emp": "Parque dos Ingleses Londres",
+    "k": "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 27183.84
+   },
+   {
     "c": "24I1656914",
     "t": "CRI",
     "emp": "VLP Empreendimento Imobiliário",
@@ -3917,12 +4022,20 @@
     "uv": 8363088.6
    },
    {
+    "c": "24I1715107",
+    "t": "CRI",
+    "emp": "Parque dos Ingleses Londres",
+    "k": "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 13975.03
+   },
+   {
     "c": "24I1715165",
     "t": "CRI",
     "emp": "Parque dos Ingleses Londres",
     "k": "PARQUE DOS INGLESES LONDRES EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25764.22
+    "uv": 20005.4
    },
    {
     "c": "24I1768824",
@@ -3938,7 +4051,15 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 44473.29
+    "uv": 73718.7
+   },
+   {
+    "c": "24I1827028",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 345581.75
    },
    {
     "c": "24I1980417",
@@ -3946,7 +4067,7 @@
     "emp": "True Securitizadora",
     "k": "TRUE SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4751.81
+    "uv": 126036.76
    },
    {
     "c": "24I2268708",
@@ -3954,7 +4075,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2780128.83
+    "uv": 217947.21
    },
    {
     "c": "24I2428437",
@@ -3962,7 +4083,7 @@
     "emp": "Cashme",
     "k": "CASHME SOLUCOES FINANCEIRAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 73937.46
+    "uv": 109831.29
    },
    {
     "c": "24I2429043",
@@ -3970,7 +4091,7 @@
     "emp": "Cashme",
     "k": "CASHME SOLUCOES FINANCEIRAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21996.24
+    "uv": 19451.6
    },
    {
     "c": "24I2431440",
@@ -3978,7 +4099,7 @@
     "emp": "FS Infraestrutura",
     "k": "FS INFRAESTRUTURA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25017464.57
+    "uv": 688999.14
    },
    {
     "c": "24J0943210",
@@ -3986,7 +4107,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 13947.0
+    "uv": 1677933.82
    },
    {
     "c": "24J0943225",
@@ -3994,7 +4115,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3996.04
+    "uv": 2002.33
    },
    {
     "c": "24J0943229",
@@ -4005,12 +4126,12 @@
     "uv": 2125.93
    },
    {
-    "c": "24J2248382",
+    "c": "24J2139130",
     "t": "CRI",
-    "emp": "Bari Securitizadora",
-    "k": "BARI SECURITIZADORA",
+    "emp": "Canal Securitizadora",
+    "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2877362.4
+    "uv": 57368.66
    },
    {
     "c": "24J2335548",
@@ -4042,7 +4163,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 42656.96
+    "uv": 129450.27
    },
    {
     "c": "24J2539958",
@@ -4098,7 +4219,7 @@
     "emp": "Lavvi",
     "k": "LAVVI EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1364103.32
+    "uv": 57385.38
    },
    {
     "c": "24J5164619",
@@ -4114,7 +4235,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 43362.02
+    "uv": 27913.37
    },
    {
     "c": "24J5247661",
@@ -4122,7 +4243,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 19902.49
+    "uv": 229898.62
    },
    {
     "c": "24J8411228",
@@ -4130,7 +4251,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 106421.42
+    "uv": 15016.75
    },
    {
     "c": "24K0003001",
@@ -4138,7 +4259,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 147485.63
+    "uv": 53180.98
    },
    {
     "c": "24K0003002",
@@ -4146,7 +4267,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 13291.16
+    "uv": 53373.01
    },
    {
     "c": "24K1255993",
@@ -4154,7 +4275,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 22040.64
+    "uv": 159861.66
    },
    {
     "c": "24K1302245",
@@ -4210,7 +4331,7 @@
     "emp": "Artesanal Recebíveis Imobiliários FIDC",
     "k": "ARTESANAL RECEBIVEIS IMOBILIARIOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE L",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 113793.27
+    "uv": 302979.42
    },
    {
     "c": "24K2582816",
@@ -4218,7 +4339,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 384603.36
+    "uv": 131236.02
    },
    {
     "c": "24K3051531",
@@ -4258,7 +4379,7 @@
     "emp": "Bivi",
     "k": "BIVI HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 155587.68
+    "uv": 105550.82
    },
    {
     "c": "24L0004004",
@@ -4274,7 +4395,7 @@
     "emp": "Bivi",
     "k": "BIVI HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 86697.83
+    "uv": 38693.81
    },
    {
     "c": "24L0004424",
@@ -4330,7 +4451,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2219604.2
+    "uv": 349267.74
    },
    {
     "c": "24L1957424",
@@ -4338,7 +4459,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 543157.18
+    "uv": 2106929.46
    },
    {
     "c": "24L1964965",
@@ -4346,7 +4467,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 46935.12
+    "uv": 1568.32
    },
    {
     "c": "24L2014595",
@@ -4354,7 +4475,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11329591.69
+    "uv": 2010942.17
    },
    {
     "c": "24L2093500",
@@ -4370,7 +4491,7 @@
     "emp": "23 de Maio",
     "k": "23 DE MAIO EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2317652.52
+    "uv": 152945.48
    },
    {
     "c": "24L2169426",
@@ -4378,7 +4499,7 @@
     "emp": "Pio Ditolvo",
     "k": "PIO DITOLVO EMPREENDIMENTO IMOBILIARIO SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 45483.47
+    "uv": 491784.09
    },
    {
     "c": "24L2170982",
@@ -4410,7 +4531,7 @@
     "emp": "Aikon",
     "k": "AIKON EMPREENDIMENTOS IMOBILIARIOS SCP",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 221547.31
+    "uv": 2204.58
    },
    {
     "c": "24L2316848",
@@ -4426,7 +4547,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 89028.9
+    "uv": 718831.13
    },
    {
     "c": "24L2323039",
@@ -4442,7 +4563,7 @@
     "emp": "BPGM PDC",
     "k": "BPGM PDC EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6055.23
+    "uv": 338606.9
    },
    {
     "c": "24L2429377",
@@ -4466,7 +4587,7 @@
     "emp": "Laticínio Deale",
     "k": "LATICINIO DEALE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 30313.32
+    "uv": 161418.04
    },
    {
     "c": "24L2500157",
@@ -4485,20 +4606,12 @@
     "uv": 41948.46
    },
    {
-    "c": "24L2500955",
-    "t": "CRI",
-    "emp": "Província Securitizadora",
-    "k": "PROVINCIA DE SECURITIZACAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 32515751.46
-   },
-   {
     "c": "24L2609853",
     "t": "CRI",
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1931.28
+    "uv": 46453.26
    },
    {
     "c": "24L2711488",
@@ -4514,7 +4627,31 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 800395.51
+    "uv": 171678.14
+   },
+   {
+    "c": "24L2714981",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 61924.83
+   },
+   {
+    "c": "24L2714982",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 6060.66
+   },
+   {
+    "c": "24L2714983",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 56579.8
    },
    {
     "c": "24L2720216",
@@ -4557,6 +4694,14 @@
     "uv": 11422296.49
    },
    {
+    "c": "24L2932831",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 4401.2
+   },
+   {
     "c": "24L2959379",
     "t": "CRI",
     "emp": "Canal Securitizadora",
@@ -4586,7 +4731,7 @@
     "emp": "Trade Center Primavera",
     "k": "TRADE CENTER PRIMAVERA SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 147909.63
+    "uv": 160254.04
    },
    {
     "c": "24L3235638",
@@ -4594,7 +4739,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4820.14
+    "uv": 144839.29
    },
    {
     "c": "24L3363976",
@@ -4618,7 +4763,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8698.84
+    "uv": 76334.05
    },
    {
     "c": "25A1296532",
@@ -4634,7 +4779,7 @@
     "emp": "BR Malls",
     "k": "BR MALLS PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 84614.95
+    "uv": 1257217.0
    },
    {
     "c": "25A1527197",
@@ -4642,7 +4787,7 @@
     "emp": "BR Malls",
     "k": "BR MALLS PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1461996.71
+    "uv": 2400530.05
    },
    {
     "c": "25A1801229",
@@ -4658,7 +4803,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 133890.59
+    "uv": 69045.11
    },
    {
     "c": "25A1904683",
@@ -4666,7 +4811,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 89858.99
+    "uv": 23997.07
    },
    {
     "c": "25A1945746",
@@ -4674,7 +4819,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 256245.07
+    "uv": 161113.99
    },
    {
     "c": "25A1946537",
@@ -4682,7 +4827,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 227782.36
+    "uv": 283662.59
    },
    {
     "c": "25A2376156",
@@ -4691,6 +4836,30 @@
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 31020.85
+   },
+   {
+    "c": "25A3212043",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 159954.74
+   },
+   {
+    "c": "25A3684481",
+    "t": "CRI",
+    "emp": "Província Securitizadora",
+    "k": "PROVINCIA DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 2016690.47
+   },
+   {
+    "c": "25A3721252",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 234165.52
    },
    {
     "c": "25A3835544",
@@ -4706,7 +4875,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 273468.9
+    "uv": 173095.8
    },
    {
     "c": "25A3992922",
@@ -4722,7 +4891,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 186678.98
+    "uv": 165156.22
    },
    {
     "c": "25B0012202",
@@ -4730,15 +4899,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3817.55
-   },
-   {
-    "c": "25B0013406",
-    "t": "CRI",
-    "emp": "Direcional",
-    "k": "DIRECIONAL ENGENHARIA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 681217.54
+    "uv": 13534.19
    },
    {
     "c": "25B0013407",
@@ -4754,7 +4915,7 @@
     "emp": "Direcional",
     "k": "DIRECIONAL ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 66528.13
+    "uv": 907132.4
    },
    {
     "c": "25B1736622",
@@ -4762,7 +4923,7 @@
     "emp": "Prima Empreendimentos Inovadores",
     "k": "PRIMA EMPREENDIMENTOS INOVADORES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 401800.44
+    "uv": 160604.04
    },
    {
     "c": "25B2022040",
@@ -4786,7 +4947,7 @@
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 398527.69
+    "uv": 1610420.63
    },
    {
     "c": "25B2608998",
@@ -4794,7 +4955,7 @@
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1514452.06
+    "uv": 395694.14
    },
    {
     "c": "25B2793257",
@@ -4818,7 +4979,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4615941.27
+    "uv": 2024569.13
    },
    {
     "c": "25B3110439",
@@ -4826,7 +4987,7 @@
     "emp": "Iguatemi PPPH",
     "k": "IGUATEMI PPPH PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 374388.69
+    "uv": 647932.99
    },
    {
     "c": "25B3165838",
@@ -4834,7 +4995,7 @@
     "emp": "Mais Armazém",
     "k": "MAIS ARMAZEM",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 36150.43
+    "uv": 2108.82
    },
    {
     "c": "25B3323728",
@@ -4874,7 +5035,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 345517.05
+    "uv": 1059808.58
    },
    {
     "c": "25C0023404",
@@ -4882,7 +5043,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1384864.34
+    "uv": 833205.31
    },
    {
     "c": "25C0023405",
@@ -4890,7 +5051,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 304522.69
+    "uv": 400283.34
    },
    {
     "c": "25C0023406",
@@ -4898,7 +5059,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 257831.25
+    "uv": 914022.15
    },
    {
     "c": "25C0023407",
@@ -4962,7 +5123,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 189306.32
+    "uv": 474297.25
    },
    {
     "c": "25C3830957",
@@ -4970,7 +5131,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 460303.38
+    "uv": 402896.81
    },
    {
     "c": "25C3846858",
@@ -4986,7 +5147,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1581.78
+    "uv": 12465.92
    },
    {
     "c": "25C3933894",
@@ -5002,7 +5163,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 262383.8
+    "uv": 77756.21
    },
    {
     "c": "25D0270955",
@@ -5010,7 +5171,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 71394.7
+    "uv": 93739.05
    },
    {
     "c": "25D0271049",
@@ -5018,7 +5179,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 263441.56
+    "uv": 517735.67
    },
    {
     "c": "25D1678098",
@@ -5037,6 +5198,14 @@
     "uv": 35363.31
    },
    {
+    "c": "25D1908716",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 159715.0
+   },
+   {
     "c": "25D1908717",
     "t": "CRI",
     "emp": "Riza Securitizadora",
@@ -5053,12 +5222,20 @@
     "uv": 19122.64
    },
    {
+    "c": "25D2260589",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 25364.41
+   },
+   {
     "c": "25D2260590",
     "t": "CRI",
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16143.63
+    "uv": 45212.0
    },
    {
     "c": "25D2260591",
@@ -5067,6 +5244,30 @@
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 34669.64
+   },
+   {
+    "c": "25D2260592",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 8452.6
+   },
+   {
+    "c": "25D2260593",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 62451.79
+   },
+   {
+    "c": "25D2260594",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 14799.72
    },
    {
     "c": "25D2932713",
@@ -5114,7 +5315,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 45436.09
+    "uv": 19932.64
    },
    {
     "c": "25D4148960",
@@ -5138,7 +5339,7 @@
     "emp": "Trade Center Primavera",
     "k": "TRADE CENTER PRIMAVERA SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4039.52
+    "uv": 161219.8
    },
    {
     "c": "25E0012805",
@@ -5146,7 +5347,7 @@
     "emp": "Nortis",
     "k": "NORTIS INCORPORADORA E CONSTRUTORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25289.3
+    "uv": 345983.97
    },
    {
     "c": "25E0013296",
@@ -5157,12 +5358,28 @@
     "uv": 601521.44
    },
    {
+    "c": "25E0013353",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 39723.42
+   },
+   {
+    "c": "25E0013354",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 45822.78
+   },
+   {
     "c": "25E0013355",
     "t": "CRI",
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 18044.28
+    "uv": 85785.12
    },
    {
     "c": "25E0053938",
@@ -5170,7 +5387,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 249635.35
+    "uv": 43912.81
    },
    {
     "c": "25E0175587",
@@ -5178,7 +5395,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 35776.88
+    "uv": 293750.25
    },
    {
     "c": "25E0186266",
@@ -5194,7 +5411,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 703.96
+    "uv": 47376.03
    },
    {
     "c": "25E2914005",
@@ -5210,7 +5427,7 @@
     "emp": "Kanastra Securitizadora",
     "k": "KANASTRA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 314694.56
+    "uv": 58834.5
    },
    {
     "c": "25E3131393",
@@ -5274,7 +5491,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 118189.79
+    "uv": 18859.42
    },
    {
     "c": "25E4068927",
@@ -5282,7 +5499,7 @@
     "emp": "BLVD Alti",
     "k": "BLVD ALTI EMPREENDIMENTO IMOBILIARIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 33022573.93
+    "uv": 14149390.56
    },
    {
     "c": "25E4343185",
@@ -5306,7 +5523,7 @@
     "emp": "RL80 Direcional",
     "k": "RL80 DIRECIONAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 417868.72
+    "uv": 29768.59
    },
    {
     "c": "25F0010602",
@@ -5314,7 +5531,7 @@
     "emp": "Prati-Donaduzzi",
     "k": "PRATI DONADUZZI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1053465.55
+    "uv": 2889.91
    },
    {
     "c": "25F0010603",
@@ -5322,7 +5539,7 @@
     "emp": "Prati-Donaduzzi",
     "k": "PRATI DONADUZZI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 138968.8
+    "uv": 152908.41
    },
    {
     "c": "25F0010604",
@@ -5346,7 +5563,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 124.68
+    "uv": 772.51
    },
    {
     "c": "25F2091336",
@@ -5354,7 +5571,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 26626.49
+    "uv": 54756.45
    },
    {
     "c": "25F2199910",
@@ -5370,7 +5587,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 174277.99
+    "uv": 384972.08
    },
    {
     "c": "25F2734746",
@@ -5386,7 +5603,7 @@
     "emp": "All Wert",
     "k": "ALL WERT INCORPORACAO E URBANISMO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 106566.14
+    "uv": 80494.06
    },
    {
     "c": "25F2931000",
@@ -5402,7 +5619,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 44745363.72
+    "uv": 39531444.7
    },
    {
     "c": "25F3429327",
@@ -5442,7 +5659,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 15034.24
+    "uv": 165043.86
    },
    {
     "c": "25F8630698",
@@ -5450,7 +5667,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20110.76
+    "uv": 2188006.02
    },
    {
     "c": "25F8639787",
@@ -5466,7 +5683,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 30018.53
+    "uv": 84731.83
    },
    {
     "c": "25G0013802",
@@ -5482,7 +5699,7 @@
     "emp": "Direcional",
     "k": "DIRECIONAL ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 58172.62
+    "uv": 764288.64
    },
    {
     "c": "25G0658368",
@@ -5490,7 +5707,7 @@
     "emp": "Direcional",
     "k": "DIRECIONAL ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 396624.46
+    "uv": 323809.39
    },
    {
     "c": "25G0658369",
@@ -5498,7 +5715,7 @@
     "emp": "Direcional",
     "k": "DIRECIONAL ENGENHARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 40499.42
+    "uv": 94206.37
    },
    {
     "c": "25G0658978",
@@ -5522,7 +5739,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 107494.97
+    "uv": 129498.91
    },
    {
     "c": "25G1027308",
@@ -5530,7 +5747,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 454879.04
+    "uv": 121258.79
    },
    {
     "c": "25G1027309",
@@ -5538,7 +5755,7 @@
     "emp": "Travessia Securitizadora",
     "k": "TRAVESSIA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 267827.33
+    "uv": 581562.92
    },
    {
     "c": "25G3335082",
@@ -5546,15 +5763,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2026.86
-   },
-   {
-    "c": "25G3629974",
-    "t": "CRI",
-    "emp": "Plano&Plano II",
-    "k": "PLANO E PLANO II",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2867544.68
+    "uv": 2101.48
    },
    {
     "c": "25G3886810",
@@ -5570,7 +5779,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8054.68
+    "uv": 161629.49
    },
    {
     "c": "25G5109813",
@@ -5578,7 +5787,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 259664.8
+    "uv": 506015.71
    },
    {
     "c": "25G5109913",
@@ -5586,7 +5795,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 118497.03
+    "uv": 94008.49
    },
    {
     "c": "25G5121905",
@@ -5594,7 +5803,7 @@
     "emp": "MRV",
     "k": "MRV ENGENHARIA E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 65413.74
+    "uv": 38855.95
    },
    {
     "c": "25G5313963",
@@ -5605,12 +5814,20 @@
     "uv": 103413.23
    },
    {
+    "c": "25G5628202",
+    "t": "CRI",
+    "emp": "Vert Companhia Securitizadora",
+    "k": "VERT SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 4066474.24
+   },
+   {
     "c": "25G5827604",
     "t": "CRI",
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 877967.02
+    "uv": 395163.6
    },
    {
     "c": "25G5830819",
@@ -5634,7 +5851,7 @@
     "emp": "Brasil Terrenos",
     "k": "BRASIL TERRENOS HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 180119.22
+    "uv": 343670.61
    },
    {
     "c": "25H04001266",
@@ -5642,7 +5859,7 @@
     "emp": "Klabin",
     "k": "KLABIN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 541789.53
+    "uv": 72957.0
    },
    {
     "c": "25H04002165",
@@ -5650,7 +5867,7 @@
     "emp": "Klabin",
     "k": "KLABIN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 526288.51
+    "uv": 1283640.06
    },
    {
     "c": "25H04807078",
@@ -5674,7 +5891,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 27569.14
+    "uv": 1918.53
    },
    {
     "c": "25H2744350",
@@ -5690,7 +5907,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 101194.66
+    "uv": 344645.63
    },
    {
     "c": "25H3909840",
@@ -5733,12 +5950,20 @@
     "uv": 41435437.76
    },
    {
+    "c": "25H5087307",
+    "t": "CRI",
+    "emp": "Bari Securitizadora",
+    "k": "BARI SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 1684.61
+   },
+   {
     "c": "25I0014209",
     "t": "CRI",
     "emp": "Multiplan",
     "k": "MULTIPLAN EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 493821.23
+    "uv": 2317931.1
    },
    {
     "c": "25I0014418",
@@ -5746,7 +5971,7 @@
     "emp": "GNI64 RJ",
     "k": "GNI64 RJ EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 63949.22
+    "uv": 696250.46
    },
    {
     "c": "25I0014421",
@@ -5754,7 +5979,7 @@
     "emp": "GNI64 RJ",
     "k": "GNI64 RJ EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 63696.56
+    "uv": 88664.72
    },
    {
     "c": "25I02597050",
@@ -5762,7 +5987,7 @@
     "emp": "Suzano",
     "k": "SUZANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 23911.62
+    "uv": 116309.43
    },
    {
     "c": "25I02597637",
@@ -5770,7 +5995,7 @@
     "emp": "Suzano",
     "k": "SUZANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 248427.05
+    "uv": 183484.36
    },
    {
     "c": "25I02598074",
@@ -5778,7 +6003,7 @@
     "emp": "Suzano",
     "k": "SUZANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 61430.79
+    "uv": 339488.49
    },
    {
     "c": "25I04005166",
@@ -5789,12 +6014,28 @@
     "uv": 87041.62
    },
    {
+    "c": "25I1899772",
+    "t": "CRI",
+    "emp": "Bari Securitizadora",
+    "k": "BARI SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 327858.92
+   },
+   {
+    "c": "25I2145967",
+    "t": "CRI",
+    "emp": "Bari Securitizadora",
+    "k": "BARI SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 18487.13
+   },
+   {
     "c": "25I2146381",
     "t": "CRI",
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4711977.81
+    "uv": 483616.46
    },
    {
     "c": "25I2423667",
@@ -5938,7 +6179,7 @@
     "emp": "Adolpho Lindenberg",
     "k": "CONSTRUTORA ADOLPHO LINDENBERG",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 150573.28
+    "uv": 452203.09
    },
    {
     "c": "25I4892151",
@@ -5946,7 +6187,7 @@
     "emp": "Adolpho Lindenberg",
     "k": "CONSTRUTORA ADOLPHO LINDENBERG",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12173.94
+    "uv": 8138.36
    },
    {
     "c": "25J0408858",
@@ -5979,14 +6220,6 @@
     "k": "NM KSM LOG 1 EMPREENDIMENTOS LOGISTICOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 7204122.23
-   },
-   {
-    "c": "25J2486442",
-    "t": "CRI",
-    "emp": "Marselha",
-    "k": "MARSELHA EMPREENDIMENTOS IMOBILIARIOS",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6167690.15
    },
    {
     "c": "25J2626646",
@@ -6042,7 +6275,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1868519.3
+    "uv": 10813825.27
    },
    {
     "c": "25J2931803",
@@ -6050,7 +6283,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21684.29
+    "uv": 92444.31
    },
    {
     "c": "25J2958608",
@@ -6066,7 +6299,7 @@
     "emp": "Lavvi",
     "k": "LAVVI EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2090083.01
+    "uv": 157875.06
    },
    {
     "c": "25J3035137",
@@ -6106,7 +6339,7 @@
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 29766.4
+    "uv": 112899.79
    },
    {
     "c": "25J4545788",
@@ -6114,7 +6347,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6221.46
+    "uv": 246460.89
    },
    {
     "c": "25J4548658",
@@ -6122,7 +6355,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9200.62
+    "uv": 172265.56
    },
    {
     "c": "25J4652042",
@@ -6130,7 +6363,7 @@
     "emp": "Leverage Securitizadora",
     "k": "LEVERAGE SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1529653.55
+    "uv": 283630.07
    },
    {
     "c": "25J4653545",
@@ -6138,7 +6371,7 @@
     "emp": "Leverage Securitizadora",
     "k": "LEVERAGE SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7595799.49
+    "uv": 635653.24
    },
    {
     "c": "25J5351986",
@@ -6162,7 +6395,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6989.52
+    "uv": 79299.93
    },
    {
     "c": "25J5363794",
@@ -6202,7 +6435,7 @@
     "emp": "EZTEC",
     "k": "EZ TEC EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 206549.81
+    "uv": 2160296.81
    },
    {
     "c": "25K0012821",
@@ -6210,7 +6443,7 @@
     "emp": "EZTEC",
     "k": "EZ TEC EMPREENDIMENTOS E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 164729.52
+    "uv": 517046.29
    },
    {
     "c": "25K0169946",
@@ -6226,7 +6459,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 28052.06
+    "uv": 82818.78
    },
    {
     "c": "25K2451016",
@@ -6234,7 +6467,7 @@
     "emp": "Monetar DTVM",
     "k": "MONETAR DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41076.75
+    "uv": 4572.52
    },
    {
     "c": "25K2476340",
@@ -6306,7 +6539,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 381805.85
+    "uv": 155861.56
    },
    {
     "c": "25K3380934",
@@ -6314,7 +6547,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 316161.83
+    "uv": 9553.28
    },
    {
     "c": "25K3380950",
@@ -6322,7 +6555,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 94213.9
+    "uv": 24605.08
    },
    {
     "c": "25K3382311",
@@ -6338,7 +6571,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 52952.87
+    "uv": 20773.29
    },
    {
     "c": "25K3382870",
@@ -6346,7 +6579,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 63360.08
+    "uv": 170357.5
    },
    {
     "c": "25K3383342",
@@ -6354,7 +6587,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 109493.89
+    "uv": 1943587.99
    },
    {
     "c": "25K3386828",
@@ -6362,7 +6595,7 @@
     "emp": "Beton 01",
     "k": "BETON 01 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 416717.36
+    "uv": 154011.28
    },
    {
     "c": "25K3391464",
@@ -6378,7 +6611,7 @@
     "emp": "Bivi",
     "k": "BIVI HOLDING",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7264.27
+    "uv": 146638.84
    },
    {
     "c": "25K3397629",
@@ -6418,7 +6651,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 15030.11
+    "uv": 76350.24
    },
    {
     "c": "25K3663309",
@@ -6426,7 +6659,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 142618.32
+    "uv": 80365.31
    },
    {
     "c": "25K3665384",
@@ -6434,7 +6667,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11169.99
+    "uv": 50889.32
    },
    {
     "c": "25K3666289",
@@ -6450,7 +6683,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 53773.12
+    "uv": 92594.68
    },
    {
     "c": "25K3667541",
@@ -6458,7 +6691,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 149224.91
+    "uv": 20538.61
    },
    {
     "c": "25K3668030",
@@ -6466,7 +6699,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 303357.08
+    "uv": 109153.8
    },
    {
     "c": "25K3668419",
@@ -6482,7 +6715,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 31098.08
+    "uv": 3250081.63
    },
    {
     "c": "25K3753716",
@@ -6538,7 +6771,7 @@
     "emp": "Nortis",
     "k": "NORTIS INCORPORADORA E CONSTRUTORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 98290.44
+    "uv": 45866.5
    },
    {
     "c": "25L0014618",
@@ -6546,7 +6779,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 453209.19
+    "uv": 99562.92
    },
    {
     "c": "25L0158987",
@@ -6554,7 +6787,7 @@
     "emp": "G.C.",
     "k": "G C PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9175999.05
+    "uv": 2423438.39
    },
    {
     "c": "25L02629706",
@@ -6562,7 +6795,7 @@
     "emp": "Duratex Florestal",
     "k": "DURATEX FLORESTAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3448003.24
+    "uv": 1489677.16
    },
    {
     "c": "25L0402535",
@@ -6586,7 +6819,7 @@
     "emp": "BRZ Empreendimentos e Construções",
     "k": "BRZ EMPREENDIMENTOS E CONSTRUCOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 69164.12
+    "uv": 41603.07
    },
    {
     "c": "25L2191972",
@@ -6594,7 +6827,7 @@
     "emp": "BRZ Empreendimentos e Construções",
     "k": "BRZ EMPREENDIMENTOS E CONSTRUCOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 108885.68
+    "uv": 53649.01
    },
    {
     "c": "25L2191977",
@@ -6610,7 +6843,7 @@
     "emp": "BRZ Empreendimentos e Construções",
     "k": "BRZ EMPREENDIMENTOS E CONSTRUCOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5924.7
+    "uv": 5937.84
    },
    {
     "c": "25L2385071",
@@ -6618,7 +6851,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 628007.73
+    "uv": 1597999.96
    },
    {
     "c": "25L2398303",
@@ -6626,7 +6859,7 @@
     "emp": "Pacaembu",
     "k": "PACAEMBU CONSTRUTORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 199692.38
+    "uv": 303456.52
    },
    {
     "c": "25L2399538",
@@ -6634,7 +6867,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2527851.33
+    "uv": 6858056.48
    },
    {
     "c": "25L2402882",
@@ -6674,7 +6907,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 26350.34
+    "uv": 80988.72
    },
    {
     "c": "25L2721516",
@@ -6706,7 +6939,7 @@
     "emp": "Even",
     "k": "EVEN CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25760195.88
+    "uv": 473323.45
    },
    {
     "c": "25L3129615",
@@ -6757,6 +6990,14 @@
     "uv": 101029554.86
    },
    {
+    "c": "25L3581217",
+    "t": "CRI",
+    "emp": "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
+    "k": "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 9692000.0
+   },
+   {
     "c": "25L3689636",
     "t": "CRI",
     "emp": "Leverage Securitizadora",
@@ -6778,7 +7019,7 @@
     "emp": "Assaí (Sendas)",
     "k": "SENDAS DISTRIBUIDORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10541.56
+    "uv": 254233.64
    },
    {
     "c": "25L4042919",
@@ -6794,7 +7035,7 @@
     "emp": "Patriani Incorporação 38",
     "k": "PATRIANI INCORPORACAO 38 SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 283871.91
+    "uv": 108584.77
    },
    {
     "c": "25L4153713",
@@ -6802,7 +7043,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8091308.39
+    "uv": 3200680.8
    },
    {
     "c": "25L4477754",
@@ -6866,7 +7107,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 254101.89
+    "uv": 131399.43
    },
    {
     "c": "26A3075493",
@@ -6906,7 +7147,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 97644.61
+    "uv": 111694.06
    },
    {
     "c": "26B0022014",
@@ -6914,7 +7155,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 177963.15
+    "uv": 385990.88
    },
    {
     "c": "26B0022015",
@@ -6978,7 +7219,7 @@
     "emp": "Leverage Securitizadora",
     "k": "LEVERAGE SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6040597.27
+    "uv": 18187.24
    },
    {
     "c": "26B5378803",
@@ -7002,7 +7243,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 22348.0
+    "uv": 10639.14
    },
    {
     "c": "26C0014206",
@@ -7010,7 +7251,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10.45
+    "uv": 189933.97
    },
    {
     "c": "26C2473563",
@@ -7058,7 +7299,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 42837.73
+    "uv": 76519.85
    },
    {
     "c": "26C3169856",
@@ -7066,7 +7307,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 136760.32
+    "uv": 47367.98
    },
    {
     "c": "26C3170159",
@@ -7074,7 +7315,7 @@
     "emp": "Allos",
     "k": "ALLOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 409599.99
+    "uv": 6676476.83
    },
    {
     "c": "26C3200414",
@@ -7109,6 +7350,14 @@
     "uv": 8753361.22
    },
    {
+    "c": "26C4374746",
+    "t": "CRI",
+    "emp": "Riza Securitizadora",
+    "k": "RIZA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 10435.04
+   },
+   {
     "c": "26C4869290",
     "t": "CRI",
     "emp": "Opea Securitizadora",
@@ -7122,7 +7371,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 29286.43
+    "uv": 12522.09
    },
    {
     "c": "26C5030200",
@@ -7154,7 +7403,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1895991.03
+    "uv": 3845012.35
    },
    {
     "c": "26C5955434",
@@ -7170,7 +7419,7 @@
     "emp": "Suzano",
     "k": "SUZANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4711317.88
+    "uv": 3557800.92
    },
    {
     "c": "26D00013601",
@@ -7178,7 +7427,7 @@
     "emp": "Suzano",
     "k": "SUZANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9084821.44
+    "uv": 6106023.61
    },
    {
     "c": "26D0012201",
@@ -7218,7 +7467,7 @@
     "emp": "Klabin",
     "k": "KLABIN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4398828.0
+    "uv": 5748.37
    },
    {
     "c": "26D06398442",
@@ -7226,7 +7475,7 @@
     "emp": "Klabin",
     "k": "KLABIN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 99391.52
+    "uv": 19871.49
    },
    {
     "c": "26D06419698",
@@ -7234,7 +7483,7 @@
     "emp": "Klabin",
     "k": "KLABIN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1609300.82
+    "uv": 1362796.95
    },
    {
     "c": "26D06903977",
@@ -7314,7 +7563,7 @@
     "emp": "Exes Securitizadora",
     "k": "EXES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5239.91
+    "uv": 460069.8
    },
    {
     "c": "26D6988993",
@@ -7330,7 +7579,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20265.38
+    "uv": 165685.72
    },
    {
     "c": "26D7071477",
@@ -7354,7 +7603,7 @@
     "emp": "FGR Jardins Grécia",
     "k": "FGR INCORPORACOES JARDINS GRECIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 105412.73
+    "uv": 104534.93
    },
    {
     "c": "26E2115928",
@@ -7386,7 +7635,7 @@
     "emp": "BTGI Quartzo",
     "k": "BTGI QUARTZO PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 301248.19
+    "uv": 76652.2
    },
    {
     "c": "26E3062318",
@@ -7394,7 +7643,7 @@
     "emp": "BTGI Quartzo",
     "k": "BTGI QUARTZO PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 93095.92
+    "uv": 367990.56
    },
    {
     "c": "26E3077577",
@@ -7402,7 +7651,7 @@
     "emp": "BTGI Quartzo",
     "k": "BTGI QUARTZO PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 261097.51
+    "uv": 227089.44
    },
    {
     "c": "26E3143319",
@@ -7410,7 +7659,7 @@
     "emp": "BTGI Quartzo",
     "k": "BTGI QUARTZO PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 55860.16
+    "uv": 155074.1
    },
    {
     "c": "26E3147193",
@@ -7426,7 +7675,7 @@
     "emp": "Leverage Securitizadora",
     "k": "LEVERAGE SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11227999.86
+    "uv": 225006.42
    },
    {
     "c": "26E3526120",
@@ -7442,7 +7691,7 @@
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 18675.07
+    "uv": 426856.09
    },
    {
     "c": "26E3526804",
@@ -7466,7 +7715,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 14043.27
+    "uv": 10112.03
    },
    {
     "c": "26E4435499",
@@ -7541,14 +7790,6 @@
     "uv": 1216533.75
    },
    {
-    "c": "26F0010482",
-    "t": "CRI",
-    "emp": "Iguatemi Empresa de Shopping Centers",
-    "k": "IGUATEMI EMPRESA DE SHOPPING CENTERS",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 733922.09
-   },
-   {
     "c": "26F2437865",
     "t": "CRI",
     "emp": "Leverage Securitizadora",
@@ -7602,7 +7843,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 196175.86
+    "uv": 16582.05
    },
    {
     "c": "26F3751905",
@@ -7666,7 +7907,7 @@
     "emp": "Cury",
     "k": "CURY CONSTRUTORA E INCORPORADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 99348.24
+    "uv": 49129.35
    },
    {
     "c": "26G2292884",
@@ -7674,7 +7915,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6551950.6
+    "uv": 12128049.05
    },
    {
     "c": "26G2474576",
@@ -7690,7 +7931,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 84685.32
+    "uv": 78812.89
    },
    {
     "c": "26G2913276",
@@ -7706,7 +7947,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21022.7
+    "uv": 42290.8
    },
    {
     "c": "26G3270333",
@@ -7714,7 +7955,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10148.5
+    "uv": 201450.8
    },
    {
     "c": "26G3333762",
@@ -7730,7 +7971,7 @@
     "emp": "Liqi Securitizadora",
     "k": "LIQI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10068.31
+    "uv": 1995882.13
    },
    {
     "c": "26G3944062",
@@ -7754,7 +7995,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 48825.45
+    "uv": 6071.58
    },
    {
     "c": "26G4584996",
@@ -7762,7 +8003,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 109856.81
+    "uv": 6071.56
    },
    {
     "c": "26G4614294",
@@ -7770,7 +8011,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 34726.38
+    "uv": 21282.16
    },
    {
     "c": "26G4824689",
@@ -7818,7 +8059,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 15592543.53
+    "uv": 17330099.66
    },
    {
     "c": "26H2820486",
@@ -7826,7 +8067,7 @@
     "emp": "Multiplan",
     "k": "MULTIPLAN EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 213113.09
+    "uv": 533856.59
    },
    {
     "c": "26H2945498",
@@ -7834,15 +8075,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 192827.68
-   },
-   {
-    "c": "26H2945764",
-    "t": "CRI",
-    "emp": "JHSF",
-    "k": "JHSF PARTICIPACOES",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 466229.0
+    "uv": 9934.52
    },
    {
     "c": "26H2947779",
@@ -7850,7 +8083,7 @@
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 503320.5
+    "uv": 1134380.92
    },
    {
     "c": "26H2954595",
@@ -7858,7 +8091,7 @@
     "emp": "Patria Top Offices FII",
     "k": "PATRIA TOP OFFICES FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 149944.36
+    "uv": 1224445.61
    },
    {
     "c": "26H3422746",
@@ -7866,7 +8099,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4092.25
+    "uv": 81619.6
    },
    {
     "c": "26H3987638",
@@ -7890,7 +8123,7 @@
     "emp": "Bari Securitizadora",
     "k": "BARI SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8107428.42
+    "uv": 1500479.33
    },
    {
     "c": "26H4518505",
@@ -7906,7 +8139,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6776975.42
+    "uv": 138010.56
    },
    {
     "c": "26H5582329",
@@ -7914,7 +8147,7 @@
     "emp": "Log CP",
     "k": "LOG COMMERCIAL PROPERTIES E PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4108262.21
+    "uv": 5052445.77
    },
    {
     "c": "26H5582330",
@@ -7939,14 +8172,6 @@
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 10007203.35
-   },
-   {
-    "c": "26I08775258",
-    "t": "CPR",
-    "emp": "Nutriplant",
-    "k": "NUTRIPLANT INDUSTRIA E COMERCIO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 15999217.32
    },
    {
     "c": "26I4035523",
@@ -7978,7 +8203,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41576706.11
+    "uv": 1677416.03
    },
    {
     "c": "26I6874580",
@@ -8026,15 +8251,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9660726.52
-   },
-   {
-    "c": "26I8340835",
-    "t": "CRI",
-    "emp": "Bari Securitizadora",
-    "k": "BARI SECURITIZADORA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 18521413.8
+    "uv": 15044877.47
    },
    {
     "c": "26I8584142",
@@ -8042,7 +8259,7 @@
     "emp": "B Sec",
     "k": "B SEC DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3411043.03
+    "uv": 145476.75
    },
    {
     "c": "26I8584227",
@@ -8050,7 +8267,7 @@
     "emp": "B Sec",
     "k": "B SEC DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7946984.93
+    "uv": 399793.44
    },
    {
     "c": "26I8668054",
@@ -8066,7 +8283,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9008692.36
+    "uv": 2339531.85
    },
    {
     "c": "26I8671064",
@@ -8074,7 +8291,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9008692.36
+    "uv": 2339531.85
    },
    {
     "c": "26J05800322",
@@ -8138,7 +8355,7 @@
     "emp": "B Sec",
     "k": "B SEC DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1979736.47
+    "uv": 646075.09
    },
    {
     "c": "26J6937925",
@@ -8146,7 +8363,7 @@
     "emp": "B Sec",
     "k": "B SEC DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 100731.35
+    "uv": 26345.77
    },
    {
     "c": "26J6937926",
@@ -8154,7 +8371,15 @@
     "emp": "B Sec",
     "k": "B SEC DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2147235.71
+    "uv": 773855.03
+   },
+   {
+    "c": "26J6937929",
+    "t": "CRI",
+    "emp": "B Sec",
+    "k": "B SEC DE SECURITIZACAO",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 83869.02
    },
    {
     "c": "26J7203433",
@@ -8162,7 +8387,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16192029.57
+    "uv": 2753218.01
    },
    {
     "c": "26J7213565",
@@ -8202,15 +8427,15 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1327024.23
+    "uv": 68679785.62
    },
    {
-    "c": "APPT11",
-    "t": "DEB",
-    "emp": "Apiúna",
-    "k": "APIUNA PARTICIPACOES",
+    "c": "CNRO01DZ31",
+    "t": "CRI",
+    "emp": "Opea Securitizadora",
+    "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1699884.8
+    "uv": 20037868.46
    },
    {
     "c": "CRA01400012",
@@ -8218,7 +8443,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 266652.49
+    "uv": 6437141.44
    },
    {
     "c": "CRA0190066O",
@@ -8226,7 +8451,7 @@
     "emp": "Adecoagro Vale do Ivinhema",
     "k": "ADECOAGRO VALE DO IVINHEMA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 74647.16
+    "uv": 405108.35
    },
    {
     "c": "CRA01900749",
@@ -8242,7 +8467,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 341432.16
+    "uv": 80910.43
    },
    {
     "c": "CRA020003K0",
@@ -8266,7 +8491,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 422891.74
+    "uv": 21325.06
    },
    {
     "c": "CRA021000SA",
@@ -8282,7 +8507,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 515655.04
+    "uv": 797877.96
    },
    {
     "c": "CRA0210012Y",
@@ -8290,7 +8515,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 466047.77
+    "uv": 223245.45
    },
    {
     "c": "CRA0210012Z",
@@ -8298,7 +8523,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 82553.46
+    "uv": 24309.55
    },
    {
     "c": "CRA02100130",
@@ -8322,7 +8547,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1372.47
+    "uv": 22831.58
    },
    {
     "c": "CRA021001EM",
@@ -8330,7 +8555,7 @@
     "emp": "Usina Jacarezinho",
     "k": "AGRICOLA USINA JACAREZINHO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 675.42
+    "uv": 3961.19
    },
    {
     "c": "CRA021001KH",
@@ -8338,7 +8563,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1539.17
+    "uv": 57469.64
    },
    {
     "c": "CRA0210020V",
@@ -8354,7 +8579,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 50380.12
+    "uv": 173626.83
    },
    {
     "c": "CRA021002YF",
@@ -8378,7 +8603,7 @@
     "emp": "Pastifício Selmi",
     "k": "PASTIFICIO SELMI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 145584.96
+    "uv": 26847.45
    },
    {
     "c": "CRA021003VT",
@@ -8402,7 +8627,7 @@
     "emp": "Combio",
     "k": "COMBIO ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 442423.1
+    "uv": 3210626.36
    },
    {
     "c": "CRA021004NW",
@@ -8434,7 +8659,7 @@
     "emp": "Braskem",
     "k": "BRASKEM",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 448820.86
+    "uv": 327421.19
    },
    {
     "c": "CRA0210059U",
@@ -8442,7 +8667,7 @@
     "emp": "Braskem",
     "k": "BRASKEM",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 576.82
+    "uv": 65193.32
    },
    {
     "c": "CRA021005L0",
@@ -8466,7 +8691,7 @@
     "emp": "Usinas Itamarati",
     "k": "USINAS ITAMARATI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 66299.84
+    "uv": 29988.88
    },
    {
     "c": "CRA021005QS",
@@ -8474,7 +8699,7 @@
     "emp": "Usinas Itamarati",
     "k": "USINAS ITAMARATI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 167990.44
+    "uv": 147945.43
    },
    {
     "c": "CRA021005W1",
@@ -8482,7 +8707,7 @@
     "emp": "Eco Securitizadora",
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 481773.0
+    "uv": 2373599.91
    },
    {
     "c": "CRA02200001",
@@ -8490,7 +8715,7 @@
     "emp": "GTF (Canção)",
     "k": "GONCALVES TORTOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 7372.48
+    "uv": 13713.65
    },
    {
     "c": "CRA022000B5",
@@ -8498,7 +8723,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 810596.05
+    "uv": 359151.74
    },
    {
     "c": "CRA022000XE",
@@ -8506,7 +8731,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 349745.24
+    "uv": 874013.48
    },
    {
     "c": "CRA022001P7",
@@ -8530,7 +8755,7 @@
     "emp": "Bem Brasil",
     "k": "BEM BRASIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 345865.35
+    "uv": 121295.16
    },
    {
     "c": "CRA022003PD",
@@ -8554,7 +8779,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 95406.23
+    "uv": 254136.46
    },
    {
     "c": "CRA022004XY",
@@ -8562,7 +8787,7 @@
     "emp": "Usina Cerradão",
     "k": "USINA CERRADAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 28819.78
+    "uv": 78789.39
    },
    {
     "c": "CRA0220058Y",
@@ -8602,7 +8827,7 @@
     "emp": "Dexco",
     "k": "DEXCO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 153181.11
+    "uv": 264086.7
    },
    {
     "c": "CRA022006MY",
@@ -8610,7 +8835,7 @@
     "emp": "Dexco",
     "k": "DEXCO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 595416.88
+    "uv": 13312929.73
    },
    {
     "c": "CRA022007KG",
@@ -8618,7 +8843,7 @@
     "emp": "Armac",
     "k": "ARMAC LOCACAO LOGISTICA E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 57199.29
+    "uv": 613509.88
    },
    {
     "c": "CRA022007KH",
@@ -8626,7 +8851,7 @@
     "emp": "Armac",
     "k": "ARMAC LOCACAO LOGISTICA E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1331198.36
+    "uv": 980958.93
    },
    {
     "c": "CRA022007PU",
@@ -8650,7 +8875,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11083.34
+    "uv": 2968.51
    },
    {
     "c": "CRA022008C4",
@@ -8666,7 +8891,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 24239.06
+    "uv": 145322.94
    },
    {
     "c": "CRA022008T1",
@@ -8706,7 +8931,7 @@
     "emp": "FS Infraestrutura",
     "k": "FS INFRAESTRUTURA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 32075.72
+    "uv": 17553.03
    },
    {
     "c": "CRA02200AC9",
@@ -8722,7 +8947,7 @@
     "emp": "Itaueira",
     "k": "ITAUEIRA AGROPECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 105533.46
+    "uv": 86520.71
    },
    {
     "c": "CRA02200CI1",
@@ -8762,7 +8987,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10149.01
+    "uv": 33034.56
    },
    {
     "c": "CRA023000XD",
@@ -8778,7 +9003,7 @@
     "emp": "Vale do Pontal",
     "k": "VALE DO PONTAL ACUCAR E ETANOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 47678.14
+    "uv": 199279.86
    },
    {
     "c": "CRA0230020A",
@@ -8786,7 +9011,7 @@
     "emp": "Engelhart CTP",
     "k": "ENGELHART CTP BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1630.76
+    "uv": 94326.94
    },
    {
     "c": "CRA023002GX",
@@ -8794,7 +9019,7 @@
     "emp": "Integrada",
     "k": "INTEGRADA COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 118456.31
+    "uv": 868.94
    },
    {
     "c": "CRA023002XL",
@@ -8810,7 +9035,7 @@
     "emp": "Engelhart CTP",
     "k": "ENGELHART CTP BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 831291.36
+    "uv": 187767.31
    },
    {
     "c": "CRA023004S9",
@@ -8821,20 +9046,12 @@
     "uv": 1170602.73
    },
    {
-    "c": "CRA0230073L",
-    "t": "CRA",
-    "emp": "J. Macêdo",
-    "k": "J MACEDO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 78374.31
-   },
-   {
     "c": "CRA023007VE",
     "t": "CRA",
     "emp": "Engelhart CTP",
     "k": "ENGELHART CTP BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 29152.26
+    "uv": 1220695.05
    },
    {
     "c": "CRA0230099D",
@@ -8866,7 +9083,7 @@
     "emp": "GJA Indústrias",
     "k": "GJA INDUSTRIAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 700374.16
+    "uv": 59740.72
    },
    {
     "c": "CRA02300BVT",
@@ -8874,7 +9091,7 @@
     "emp": "Pantanal Agrícola",
     "k": "PANTANAL AGRICOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 23537.51
+    "uv": 10883.12
    },
    {
     "c": "CRA02300CCI",
@@ -8882,7 +9099,7 @@
     "emp": "FS Indústria de Biocombustíveis",
     "k": "FS INDUSTRIA DE BIOCOMBUSTIVEIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 433399.36
+    "uv": 205492.17
    },
    {
     "c": "CRA02300CNN",
@@ -8890,7 +9107,7 @@
     "emp": "Bioenergética Vale do Paracatu",
     "k": "BIOENERGETICA VALE DO PARACATU",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 17335.25
+    "uv": 139654.66
    },
    {
     "c": "CRA02300CYR",
@@ -8898,7 +9115,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8996.36
+    "uv": 349791.74
    },
    {
     "c": "CRA02300CYT",
@@ -8906,7 +9123,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 219372.63
+    "uv": 159275.68
    },
    {
     "c": "CRA02300EYX",
@@ -8914,7 +9131,7 @@
     "emp": "Ipiranga Produtos de Petróleo",
     "k": "IPIRANGA PRODUTOS DE PETROLEO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1902247.19
+    "uv": 778933.28
    },
    {
     "c": "CRA02300EZ2",
@@ -8922,7 +9139,7 @@
     "emp": "Ipiranga Produtos de Petróleo",
     "k": "IPIRANGA PRODUTOS DE PETROLEO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9321.5
+    "uv": 1011786.1
    },
    {
     "c": "CRA02300GCX",
@@ -8930,7 +9147,7 @@
     "emp": "Ipiranga Produtos de Petróleo",
     "k": "IPIRANGA PRODUTOS DE PETROLEO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 24988.5
+    "uv": 154288.85
    },
    {
     "c": "CRA02300HA9",
@@ -8946,7 +9163,7 @@
     "emp": "Pantanal Agrícola",
     "k": "PANTANAL AGRICOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21600.41
+    "uv": 10815.32
    },
    {
     "c": "CRA02300HQX",
@@ -8954,7 +9171,7 @@
     "emp": "Usina Cerradão",
     "k": "USINA CERRADAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 57368.55
+    "uv": 21971.18
    },
    {
     "c": "CRA02300HWI",
@@ -8962,7 +9179,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25976.52
+    "uv": 228340.58
    },
    {
     "c": "CRA02300HWJ",
@@ -8970,7 +9187,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 115985.18
+    "uv": 319909.27
    },
    {
     "c": "CRA02300J4X",
@@ -9018,7 +9235,7 @@
     "emp": "Regional Agro Insumos",
     "k": "REGIONAL AGRO INSUMOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2129.55
+    "uv": 3634443.13
    },
    {
     "c": "CRA02300KZL",
@@ -9026,7 +9243,7 @@
     "emp": "Flora",
     "k": "FLORA PRODUTOS DE HIGIENE E LIMPEZA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21555577.7
+    "uv": 271345.97
    },
    {
     "c": "CRA02300LWX",
@@ -9034,7 +9251,7 @@
     "emp": "Plantar e Colher",
     "k": "PLANTAR E COLHER REPRESENTACOES COMERCIO DE PRODUTOS AGRICOLAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10647.77
+    "uv": 4282.08
    },
    {
     "c": "CRA02300MJ8",
@@ -9058,7 +9275,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 465327.14
+    "uv": 1065915.39
    },
    {
     "c": "CRA02300MOR",
@@ -9066,7 +9283,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1066049.2
+    "uv": 487294.36
    },
    {
     "c": "CRA02300MU9",
@@ -9074,7 +9291,7 @@
     "emp": "Banco ABC Brasil",
     "k": "BANCO ABC BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 343320.04
+    "uv": 307435.08
    },
    {
     "c": "CRA02300MZT",
@@ -9082,7 +9299,7 @@
     "emp": "Madero",
     "k": "MADERO INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 19234.44
+    "uv": 363344.33
    },
    {
     "c": "CRA02300MZU",
@@ -9090,7 +9307,7 @@
     "emp": "Madero",
     "k": "MADERO INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 33864.67
+    "uv": 2817.95
    },
    {
     "c": "CRA02300NAX",
@@ -9098,7 +9315,7 @@
     "emp": "Dexco",
     "k": "DEXCO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 250757.69
+    "uv": 1414608.2
    },
    {
     "c": "CRA02300NX7",
@@ -9106,7 +9323,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 425031.23
+    "uv": 208345.04
    },
    {
     "c": "CRA02300P01",
@@ -9154,7 +9371,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1164939.19
+    "uv": 55286.39
    },
    {
     "c": "CRA02300QP5",
@@ -9162,7 +9379,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 75573.07
+    "uv": 6079.26
    },
    {
     "c": "CRA02300RGX",
@@ -9178,7 +9395,7 @@
     "emp": "Videplast",
     "k": "VIDEPLAST INDUSTRIA DE EMBALAGENS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 111075.9
+    "uv": 79612.82
    },
    {
     "c": "CRA02300S36",
@@ -9186,7 +9403,7 @@
     "emp": "Camil",
     "k": "CAMIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41464.16
+    "uv": 42796.56
    },
    {
     "c": "CRA02300S37",
@@ -9194,7 +9411,7 @@
     "emp": "FS Indústria de Biocombustíveis",
     "k": "FS INDUSTRIA DE BIOCOMBUSTIVEIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 427555.35
+    "uv": 394927.48
    },
    {
     "c": "CRA02300SPE",
@@ -9202,7 +9419,7 @@
     "emp": "FS Indústria de Biocombustíveis",
     "k": "FS INDUSTRIA DE BIOCOMBUSTIVEIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12950.14
+    "uv": 242363.5
    },
    {
     "c": "CRA02300SV0",
@@ -9210,7 +9427,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3647.3
+    "uv": 1834.26
    },
    {
     "c": "CRA02300SV1",
@@ -9218,7 +9435,7 @@
     "emp": "Vamos",
     "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 118688.61
+    "uv": 7269.81
    },
    {
     "c": "CRA02300SV3",
@@ -9226,7 +9443,7 @@
     "emp": "Ferrari Agroindústria",
     "k": "FERRARI AGROINDUSTRIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 44784.65
+    "uv": 279266.35
    },
    {
     "c": "CRA02300SV4",
@@ -9242,7 +9459,7 @@
     "emp": "Ferrari Agroindústria",
     "k": "FERRARI AGROINDUSTRIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 66906.96
+    "uv": 741996.36
    },
    {
     "c": "CRA02300TBL",
@@ -9258,7 +9475,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 22279.22
+    "uv": 214727.7
    },
    {
     "c": "CRA02300TSD",
@@ -9266,7 +9483,7 @@
     "emp": "BTG Pactual",
     "k": "BANCO BTG PACTUAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8915.74
+    "uv": 10840.59
    },
    {
     "c": "CRA02300UEL",
@@ -9274,7 +9491,7 @@
     "emp": "Pantanal Agrícola",
     "k": "PANTANAL AGRICOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1266458.47
+    "uv": 3224393.46
    },
    {
     "c": "CRA02300UEN",
@@ -9298,7 +9515,7 @@
     "emp": "Província Securitizadora",
     "k": "PROVINCIA DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1075.39
+    "uv": 1005.71
    },
    {
     "c": "CRA02300VBU",
@@ -9306,7 +9523,7 @@
     "emp": "Unidas Locações",
     "k": "UNIDAS LOCACOES E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 154030.11
+    "uv": 144805.4
    },
    {
     "c": "CRA02300VHE",
@@ -9314,7 +9531,7 @@
     "emp": "Unidas Locações",
     "k": "UNIDAS LOCACOES E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 73447.62
+    "uv": 139413.05
    },
    {
     "c": "CRA02300W3L",
@@ -9322,7 +9539,7 @@
     "emp": "Eco Securitizadora",
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 52333.8
+    "uv": 22285.95
    },
    {
     "c": "CRA024000B6",
@@ -9330,7 +9547,7 @@
     "emp": "FS Indústria de Biocombustíveis",
     "k": "FS INDUSTRIA DE BIOCOMBUSTIVEIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 398567.09
+    "uv": 102445.29
    },
    {
     "c": "CRA024000B9",
@@ -9338,7 +9555,7 @@
     "emp": "FS Indústria de Biocombustíveis",
     "k": "FS INDUSTRIA DE BIOCOMBUSTIVEIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 140881.63
+    "uv": 9776.67
    },
    {
     "c": "CRA024000GR",
@@ -9354,7 +9571,7 @@
     "emp": "Enebra",
     "k": "ENEBRA BRASIL ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2766.9
+    "uv": 3329.64
    },
    {
     "c": "CRA024001E3",
@@ -9362,7 +9579,7 @@
     "emp": "Banco ABC Brasil",
     "k": "BANCO ABC BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2953193.86
+    "uv": 6718880.24
    },
    {
     "c": "CRA024001E4",
@@ -9370,7 +9587,7 @@
     "emp": "Banco ABC Brasil",
     "k": "BANCO ABC BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 310446.0
+    "uv": 1739957.23
    },
    {
     "c": "CRA024001E5",
@@ -9378,7 +9595,7 @@
     "emp": "Banco ABC Brasil",
     "k": "BANCO ABC BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 71719.7
+    "uv": 45815.54
    },
    {
     "c": "CRA024001E7",
@@ -9386,7 +9603,7 @@
     "emp": "Banco ABC Brasil",
     "k": "BANCO ABC BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 403225.36
+    "uv": 504508.06
    },
    {
     "c": "CRA024001P5",
@@ -9394,7 +9611,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 301182.0
+    "uv": 160951.82
    },
    {
     "c": "CRA024001P6",
@@ -9402,7 +9619,7 @@
     "emp": "JSL",
     "k": "JSL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 548583.89
+    "uv": 505315.83
    },
    {
     "c": "CRA024001Q8",
@@ -9410,7 +9627,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 125932.64
+    "uv": 42014.34
    },
    {
     "c": "CRA024001Q9",
@@ -9418,7 +9635,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1261652.96
+    "uv": 482739.14
    },
    {
     "c": "CRA024001QA",
@@ -9426,7 +9643,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 249016.57
+    "uv": 248495.82
    },
    {
     "c": "CRA024001UP",
@@ -9450,7 +9667,7 @@
     "emp": "JF Citrus",
     "k": "JF CITRUS AGROPECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 101454.6
+    "uv": 5032.5
    },
    {
     "c": "CRA024002MI",
@@ -9458,7 +9675,7 @@
     "emp": "JF Citrus",
     "k": "JF CITRUS AGROPECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4430.38
+    "uv": 51935.7
    },
    {
     "c": "CRA024003EA",
@@ -9474,7 +9691,7 @@
     "emp": "Bioenergética Vale do Paracatu",
     "k": "BIOENERGETICA VALE DO PARACATU",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 86595.96
+    "uv": 129221.83
    },
    {
     "c": "CRA024003UX",
@@ -9482,7 +9699,7 @@
     "emp": "Lar",
     "k": "LAR COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 85146.38
+    "uv": 900148.88
    },
    {
     "c": "CRA024004H6",
@@ -9490,7 +9707,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 154917.46
+    "uv": 1068196.06
    },
    {
     "c": "CRA024004MP",
@@ -9538,7 +9755,7 @@
     "emp": "Natural One",
     "k": "NATURAL ONE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1816.41
+    "uv": 1852680.71
    },
    {
     "c": "CRA024005PM",
@@ -9570,7 +9787,7 @@
     "emp": "FS Florestal",
     "k": "FS FLORESTAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 216247.41
+    "uv": 16181.52
    },
    {
     "c": "CRA0240066H",
@@ -9586,7 +9803,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 227966.63
+    "uv": 522012.94
    },
    {
     "c": "CRA024006BT",
@@ -9618,7 +9835,7 @@
     "emp": "Adecoagro Vale do Ivinhema",
     "k": "ADECOAGRO VALE DO IVINHEMA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 15074.17
+    "uv": 48496.22
    },
    {
     "c": "CRA024006Y2",
@@ -9634,7 +9851,7 @@
     "emp": "Eco Securitizadora",
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5055.38
+    "uv": 126257.95
    },
    {
     "c": "CRA024006Y4",
@@ -9666,7 +9883,7 @@
     "emp": "Usina Coruripe",
     "k": "USINA CORURIPE ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 170221.46
+    "uv": 219280.52
    },
    {
     "c": "CRA024007PW",
@@ -9682,7 +9899,7 @@
     "emp": "Charrua",
     "k": "DISTRIBUIDORA DE PRODUTOS DE PETROLEO CHARRUA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 104125.52
+    "uv": 130933.42
    },
    {
     "c": "CRA0240086J",
@@ -9690,7 +9907,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 14355.07
+    "uv": 73312.92
    },
    {
     "c": "CRA024008C3",
@@ -9698,7 +9915,7 @@
     "emp": "Alcoeste Bioenergia Fernandópolis",
     "k": "ALCOESTE BIOENERGIA FERNANDOPOLIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 11574904.98
+    "uv": 4047.69
    },
    {
     "c": "CRA024008C4",
@@ -9722,7 +9939,7 @@
     "emp": "Supply Chain Armazéns Gerais",
     "k": "SUPPLY CHAIN ARMAZENS GERAIS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 146140.14
+    "uv": 6170.78
    },
    {
     "c": "CRA024008N8",
@@ -9738,7 +9955,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4816.71
+    "uv": 110780.21
    },
    {
     "c": "CRA0240099F",
@@ -9746,7 +9963,7 @@
     "emp": "Vale do Tijuco",
     "k": "VALE DO TIJUCO ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 98756.96
+    "uv": 109406.69
    },
    {
     "c": "CRA024009VM",
@@ -9762,7 +9979,7 @@
     "emp": "Vera Cruz Agropecuária",
     "k": "VERA CRUZ AGRO PECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 29215.37
+    "uv": 2057.36
    },
    {
     "c": "CRA024009VO",
@@ -9786,7 +10003,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 654794.5
+    "uv": 9980.57
    },
    {
     "c": "CRA02400AHX",
@@ -9802,7 +10019,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 34546.35
+    "uv": 131794.14
    },
    {
     "c": "CRA02400AHZ",
@@ -9810,7 +10027,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 89335.9
+    "uv": 322269.55
    },
    {
     "c": "CRA02400AI0",
@@ -9818,7 +10035,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 39096.08
+    "uv": 143478.29
    },
    {
     "c": "CRA02400ANK",
@@ -9842,7 +10059,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41376.1
+    "uv": 127134.78
    },
    {
     "c": "CRA02400CI3",
@@ -9869,14 +10086,6 @@
     "uv": 8929858.64
    },
    {
-    "c": "CRA02400D9U",
-    "t": "CRA",
-    "emp": "Exes Securitizadora",
-    "k": "EXES SECURITIZADORA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 700784.96
-   },
-   {
     "c": "CRA02400DL7",
     "t": "CRA",
     "emp": "Timbro",
@@ -9890,7 +10099,7 @@
     "emp": "ACP Agro",
     "k": "ACP AGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4251.09
+    "uv": 11223.08
    },
    {
     "c": "CRA02400DW3",
@@ -9898,7 +10107,7 @@
     "emp": "ACP Agro",
     "k": "ACP AGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20532.05
+    "uv": 16976.67
    },
    {
     "c": "CRA02400DW5",
@@ -9938,7 +10147,7 @@
     "emp": "Charrua",
     "k": "DISTRIBUIDORA DE PRODUTOS DE PETROLEO CHARRUA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 463783.18
+    "uv": 489710.7
    },
    {
     "c": "CRA025000MC",
@@ -9946,7 +10155,7 @@
     "emp": "Charrua",
     "k": "DISTRIBUIDORA DE PRODUTOS DE PETROLEO CHARRUA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 69797.91
+    "uv": 209891.52
    },
    {
     "c": "CRA025000MD",
@@ -9970,7 +10179,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 82034.97
+    "uv": 193312.78
    },
    {
     "c": "CRA025000MH",
@@ -9978,7 +10187,7 @@
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 203779.78
+    "uv": 413017.45
    },
    {
     "c": "CRA025000RT",
@@ -9986,7 +10195,7 @@
     "emp": "Eucatex",
     "k": "EUCATEX INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 295191.46
+    "uv": 514351.71
    },
    {
     "c": "CRA025000S0",
@@ -9994,7 +10203,7 @@
     "emp": "Eucatex",
     "k": "EUCATEX INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 326880.57
+    "uv": 659796.43
    },
    {
     "c": "CRA025000S2",
@@ -10066,7 +10275,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9124.44
+    "uv": 49892.38
    },
    {
     "c": "CRA025002MH",
@@ -10090,7 +10299,7 @@
     "emp": "Ceres Securitizadora",
     "k": "CERES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 774572.86
+    "uv": 1154318.47
    },
    {
     "c": "CRA0250038Q",
@@ -10098,7 +10307,7 @@
     "emp": "Ceres Securitizadora",
     "k": "CERES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 232992.14
+    "uv": 255112.86
    },
    {
     "c": "CRA0250038R",
@@ -10106,7 +10315,7 @@
     "emp": "Ceres Securitizadora",
     "k": "CERES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 121256.69
+    "uv": 1227930.56
    },
    {
     "c": "CRA025003E9",
@@ -10130,7 +10339,7 @@
     "emp": "Artesanal Securitizadora",
     "k": "ARTESANAL SECURITIZADORA DE CREDITOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 152139.88
+    "uv": 256765.18
    },
    {
     "c": "CRA025003PH",
@@ -10154,7 +10363,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 346647.41
+    "uv": 513038.49
    },
    {
     "c": "CRA025003UX",
@@ -10162,7 +10371,7 @@
     "emp": "Cooxupé",
     "k": "COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE COOXUPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 386465.51
+    "uv": 212467.66
    },
    {
     "c": "CRA025003UY",
@@ -10170,7 +10379,7 @@
     "emp": "Cooxupé",
     "k": "COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE COOXUPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1074394.9
+    "uv": 425598.53
    },
    {
     "c": "CRA0250040I",
@@ -10178,7 +10387,7 @@
     "emp": "Natural One",
     "k": "NATURAL ONE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 150712.14
+    "uv": 15408.05
    },
    {
     "c": "CRA0250040J",
@@ -10186,7 +10395,7 @@
     "emp": "Eco Securitizadora",
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 97751.52
+    "uv": 221530.12
    },
    {
     "c": "CRA02500461",
@@ -10234,7 +10443,7 @@
     "emp": "Ecoagro Insumos Fiagro",
     "k": "RESPONSABILIDADE LIMITADA DO ECOAGRO INSUMOS FIAGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 878886.16
+    "uv": 203109.02
    },
    {
     "c": "CRA025004S9",
@@ -10250,7 +10459,7 @@
     "emp": "GTF (Canção)",
     "k": "GONCALVES TORTOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 42575.3
+    "uv": 59797.27
    },
    {
     "c": "CRA0250053F",
@@ -10258,7 +10467,7 @@
     "emp": "GTF (Canção)",
     "k": "GONCALVES TORTOLA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 39739.86
+    "uv": 147940.89
    },
    {
     "c": "CRA0250053G",
@@ -10282,7 +10491,7 @@
     "emp": "GDM Genética do Brasil",
     "k": "GDM GENETICA DO BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 44824.75
+    "uv": 39842.12
    },
    {
     "c": "CRA025005EK",
@@ -10290,7 +10499,7 @@
     "emp": "GDM Genética do Brasil",
     "k": "GDM GENETICA DO BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 197307.52
+    "uv": 49247.12
    },
    {
     "c": "CRA0250066C",
@@ -10306,7 +10515,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 121032.01
+    "uv": 131526.73
    },
    {
     "c": "CRA025006BT",
@@ -10322,7 +10531,7 @@
     "emp": "Agroterenas",
     "k": "AGROTERENAS CANA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2087.56
+    "uv": 49493.18
    },
    {
     "c": "CRA025006NC",
@@ -10330,7 +10539,7 @@
     "emp": "Lar",
     "k": "LAR COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 279808.97
+    "uv": 51302.22
    },
    {
     "c": "CRA025006ND",
@@ -10378,7 +10587,7 @@
     "emp": "Usinas Itamarati",
     "k": "USINAS ITAMARATI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9770.44
+    "uv": 2061.48
    },
    {
     "c": "CRA025006SS",
@@ -10386,7 +10595,7 @@
     "emp": "Boa Safra Sementes",
     "k": "BOA SAFRA SEMENTES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 395879.83
+    "uv": 208393.94
    },
    {
     "c": "CRA025006SU",
@@ -10402,7 +10611,7 @@
     "emp": "Boa Safra Sementes",
     "k": "BOA SAFRA SEMENTES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 8538.38
+    "uv": 9908.19
    },
    {
     "c": "CRA0250073L",
@@ -10410,7 +10619,7 @@
     "emp": "Mantiqueira Alimentos",
     "k": "MANTIQUEIRA ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20364.96
+    "uv": 490093.53
    },
    {
     "c": "CRA0250073M",
@@ -10426,7 +10635,7 @@
     "emp": "Mantiqueira Alimentos",
     "k": "MANTIQUEIRA ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 159272.7
+    "uv": 91280.32
    },
    {
     "c": "CRA02500795",
@@ -10450,7 +10659,7 @@
     "emp": "Cereal Representação Agropecuária",
     "k": "CEREAL COMERCIO EXPORTACAO E REPRESENTACAO AGROPECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 86590.86
+    "uv": 103050.16
    },
    {
     "c": "CRA025007KF",
@@ -10482,15 +10691,7 @@
     "emp": "Neomille",
     "k": "NEOMILLE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 277566.93
-   },
-   {
-    "c": "CRA025008C3",
-    "t": "CRA",
-    "emp": "Neomille",
-    "k": "NEOMILLE",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 239801.6
+    "uv": 21753.24
    },
    {
     "c": "CRA025008HM",
@@ -10498,7 +10699,7 @@
     "emp": "Cocal",
     "k": "COCAL COMERCIO INDUSTRIA CANAA ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 182787.54
+    "uv": 291596647.01
    },
    {
     "c": "CRA025008HN",
@@ -10514,7 +10715,7 @@
     "emp": "Nardini Agroindustrial",
     "k": "NARDINI AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2042135.09
+    "uv": 175013.07
    },
    {
     "c": "CRA025008N5",
@@ -10522,7 +10723,7 @@
     "emp": "Canaoeste",
     "k": "COOPERATIVA DOS PLANTADORES DE CANA DO OESTE DO ESTADO DE SAO PAULO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 318800.65
+    "uv": 184670.31
    },
    {
     "c": "CRA025008N8",
@@ -10530,7 +10731,7 @@
     "emp": "Três Tentos",
     "k": "TRES TENTOS AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 25086.32
+    "uv": 802382.39
    },
    {
     "c": "CRA025008N9",
@@ -10538,7 +10739,7 @@
     "emp": "Três Tentos",
     "k": "TRES TENTOS AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 9809.75
+    "uv": 39035.88
    },
    {
     "c": "CRA025008NA",
@@ -10546,7 +10747,7 @@
     "emp": "Três Tentos",
     "k": "TRES TENTOS AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 197985.88
+    "uv": 1683640.14
    },
    {
     "c": "CRA025008NB",
@@ -10554,7 +10755,7 @@
     "emp": "Bem Brasil",
     "k": "BEM BRASIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 67599.02
+    "uv": 189329.11
    },
    {
     "c": "CRA025008SS",
@@ -10570,7 +10771,7 @@
     "emp": "JF Citrus",
     "k": "JF CITRUS AGROPECUARIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1946.63
+    "uv": 11148.2
    },
    {
     "c": "CRA025008Y9",
@@ -10578,7 +10779,7 @@
     "emp": "Usina Batatais Açúcar e Álcool",
     "k": "USINA BATATAIS ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 13658.17
+    "uv": 242669.26
    },
    {
     "c": "CRA025008YA",
@@ -10586,7 +10787,7 @@
     "emp": "Usina Batatais Açúcar e Álcool",
     "k": "USINA BATATAIS ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 176012.3
+    "uv": 834322.33
    },
    {
     "c": "CRA025008YB",
@@ -10602,7 +10803,7 @@
     "emp": "JS Rural",
     "k": "JS RURAL SOCIEDADE UNIPESSOAL LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 401824.76
+    "uv": 430352.56
    },
    {
     "c": "CRA025008YI",
@@ -10610,7 +10811,7 @@
     "emp": "JS Rural",
     "k": "JS RURAL SOCIEDADE UNIPESSOAL LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1443132.8
+    "uv": 7815204.93
    },
    {
     "c": "CRA0250093T",
@@ -10634,7 +10835,7 @@
     "emp": "Seara",
     "k": "SEARA ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 21472.16
+    "uv": 1791309.62
    },
    {
     "c": "CRA025009EY",
@@ -10650,7 +10851,7 @@
     "emp": "Vinícola Salton",
     "k": "VINICOLA SALTON",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 100303.73
+    "uv": 5956.24
    },
    {
     "c": "CRA025009KK",
@@ -10666,7 +10867,7 @@
     "emp": "Jalles Machado",
     "k": "JALLES MACHADO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 161218.35
+    "uv": 467541.01
    },
    {
     "c": "CRA025009Q3",
@@ -10674,7 +10875,7 @@
     "emp": "Jalles Machado",
     "k": "JALLES MACHADO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 288922.45
+    "uv": 492946.14
    },
    {
     "c": "CRA025009VN",
@@ -10682,7 +10883,7 @@
     "emp": "Eucatex",
     "k": "EUCATEX INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 26334.38
+    "uv": 101926.42
    },
    {
     "c": "CRA025009VO",
@@ -10690,7 +10891,7 @@
     "emp": "Eucatex",
     "k": "EUCATEX INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 157577.39
+    "uv": 113920.03
    },
    {
     "c": "CRA025009VP",
@@ -10706,7 +10907,7 @@
     "emp": "Açucareira Quatá",
     "k": "ACUCAREIRA QUATA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 918262.34
+    "uv": 158359.59
    },
    {
     "c": "CRA02500A17",
@@ -10722,7 +10923,7 @@
     "emp": "ACP Agro",
     "k": "ACP AGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4880.67
+    "uv": 108293.12
    },
    {
     "c": "CRA02500AC9",
@@ -10730,7 +10931,7 @@
     "emp": "Camil",
     "k": "CAMIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 167462.41
+    "uv": 1492987.29
    },
    {
     "c": "CRA02500ACA",
@@ -10738,7 +10939,7 @@
     "emp": "Camil",
     "k": "CAMIL ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16706.48
+    "uv": 506567.38
    },
    {
     "c": "CRA02500ACB",
@@ -10770,7 +10971,7 @@
     "emp": "C.Vale",
     "k": "C VALE COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2080.47
+    "uv": 2073.99
    },
    {
     "c": "CRA02500B9L",
@@ -10802,7 +11003,7 @@
     "emp": "Minerva",
     "k": "MINERVA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 225639.22
+    "uv": 37423.28
    },
    {
     "c": "CRA02500B9T",
@@ -10834,7 +11035,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 41378.53
+    "uv": 108248.89
    },
    {
     "c": "CRA02500BVX",
@@ -10842,7 +11043,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 40324.0
+    "uv": 58898.29
    },
    {
     "c": "CRA02500BW5",
@@ -10850,7 +11051,7 @@
     "emp": "JS Rural",
     "k": "JS RURAL SOCIEDADE UNIPESSOAL LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16998085.46
+    "uv": 358906.13
    },
    {
     "c": "CRA02500C1D",
@@ -10858,7 +11059,7 @@
     "emp": "Alibem",
     "k": "ALIBEM ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 440955.63
+    "uv": 1122318.63
    },
    {
     "c": "CRA02500C6X",
@@ -10898,7 +11099,7 @@
     "emp": "Canal Securitizadora",
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10032.05
+    "uv": 4042.89
    },
    {
     "c": "CRA0260005Q",
@@ -10922,7 +11123,7 @@
     "emp": "Frigol",
     "k": "FRIGOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 146590.98
+    "uv": 897625.85
    },
    {
     "c": "CRA0260005W",
@@ -10938,7 +11139,7 @@
     "emp": "Caramuru",
     "k": "CARAMURU ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2334155.39
+    "uv": 7928520.79
    },
    {
     "c": "CRA026000ME",
@@ -10946,7 +11147,7 @@
     "emp": "Caramuru",
     "k": "CARAMURU ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2885.76
+    "uv": 305103.86
    },
    {
     "c": "CRA026000MG",
@@ -10970,7 +11171,7 @@
     "emp": "Lar",
     "k": "LAR COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 417718.05
+    "uv": 454663.38
    },
    {
     "c": "CRA026001JN",
@@ -11002,7 +11203,7 @@
     "emp": "Ecoagro Insumos Fiagro",
     "k": "RESPONSABILIDADE LIMITADA DO ECOAGRO INSUMOS FIAGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 287299.04
+    "uv": 148400.66
    },
    {
     "c": "CRA026001UT",
@@ -11050,7 +11251,7 @@
     "emp": "Riza Securitizadora",
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 12113.37
+    "uv": 3993.04
    },
    {
     "c": "CRA026002S1",
@@ -11082,7 +11283,7 @@
     "emp": "Seara",
     "k": "SEARA ALIMENTOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 871614.67
+    "uv": 730716.43
    },
    {
     "c": "CRA0260038P",
@@ -11090,7 +11291,7 @@
     "emp": "Artesanal Securitizadora",
     "k": "ARTESANAL SECURITIZADORA DE CREDITOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4291.66
+    "uv": 64108.62
    },
    {
     "c": "CRA026003JT",
@@ -11106,7 +11307,7 @@
     "emp": "Ceres Securitizadora",
     "k": "CERES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3263898.26
+    "uv": 5952342.9
    },
    {
     "c": "CRA0260040Q",
@@ -11114,7 +11315,7 @@
     "emp": "Ceres Securitizadora",
     "k": "CERES SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3173517.84
+    "uv": 3335727.7
    },
    {
     "c": "CRA026004BL",
@@ -11170,7 +11371,7 @@
     "emp": "Vale do Tijuco",
     "k": "VALE DO TIJUCO ACUCAR E ALCOOL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2365326.9
+    "uv": 1796972.02
    },
    {
     "c": "CRA026004SA",
@@ -11210,7 +11411,7 @@
     "emp": "Artesanal Securitizadora",
     "k": "ARTESANAL SECURITIZADORA DE CREDITOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4485444.6
+    "uv": 5844943.0
    },
    {
     "c": "CRA0260060P",
@@ -11218,7 +11419,7 @@
     "emp": "Amaggi",
     "k": "AGROPECUARIA MAGGI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 499662.17
+    "uv": 847390.65
    },
    {
     "c": "CRA0260060Q",
@@ -11226,7 +11427,7 @@
     "emp": "Amaggi",
     "k": "AGROPECUARIA MAGGI",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4244.04
+    "uv": 274109.9
    },
    {
     "c": "CRA02600669",
@@ -11242,7 +11443,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 20662.8
+    "uv": 521544.7
    },
    {
     "c": "CRA026006BU",
@@ -11250,7 +11451,7 @@
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 79014.47
+    "uv": 1855062.48
    },
    {
     "c": "CRA026006BW",
@@ -11306,7 +11507,7 @@
     "emp": "Ecoagro Insumos Fiagro",
     "k": "RESPONSABILIDADE LIMITADA DO ECOAGRO INSUMOS FIAGRO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1015736.68
+    "uv": 2815532.67
    },
    {
     "c": "CRA026007VD",
@@ -11330,7 +11531,7 @@
     "emp": "Vale",
     "k": "VALE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 45170.3
+    "uv": 742518.71
    },
    {
     "c": "EDCA01IZ37",
@@ -11341,12 +11542,36 @@
     "uv": 9749680.16
    },
    {
+    "c": "ENMI21",
+    "t": "DEB",
+    "emp": "Energética Miranda",
+    "k": "ENERGETICA MIRANDA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 59848.72
+   },
+   {
+    "c": "ETEN21",
+    "t": "DEB",
+    "emp": "Energisa Transmissão",
+    "k": "ENERGISA TRANSMISSAO DE ENERGIA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 814453.44
+   },
+   {
     "c": "FEPS11",
     "t": "DEB",
     "emp": "Faro Energy Holding IV",
     "k": "FARO ENERGY PROJ SOL HOL IV",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 449247.66
+   },
+   {
+    "c": "HEII03IX38",
+    "t": "CRI",
+    "emp": "Travessia Securitizadora",
+    "k": "TRAVESSIA SECURITIZADORA",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 2034446.02
    },
    {
     "c": "HFTE14",
@@ -11386,7 +11611,7 @@
     "emp": "Light SESA",
     "k": "LIGHT SERVICOS DE ELETRICIDADE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 213869.87
+    "uv": 160134.69
    },
    {
     "c": "LIGHD2",
@@ -11458,7 +11683,7 @@
     "emp": "Petrobras",
     "k": "PETROLEO BRASILEIRO PETROBRAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1907364.75
+    "uv": 13765.74
    },
    {
     "c": "NC0022009F2",
@@ -11466,7 +11691,7 @@
     "emp": "Petrobras",
     "k": "PETROLEO BRASILEIRO PETROBRAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 2295584.32
+    "uv": 1799308.57
    },
    {
     "c": "NC002301D8F",
@@ -11498,7 +11723,7 @@
     "emp": "Plascar",
     "k": "PLASCAR INDUSTRIA DE COMPONENTES PLASTICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1156.14
+    "uv": 14892.72
    },
    {
     "c": "NC002400ZCB",
@@ -11602,7 +11827,7 @@
     "emp": "Porto Primavera Transmissora",
     "k": "PORTO PRIMAVERA TRANSMISSORA DE ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6958653.96
+    "uv": 8696006.5
    },
    {
     "c": "RIOS11",
@@ -11661,176 +11886,102 @@
     "uv": 1931163.25
    }
   ],
-  "abaixo50_sem_evento": [
-   {
-    "c": "21K0001812",
-    "t": "CRI",
-    "emp": "Hapvida",
-    "k": "HAPVIDA PARTICIPACOES E INVESTIMENTOS",
-    "msg": "49.1% do par sem evento de crédito",
-    "ud": "2026-12-11"
-   },
-   {
-    "c": "CMIN21",
-    "t": "DEB",
-    "emp": "CSN Mineração",
-    "k": "CSN MINERACAO",
-    "msg": "50.0% do par sem evento de crédito",
-    "ud": "2026-12-11"
-   },
-   {
-    "c": "CSNAA4",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "49.6% do par sem evento de crédito",
-    "ud": "2026-10-29"
-   },
-   {
-    "c": "CSNAA5",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "46.1% do par sem evento de crédito",
-    "ud": "2026-11-23"
-   },
-   {
-    "c": "CSNAA6",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "44.9% do par sem evento de crédito",
-    "ud": "2026-11-12"
-   },
-   {
-    "c": "CSNAB4",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "47.0% do par sem evento de crédito",
-    "ud": null
-   },
-   {
-    "c": "CSNAB5",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "46.4% do par sem evento de crédito",
-    "ud": "2026-12-09"
-   },
-   {
-    "c": "DMCA12",
-    "t": "DEB",
-    "emp": "DMCard",
-    "k": "DMCARD PARTICIPACOES",
-    "msg": "1.0% do par sem evento de crédito",
-    "ud": "2026-12-09"
-   },
-   {
-    "c": "DMCA22",
-    "t": "DEB",
-    "emp": "DMCard",
-    "k": "DMCARD PARTICIPACOES",
-    "msg": "1.0% do par sem evento de crédito",
-    "ud": "2026-12-09"
-   },
-   {
-    "c": "KRSA32",
-    "t": "DEB",
-    "emp": "Kora Saúde",
-    "k": "KORA SAUDE PARTICIPACOES",
-    "msg": "47.7% do par sem evento de crédito",
-    "ud": "2026-12-08"
-   },
-   {
-    "c": "PCHSF9",
-    "t": "DEB",
-    "emp": "Travessia Créditos Financeiros",
-    "k": "TRAVESSIA SECURITIZADORA DE CREDITOS FINANCEIROS",
-    "msg": "0.0% do par sem evento de crédito",
-    "ud": "2026-11-24"
-   },
-   {
-    "c": "RBRAI7",
-    "t": "DEB",
-    "emp": "Opea Securitizadora",
-    "k": "OPEA SECURITIZADORA",
-    "msg": "50.0% do par sem evento de crédito",
-    "ud": "2026-12-10"
-   }
-  ],
   "yield_vs_anbima": [
    {
     "c": "22D1289010",
     "t": "CRI",
     "emp": "Cyrela Empreendimentos e Participações",
     "k": "CYRELA BRAZIL REALTY EMPREENDIMENTOS E PARTICIPACOES",
-    "msg": "yield 9.43 × taxa ANBIMA 6.30 com preços iguais (98.4/99.8)",
-    "dif": 3.13
+    "msg": "yield 7.74 × taxa ANBIMA 6.15 com preços iguais (99.2/99.9)",
+    "dif": 1.59
    },
    {
     "c": "BRST11",
     "t": "DEB",
     "emp": "Brisanet",
     "k": "BRISANET SERVICOS DE TELECOMUNICACOES",
-    "msg": "yield 8.00 × taxa ANBIMA 5.44 com preços iguais (98.5/100.2)",
-    "dif": 2.56
+    "msg": "yield 6.95 × taxa ANBIMA 5.11 com preços iguais (99.2/100.5)",
+    "dif": 1.84
    },
    {
-    "c": "CPLD15",
-    "t": "DEB",
-    "emp": "Copel Distribuição",
-    "k": "COPEL DISTRIBUICAO",
-    "msg": "yield 4.99 × taxa ANBIMA 2.99 com preços iguais (99.2/101.1)",
-    "dif": 2.0
-   },
-   {
-    "c": "CRA021000RX",
+    "c": "CRA022000RU",
     "t": "CRA",
-    "emp": "Minerva",
-    "k": "MINERVA",
-    "msg": "yield 16.96 × taxa ANBIMA 15.13 com preços iguais (87.5/89.3)",
-    "dif": 1.83
+    "emp": "Madero",
+    "k": "MADERO INDUSTRIA E COMERCIO",
+    "msg": "yield 0.33 × taxa ANBIMA 3.09 com preços iguais (100.5/100.1)",
+    "dif": -2.76
+   },
+   {
+    "c": "CRA022002Y1",
+    "t": "CRA",
+    "emp": "Norsa Refrigerantes",
+    "k": "NORSA REFRIGERANTES",
+    "msg": "yield 7.06 × taxa ANBIMA 5.56 com preços iguais (99.7/100.0)",
+    "dif": 1.5
    },
    {
     "c": "CRA02200795",
     "t": "CRA",
     "emp": "Araguaia",
     "k": "ARAGUAIA",
-    "msg": "yield 11.66 × taxa ANBIMA 8.52 com preços iguais (98.2/99.8)",
-    "dif": 3.14
+    "msg": "yield 12.00 × taxa ANBIMA 8.33 com preços iguais (98.1/99.9)",
+    "dif": 3.67
    },
    {
-    "c": "ENSEA1",
-    "t": "DEB",
-    "emp": "Energisa Sergipe",
-    "k": "ENERGISA SERGIPE DISTRIBUIDORA DE ENERGIA",
-    "msg": "yield 6.43 × taxa ANBIMA 4.77 com preços iguais (99.6/100.5)",
-    "dif": 1.66
+    "c": "CRA022008C2",
+    "t": "CRA",
+    "emp": "Vicunha Têxtil",
+    "k": "VICUNHA TEXTIL",
+    "msg": "yield 8.93 × taxa ANBIMA 5.59 com preços iguais (96.0/97.9)",
+    "dif": 3.34
    },
    {
-    "c": "ETEN21",
-    "t": "DEB",
-    "emp": "Energisa Transmissão",
-    "k": "ENERGISA TRANSMISSAO DE ENERGIA",
-    "msg": "yield 6.43 × taxa ANBIMA 4.52 com preços iguais (98.8/100.6)",
+    "c": "CRA0220099D",
+    "t": "CRA",
+    "emp": "Central Cresol Baser",
+    "k": "CENTRAL CRESOL BASER",
+    "msg": "yield -0.70 × taxa ANBIMA 1.06 com preços iguais (103.5/101.8)",
+    "dif": -1.76
+   },
+   {
+    "c": "CRA0240005N",
+    "t": "CRA",
+    "emp": "Cereal Representação Agropecuária",
+    "k": "CEREAL COMERCIO EXPORTACAO E REPRESENTACAO AGROPECUARIA",
+    "msg": "yield 3.89 × taxa ANBIMA 1.84 com preços iguais (98.1/100.0)",
+    "dif": 2.05
+   },
+   {
+    "c": "CRA0240005O",
+    "t": "CRA",
+    "emp": "Cereal Representação Agropecuária",
+    "k": "CEREAL COMERCIO EXPORTACAO E REPRESENTACAO AGROPECUARIA",
+    "msg": "yield 11.15 × taxa ANBIMA 9.24 com preços iguais (96.7/98.4)",
     "dif": 1.91
    },
    {
-    "c": "FGEN13",
+    "c": "EXTZ11",
     "t": "DEB",
-    "emp": "Ferreira Gomes Energia",
-    "k": "FERREIRA GOMES ENERGIA",
-    "msg": "yield 6.54 × taxa ANBIMA 3.37 com preços iguais (99.9/101.5)",
-    "dif": 3.17
+    "emp": "Chesf",
+    "k": "HIDRO ELETRICA DO SAO FRANCISCO CHESF",
+    "msg": "yield 8.63 × taxa ANBIMA 7.07 com preços iguais (98.1/99.9)",
+    "dif": 1.56
    },
    {
     "c": "LGEN11",
     "t": "DEB",
     "emp": "Lagoa 1 Energia Renovável",
     "k": "LAGOA 1 ENERGIA RENOVAVEL",
-    "msg": "yield 5.45 × taxa ANBIMA 3.92 com preços iguais (103.1/103.1)",
-    "dif": 1.53
+    "msg": "yield 5.45 × taxa ANBIMA 3.63 com preços iguais (103.1/103.4)",
+    "dif": 1.82
+   },
+   {
+    "c": "QUAL16",
+    "t": "DEB",
+    "emp": "Qualicorp",
+    "k": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS",
+    "msg": "yield 4.15 × taxa ANBIMA 8.56 com preços iguais (99.0/97.2)",
+    "dif": -4.41
    }
   ],
   "preco_extremo": [
@@ -11839,7 +11990,7 @@
     "t": "DEB",
     "emp": "Aeris",
     "k": "AERIS INDUSTRIA E COMERCIO DE EQUIPAMENTOS PARA GERACAO DE ENERGIA",
-    "msg": "14.1% do par",
+    "msg": "13.1% do par",
     "ud": null,
     "uv": null
    },
@@ -11893,9 +12044,9 @@
     "t": "DEB",
     "emp": "Elfa Medicamentos",
     "k": "ELFA MEDICAMENTOS",
-    "msg": "10.0% do par",
-    "ud": "2026-11-16",
-    "uv": 129449.27
+    "msg": "9.6% do par",
+    "ud": "2026-12-17",
+    "uv": 250393.61
    },
    {
     "c": "PCHSF9",
@@ -11931,7 +12082,7 @@
     "t": "DEB",
     "emp": "Aeris",
     "k": "AERIS INDUSTRIA E COMERCIO DE EQUIPAMENTOS PARA GERACAO DE ENERGIA",
-    "msg": "14.1% do par sem yield (DI + 3%)"
+    "msg": "13.1% do par sem yield (DI + 3%)"
    }
   ],
   "garantia_conflito": [
@@ -11964,6 +12115,34 @@
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
+    "c": "RAIZ13",
+    "t": "DEB",
+    "emp": "Raízen",
+    "k": "RAIZEN",
+    "msg": "SND diz 'Real', leitura achou ['fiança']"
+   },
+   {
+    "c": "RAIZ23",
+    "t": "DEB",
+    "emp": "Raízen",
+    "k": "RAIZEN",
+    "msg": "SND diz 'Real', leitura achou ['fiança']"
+   },
+   {
+    "c": "RESA17",
+    "t": "DEB",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
+    "msg": "SND diz 'Real', leitura achou ['fiança']"
+   },
+   {
+    "c": "RESA27",
+    "t": "DEB",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
+    "msg": "SND diz 'Real', leitura achou ['fiança']"
+   },
+   {
     "c": "TBCR18",
     "t": "DEB",
     "emp": "Transbrasiliana",
@@ -11971,16 +12150,172 @@
     "msg": "SND diz 'Real', leitura achou ['fiança', 'outra']"
    }
   ],
+  "negocio_defasado": [
+   {
+    "c": "BRKMB8",
+    "t": "DEB",
+    "emp": "Braskem",
+    "k": "BRASKEM",
+    "msg": "último negócio 2026-11-30 a 46.9% × ANBIMA hoje 56.5%",
+    "dif": -9.6
+   },
+   {
+    "c": "CYAR11",
+    "t": "DEB",
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "último negócio 2026-12-01 a 64.4% × ANBIMA hoje 57.6%",
+    "dif": 6.8
+   }
+  ],
   "preco_vs_anbima": [
    {
-    "c": "CRA023000MC",
+    "c": "CMIN12",
+    "t": "DEB",
+    "emp": "CSN Mineração",
+    "k": "CSN MINERACAO",
+    "msg": "negócio 56.3% × ANBIMA 71.1% do par",
+    "ud": "2026-12-17",
+    "uv": 632775.12,
+    "dif": -14.7
+   },
+   {
+    "c": "CRA022000XF",
     "t": "CRA",
-    "emp": "Vamos",
-    "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
-    "msg": "negócio 78.0% × ANBIMA 88.0% do par",
+    "emp": "MBRF",
+    "k": "MARFRIG GLOBAL FOODS",
+    "msg": "negócio 71.4% × ANBIMA 81.8% do par",
+    "ud": "2026-12-17",
+    "uv": 388271.94,
+    "dif": -10.5
+   },
+   {
+    "c": "CSNAA1",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "negócio 81.5% × ANBIMA 62.4% do par",
     "ud": "2026-12-11",
-    "uv": 745897.03,
-    "dif": -10.0
+    "uv": 3780101.0,
+    "dif": 19.1
+   },
+   {
+    "c": "ORIG21",
+    "t": "DEB",
+    "emp": "Origem Energia",
+    "k": "ORIGEM ENERGIA",
+    "msg": "negócio 72.6% × ANBIMA 85.9% do par",
+    "ud": "2026-12-17",
+    "uv": 710376.26,
+    "dif": -13.3
+   },
+   {
+    "c": "RISP14",
+    "t": "DEB",
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "negócio 47.5% × ANBIMA 64.1% do par",
+    "ud": "2026-12-17",
+    "uv": 578731.23,
+    "dif": -16.5
+   }
+  ],
+  "abaixo50_sem_evento": [
+   {
+    "c": "CMIN21",
+    "t": "DEB",
+    "emp": "CSN Mineração",
+    "k": "CSN MINERACAO",
+    "msg": "46.3% do par sem evento de crédito",
+    "ud": "2026-12-17"
+   },
+   {
+    "c": "CSNAA5",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "46.1% do par sem evento de crédito",
+    "ud": "2026-11-23"
+   },
+   {
+    "c": "CSNAA6",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "44.9% do par sem evento de crédito",
+    "ud": "2026-11-12"
+   },
+   {
+    "c": "CSNAB4",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "44.3% do par sem evento de crédito",
+    "ud": "2026-12-17"
+   },
+   {
+    "c": "CSNAB5",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "46.4% do par sem evento de crédito",
+    "ud": "2026-12-09"
+   },
+   {
+    "c": "DMCA12",
+    "t": "DEB",
+    "emp": "DMCard",
+    "k": "DMCARD PARTICIPACOES",
+    "msg": "1.0% do par sem evento de crédito",
+    "ud": "2026-12-09"
+   },
+   {
+    "c": "DMCA22",
+    "t": "DEB",
+    "emp": "DMCard",
+    "k": "DMCARD PARTICIPACOES",
+    "msg": "1.0% do par sem evento de crédito",
+    "ud": "2026-12-09"
+   },
+   {
+    "c": "KRSA32",
+    "t": "DEB",
+    "emp": "Kora Saúde",
+    "k": "KORA SAUDE PARTICIPACOES",
+    "msg": "47.7% do par sem evento de crédito",
+    "ud": "2026-12-08"
+   },
+   {
+    "c": "PCHSF9",
+    "t": "DEB",
+    "emp": "Travessia Créditos Financeiros",
+    "k": "TRAVESSIA SECURITIZADORA DE CREDITOS FINANCEIROS",
+    "msg": "0.0% do par sem evento de crédito",
+    "ud": "2026-11-24"
+   },
+   {
+    "c": "RBRAI7",
+    "t": "DEB",
+    "emp": "Opea Securitizadora",
+    "k": "OPEA SECURITIZADORA",
+    "msg": "50.0% do par sem evento de crédito",
+    "ud": "2026-12-10"
+   },
+   {
+    "c": "RISP14",
+    "t": "DEB",
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "47.5% do par sem evento de crédito",
+    "ud": "2026-12-17"
+   },
+   {
+    "c": "RISP22",
+    "t": "DEB",
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "48.1% do par sem evento de crédito",
+    "ud": "2026-12-17"
    }
   ],
   "fora_da_curva_emissor": [
@@ -11989,15 +12324,15 @@
     "t": "CRI",
     "emp": "Hapvida",
     "k": "HAPVIDA PARTICIPACOES E INVESTIMENTOS",
-    "msg": "yield 29.22 × mediana do emissor 13.45 (DI+, 8 títulos)",
-    "dif": 15.77
+    "msg": "yield 22.02 × mediana do emissor 13.45 (DI+, 8 títulos)",
+    "dif": 8.57
    },
    {
     "c": "AEGPB3",
     "t": "DEB",
     "emp": "Aegea",
     "k": "AEGEA SANEAMENTO E PARTICIPACOES",
-    "msg": "yield 6.66 × mediana do emissor 2.65 (DI+, 16 títulos)",
+    "msg": "yield 6.66 × mediana do emissor 2.64 (DI+, 16 títulos)",
     "dif": 4.02
    },
    {
@@ -12005,47 +12340,31 @@
     "t": "DEB",
     "emp": "Vero",
     "k": "VERO",
-    "msg": "yield 27.36 × mediana do emissor 16.58 (IPCA+, 8 títulos)",
-    "dif": 10.78
+    "msg": "yield 29.41 × mediana do emissor 16.91 (IPCA+, 8 títulos)",
+    "dif": 12.5
    },
    {
-    "c": "VERO12",
-    "t": "DEB",
-    "emp": "Vero",
-    "k": "VERO",
-    "msg": "yield 26.83 × mediana do emissor 16.58 (IPCA+, 8 títulos)",
-    "dif": 10.25
-   },
-   {
-    "c": "RSAN34",
+    "c": "RISP12",
     "t": "DEB",
     "emp": "Aegea",
     "k": "AEGEA SANEAMENTO E PARTICIPACOES",
-    "msg": "yield 4.78 × mediana do emissor 14.50 (IPCA+, 18 títulos)",
-    "dif": -9.71
+    "msg": "yield 25.56 × mediana do emissor 14.47 (IPCA+, 18 títulos)",
+    "dif": 11.09
    },
    {
-    "c": "CRA023000MC",
-    "t": "CRA",
-    "emp": "Vamos",
-    "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
-    "msg": "yield 9.76 × mediana do emissor 4.53 (DI+, 9 títulos)",
-    "dif": 5.23
-   },
-   {
-    "c": "CSNAB4",
+    "c": "RISP14",
     "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "yield 50.58 × mediana do emissor 23.95 (IPCA+, 7 títulos)",
-    "dif": 26.63
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "yield 29.88 × mediana do emissor 14.47 (IPCA+, 18 títulos)",
+    "dif": 15.41
    },
    {
     "c": "JHSF1A",
     "t": "DEB",
     "emp": "JHSF",
     "k": "JHSF PARTICIPACOES",
-    "msg": "yield 18.58 × mediana do emissor 1.35 (DI+, 4 títulos)",
+    "msg": "yield 18.58 × mediana do emissor 1.36 (DI+, 4 títulos)",
     "dif": 17.22
    },
    {
@@ -12053,16 +12372,24 @@
     "t": "DEB",
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
-    "msg": "yield 22.27 × mediana do emissor 2.55 (DI+, 12 títulos)",
-    "dif": 19.71
+    "msg": "yield 22.27 × mediana do emissor 2.54 (DI+, 12 títulos)",
+    "dif": 19.73
+   },
+   {
+    "c": "RBRAO3",
+    "t": "DEB",
+    "emp": "Opea Securitizadora",
+    "k": "OPEA SECURITIZADORA",
+    "msg": "yield -1.59 × mediana do emissor 2.54 (DI+, 12 títulos)",
+    "dif": -4.13
    },
    {
     "c": "RBRAW3",
     "t": "DEB",
     "emp": "Opea Securitizadora",
     "k": "OPEA SECURITIZADORA",
-    "msg": "yield 7.95 × mediana do emissor 2.55 (DI+, 12 títulos)",
-    "dif": 5.4
+    "msg": "yield 7.95 × mediana do emissor 2.54 (DI+, 12 títulos)",
+    "dif": 5.41
    },
    {
     "c": "TSSAA9",
@@ -12077,38 +12404,38 @@
     "t": "DEB",
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
-    "msg": "yield -2.27 × mediana do emissor 2.54 (DI+, 21 títulos)",
-    "dif": -4.81
+    "msg": "yield -2.27 × mediana do emissor 2.80 (DI+, 23 títulos)",
+    "dif": -5.07
    },
    {
     "c": "ZXEI11",
     "t": "DEB",
     "emp": "ZX Renováveis",
     "k": "ZX RENOVAVEIS",
-    "msg": "yield 9.23 × mediana do emissor -0.35 (IPCA+, 3 títulos)",
-    "dif": 9.58
+    "msg": "yield 9.14 × mediana do emissor -0.39 (IPCA+, 3 títulos)",
+    "dif": 9.53
    }
   ],
   "na_securitizadora": [
    {
     "k": "RIZA SECURITIZADORA",
-    "n": 184
+    "n": 202
    },
    {
     "k": "OPEA SECURITIZADORA",
-    "n": 90
+    "n": 92
    },
    {
     "k": "CANAL DE SECURITIZACAO",
-    "n": 82
+    "n": 88
    },
    {
     "k": "PROVINCIA DE SECURITIZACAO",
-    "n": 69
+    "n": 66
    },
    {
     "k": "BARI SECURITIZADORA",
-    "n": 50
+    "n": 51
    },
    {
     "k": "LEVERAGE SECURITIZADORA",
@@ -12116,11 +12443,11 @@
    },
    {
     "k": "TRAVESSIA SECURITIZADORA",
-    "n": 19
+    "n": 20
    },
    {
     "k": "VERT SECURITIZADORA",
-    "n": 18
+    "n": 19
    },
    {
     "k": "ECO SECURITIZADORA DE DIREITOS CREDITORIOS DO AGRONEGOCIO",
@@ -12136,11 +12463,11 @@
    },
    {
     "k": "B SEC DE SECURITIZACAO",
-    "n": 6
+    "n": 8
    },
    {
-    "k": "EXES SECURITIZADORA",
-    "n": 4
+    "k": "TRUE SECURITIZADORA",
+    "n": 6
    },
    {
     "k": "ARTESANAL SECURITIZADORA DE CREDITOS",
@@ -12151,7 +12478,7 @@
     "n": 3
    },
    {
-    "k": "TRUE SECURITIZADORA",
+    "k": "EXES SECURITIZADORA",
     "n": 3
    },
    {
@@ -12188,9 +12515,9 @@
    }
   ],
   "sem_nome_curto": [
-   "ARAGUAIA SANEAMENTO",
-   "BRASIL HIDRO PARTICIPACOES",
-   "PASSAWA PARTICIPACOES"
+   "INDT INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
+   "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
+   "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE"
   ]
  }
 }
