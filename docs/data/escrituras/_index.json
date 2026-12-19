@@ -160,7 +160,6 @@
   },
   "36475062000105_1": {
    "codigos": [
-    "EMMP21",
     "EMMP41"
    ],
    "status": "sem_documentos_cvm"
@@ -1293,6 +1292,56 @@
   "41811375000119_3": {
    "codigos": [
     "CASC13"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "08806925000136_1": {
+   "codigos": [
+    "FVII11"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "23778492000146_1": {
+   "codigos": [
+    "SSRU11"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "49213747011828_10": {
+   "codigos": [
+    "RESAA0"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "49213747011828_4": {
+   "codigos": [
+    "RESA14"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "49213747011828_5": {
+   "codigos": [
+    "RESA15"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "49213747011828_7": {
+   "codigos": [
+    "RESA17",
+    "RESA27"
+   ],
+   "status": "sem_documentos_cvm"
+  },
+  "57626348000106_1": {
+   "codigos": [
+    "KCD241",
+    "KCD251",
+    "KCD261",
+    "KCD271",
+    "KCD281",
+    "KCD291",
+    "KCD301",
+    "KCD311"
    ],
    "status": "sem_documentos_cvm"
   }
