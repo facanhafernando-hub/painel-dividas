@@ -5,21 +5,21 @@
   "yield_vs_anbima": 11,
   "abaixo50_sem_evento": 10,
   "preco_extremo": 9,
-  "garantia_conflito": 9,
+  "garantia_conflito": 10,
   "preco_vs_anbima": 3,
   "yield_faltando": 1,
   "fora_da_curva_emissor": 20,
   "na_securitizadora": 24,
-  "sem_nome_curto": 14
+  "sem_nome_curto": 2
  },
  "cobertura": {
-  "itens": 5352,
+  "itens": 5353,
   "com_negocio_30d": 3462,
   "com_pct_par": 2015,
   "com_yield": 1949,
   "garantia_lida": 165,
   "com_evento": {
-   "re": 43,
+   "re": 44,
    "rp": 34,
    "rj": 25,
    "va": 3,
@@ -535,7 +535,7 @@
    {
     "c": "21D0543780",
     "t": "CRI",
-    "emp": "CAIXA DE ASSISTENCIA DOS FUNCIONARIOS DO BANCO DO BRASIL",
+    "emp": "Cassi",
     "k": "CAIXA DE ASSISTENCIA DOS FUNCIONARIOS DO BANCO DO BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 29360.46
@@ -967,7 +967,7 @@
    {
     "c": "22E1284967",
     "t": "CRI",
-    "emp": "INDT - INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
+    "emp": "INDT",
     "k": "INDT INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 6544091.1
@@ -1919,7 +1919,7 @@
    {
     "c": "23E1930252",
     "t": "CRI",
-    "emp": "CAIXA DE ASSISTENCIA DOS FUNCIONARIOS DO BANCO DO BRASIL",
+    "emp": "Cassi",
     "k": "CAIXA DE ASSISTENCIA DOS FUNCIONARIOS DO BANCO DO BRASIL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 21519268.79
@@ -1991,7 +1991,7 @@
    {
     "c": "23F1568486",
     "t": "CRI",
-    "emp": "INCORPORADORA DOM MEDICAL CENTER SPE LTDA",
+    "emp": "Dom Medical Center",
     "k": "INCORPORADORA DOM MEDICAL CENTER SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 19229.12
@@ -2151,7 +2151,7 @@
    {
     "c": "23G1987362",
     "t": "CRI",
-    "emp": "ALUMBRA EMPREENDIMENTOS IMOBILIARIOS LTDA",
+    "emp": "Alumbra",
     "k": "ALUMBRA EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9037.33
@@ -2735,7 +2735,7 @@
    {
     "c": "23L2343460",
     "t": "CRI",
-    "emp": "BB TECNOLOGIA E SERVICOS S.A",
+    "emp": "BB Tecnologia e Serviços",
     "k": "BB TECNOLOGIA E SERVICOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 83630839.26
@@ -3191,7 +3191,7 @@
    {
     "c": "24D3681252",
     "t": "CRI",
-    "emp": "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE LTDA",
+    "emp": "Várzea Grande Empreendimentos",
     "k": "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 25276.72
@@ -3823,7 +3823,7 @@
    {
     "c": "24H0022053",
     "t": "CRI",
-    "emp": "PLANO E PLANO",
+    "emp": "Plano&Plano",
     "k": "PLANO E PLANO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 773095.02
@@ -5759,7 +5759,7 @@
    {
     "c": "25G2996839",
     "t": "CRI",
-    "emp": "COLMEIA RESIDENCIAL DO BOSQUE EMPREENDIMENTOS IMOBILIARIOS LTDA-SPE",
+    "emp": "Colmeia Residencial do Bosque",
     "k": "COLMEIA RESIDENCIAL DO BOSQUE EMPREENDIMENTOS IMOBILIARIOS SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 14831681.65
@@ -7063,7 +7063,7 @@
    {
     "c": "25L3581217",
     "t": "CRI",
-    "emp": "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
+    "emp": "Instant Renda Urbana FII",
     "k": "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9692000.0
@@ -10159,7 +10159,7 @@
    {
     "c": "CRA02400AHY",
     "t": "CRA",
-    "emp": "REFRESCOS BANDEIRANTES INDÚSTRIA E COMÉRCIO LTDA.",
+    "emp": "Refrescos Bandeirantes",
     "k": "REFRESCOS BANDEIRANTES INDUSTRIA E COMERCIO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 67782.05
@@ -10183,7 +10183,7 @@
    {
     "c": "CRA02400ANK",
     "t": "CRA",
-    "emp": "SLC AGRICOLA III",
+    "emp": "SLC Agrícola III",
     "k": "SLC AGRICOLA III",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 136538.09
@@ -11959,7 +11959,7 @@
    {
     "c": "NC002600OUZ",
     "t": "NC",
-    "emp": "BLUEWAY TRADING IMP E EXP S.A.",
+    "emp": "Blueway Trading",
     "k": "BLUEWAY TRADING IMP E EXP",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 354805.78
@@ -11967,7 +11967,7 @@
    {
     "c": "NC002600OV0",
     "t": "NC",
-    "emp": "BLUEWAY TRADING IMP E EXP S.A.",
+    "emp": "Blueway Trading",
     "k": "BLUEWAY TRADING IMP E EXP",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 712575.94
@@ -11975,7 +11975,7 @@
    {
     "c": "NC002600OV1",
     "t": "NC",
-    "emp": "RAIZEN CENTRO-SUL PAULISTA S.A.",
+    "emp": "Raízen Centro-Sul Paulista",
     "k": "RAIZEN CENTRO SUL PAULISTA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 825365.41
@@ -11983,7 +11983,7 @@
    {
     "c": "NC002600OV2",
     "t": "NC",
-    "emp": "RAIZEN CENTRO-SUL PAULISTA S.A.",
+    "emp": "Raízen Centro-Sul Paulista",
     "k": "RAIZEN CENTRO SUL PAULISTA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 773957.31
@@ -11991,7 +11991,7 @@
    {
     "c": "NC002600OV3",
     "t": "NC",
-    "emp": "RAIZEN CENTRO-SUL PAULISTA S.A.",
+    "emp": "Raízen Centro-Sul Paulista",
     "k": "RAIZEN CENTRO SUL PAULISTA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9943754.0
@@ -11999,7 +11999,7 @@
    {
     "c": "NC002600OV4",
     "t": "NC",
-    "emp": "RAIZEN CENTRO-SUL PAULISTA S.A.",
+    "emp": "Raízen Centro-Sul Paulista",
     "k": "RAIZEN CENTRO SUL PAULISTA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 3023423.31
@@ -12384,6 +12384,13 @@
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
+    "c": "RESA15",
+    "t": "DEB",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
+    "msg": "SND diz 'Real', leitura achou ['fiança']"
+   },
+   {
     "c": "RESA17",
     "t": "DEB",
     "emp": "Raízen Energia",
@@ -12707,20 +12714,8 @@
    }
   ],
   "sem_nome_curto": [
-   "ALUMBRA EMPREENDIMENTOS IMOBILIARIOS",
-   "BB TECNOLOGIA E SERVICOS",
-   "BLUEWAY TRADING IMP E EXP",
-   "CAIXA DE ASSISTENCIA DOS FUNCIONARIOS DO BANCO DO BRASIL",
-   "COLMEIA RESIDENCIAL DO BOSQUE EMPREENDIMENTOS IMOBILIARIOS SPE",
-   "INCORPORADORA DOM MEDICAL CENTER SPE",
-   "INDT INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO",
-   "INSTANT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIARIO",
-   "OAD INCORPORACOES",
-   "PLANO E PLANO",
-   "RAIZEN CENTRO SUL PAULISTA",
-   "REFRESCOS BANDEIRANTES INDUSTRIA E COMERCIO",
-   "SLC AGRICOLA III",
-   "VARZEA GRANDE EMPREENDIMENTOS IMOBILIARIOS SPE"
+   "GUAPORE SUL TRANSMISSORA DE ENERGIA",
+   "ILUMINA CONDER SPE"
   ]
  }
 }
