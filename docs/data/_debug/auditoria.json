@@ -8,12 +8,12 @@
   "yield_faltando": 3,
   "garantia_conflito": 10,
   "preco_vs_anbima": 4,
-  "fora_da_curva_emissor": 18,
+  "fora_da_curva_emissor": 17,
   "na_securitizadora": 25,
-  "sem_nome_curto": 3
+  "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5366,
+  "itens": 5372,
   "com_negocio_30d": 3557,
   "com_pct_par": 2096,
   "com_yield": 2029,
@@ -2775,7 +2775,7 @@
    {
     "c": "23L1357477",
     "t": "CRI",
-    "emp": "HUGARIAS EMPREENDIMENTOS IMOBILIARIOS LTDA",
+    "emp": "Hugarias",
     "k": "HUGARIAS EMPREENDIMENTOS IMOBILIARIOS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 76355.45
@@ -12648,14 +12648,6 @@
   ],
   "fora_da_curva_emissor": [
    {
-    "c": "23J1127308",
-    "t": "CRI",
-    "emp": "Movida",
-    "k": "MOVIDA PARTICIPACOES",
-    "msg": "yield 6.30 × mediana do emissor 2.21 (DI+, 7 títulos)",
-    "dif": 4.09
-   },
-   {
     "c": "AEGPB3",
     "t": "DEB",
     "emp": "Aegea",
@@ -12894,10 +12886,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "GUAPORE SUL TRANSMISSORA DE ENERGIA",
-   "HUGARIAS EMPREENDIMENTOS IMOBILIARIOS",
-   "ILUMINA CONDER SPE"
-  ]
+  "sem_nome_curto": []
  }
 }
