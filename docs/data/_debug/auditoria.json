@@ -8,12 +8,12 @@
   "garantia_conflito": 10,
   "preco_vs_anbima": 4,
   "yield_faltando": 2,
-  "fora_da_curva_emissor": 26,
+  "fora_da_curva_emissor": 27,
   "na_securitizadora": 25,
   "sem_nome_curto": 3
  },
  "cobertura": {
-  "itens": 5374,
+  "itens": 5376,
   "com_negocio_30d": 3624,
   "com_pct_par": 2171,
   "com_yield": 2106,
@@ -9479,16 +9479,16 @@
    {
     "c": "CRA02300JR5",
     "t": "CRA",
-    "emp": "Raízen Energia",
-    "k": "RAIZEN ENERGIA",
+    "emp": "Raízen",
+    "k": "RAIZEN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 95280.0
    },
    {
     "c": "CRA02300JR6",
     "t": "CRA",
-    "emp": "Raízen Energia",
-    "k": "RAIZEN ENERGIA",
+    "emp": "Raízen",
+    "k": "RAIZEN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1247442.04
    },
@@ -12458,22 +12458,22 @@
    {
     "c": "RESA15",
     "t": "DEB",
-    "emp": "Raízen Energia",
-    "k": "RAIZEN ENERGIA",
+    "emp": "Raízen",
+    "k": "RAIZEN",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
     "c": "RESA17",
     "t": "DEB",
-    "emp": "Raízen Energia",
-    "k": "RAIZEN ENERGIA",
+    "emp": "Raízen",
+    "k": "RAIZEN",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
     "c": "RESA27",
     "t": "DEB",
-    "emp": "Raízen Energia",
-    "k": "RAIZEN ENERGIA",
+    "emp": "Raízen",
+    "k": "RAIZEN",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
@@ -12702,6 +12702,14 @@
     "k": "RAIZEN",
     "msg": "yield 25.35 × mediana do emissor 15.45 (DI+, 3 títulos)",
     "dif": 9.9
+   },
+   {
+    "c": "RAIZ23",
+    "t": "DEB",
+    "emp": "Raízen",
+    "k": "RAIZEN",
+    "msg": "yield 5.50 × mediana do emissor 15.58 (IPCA+, 6 títulos)",
+    "dif": -10.08
    },
    {
     "c": "RBRAI7",
