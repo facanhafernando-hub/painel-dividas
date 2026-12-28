@@ -1,22 +1,23 @@
 {
- "data": "2026-12-24",
+ "data": "2026-12-28",
  "resumo": {
-  "negocio_sem_par": 1518,
-  "abaixo50_sem_evento": 10,
+  "negocio_sem_par": 1507,
   "yield_vs_anbima": 9,
+  "abaixo50_sem_evento": 9,
   "preco_extremo": 9,
   "garantia_conflito": 10,
   "preco_vs_anbima": 4,
-  "yield_faltando": 2,
-  "fora_da_curva_emissor": 27,
+  "yield_faltando": 3,
+  "negocio_defasado": 1,
+  "fora_da_curva_emissor": 26,
   "na_securitizadora": 25,
   "sem_nome_curto": 0
  },
  "cobertura": {
-  "itens": 5376,
-  "com_negocio_30d": 3624,
-  "com_pct_par": 2171,
-  "com_yield": 2106,
+  "itens": 5360,
+  "com_negocio_30d": 3606,
+  "com_pct_par": 2167,
+  "com_yield": 2101,
   "garantia_lida": 165,
   "com_evento": {
    "re": 45,
@@ -693,14 +694,6 @@
     "uv": 1500424.37
    },
    {
-    "c": "21H1029266",
-    "t": "CRI",
-    "emp": "Opea Securitizadora",
-    "k": "OPEA SECURITIZADORA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 3578739.75
-   },
-   {
     "c": "21I0183215",
     "t": "CRI",
     "emp": "Golden Laghetto",
@@ -1045,6 +1038,14 @@
     "uv": 1761680.18
    },
    {
+    "c": "22F0009409",
+    "t": "CRI",
+    "emp": "GJA Indústrias",
+    "k": "GJA INDUSTRIAS",
+    "msg": "tem negócio mas não tem PU par (sem % do par)",
+    "uv": 311069.04
+   },
+   {
     "c": "22F0009410",
     "t": "CRI",
     "emp": "Riza Securitizadora",
@@ -1077,14 +1078,6 @@
     "uv": 2123.18
    },
    {
-    "c": "22F0685593",
-    "t": "CRI",
-    "emp": "Riza Securitizadora",
-    "k": "RIZA SECURITIZADORA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 16161.48
-   },
-   {
     "c": "22F1035289",
     "t": "CRI",
     "emp": "PDC II FII",
@@ -1107,14 +1100,6 @@
     "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 163973.3
-   },
-   {
-    "c": "22G0282285",
-    "t": "CRI",
-    "emp": "Alph Tower FII",
-    "k": "ALPH TOWER FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1047363.95
    },
    {
     "c": "22G0282290",
@@ -2093,14 +2078,6 @@
     "uv": 27969.64
    },
    {
-    "c": "23F1799558",
-    "t": "CRI",
-    "emp": "Perplan",
-    "k": "PERPLAN EMPREENDIMENTOS E URBANIZACAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 118188.25
-   },
-   {
     "c": "23F2356518",
     "t": "CRI",
     "emp": "Hedge Brasil Shopping FII",
@@ -2467,14 +2444,6 @@
     "k": "CANAL DE SECURITIZACAO",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 46303.75
-   },
-   {
-    "c": "23J1042731",
-    "t": "CRI",
-    "emp": "Laticínios São João",
-    "k": "LATICINIOS SAO JOAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 5519.85
    },
    {
     "c": "23J1127328",
@@ -6277,14 +6246,6 @@
     "uv": 29254802.47
    },
    {
-    "c": "25I4856904",
-    "t": "CRI",
-    "emp": "SPE Incorporação Vila Rosa",
-    "k": "SPE INCORPORACAO VILA ROSA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 10286107.78
-   },
-   {
     "c": "25I4858675",
     "t": "CRI",
     "emp": "Travessia Securitizadora",
@@ -8805,14 +8766,6 @@
     "uv": 65354.36
    },
    {
-    "c": "CRA021002YF",
-    "t": "CRA",
-    "emp": "J. Macêdo",
-    "k": "J MACEDO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 679.88
-   },
-   {
     "c": "CRA021003F5",
     "t": "CRA",
     "emp": "JF Citrus",
@@ -9125,28 +9078,12 @@
     "uv": 8843.9
    },
    {
-    "c": "CRA022008T1",
-    "t": "CRA",
-    "emp": "Indústria Têxtil Apucarana",
-    "k": "INDUSTRIA TEXTIL APUCARANA",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 1974766.17
-   },
-   {
     "c": "CRA022008YA",
     "t": "CRA",
     "emp": "Coopernorte",
     "k": "COOPERATIVA AGROINDUSTRIAL PARAGOMINENSE COOPERNORTE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 9303.27
-   },
-   {
-    "c": "CRA0220093U",
-    "t": "CRA",
-    "emp": "Cotrimaio",
-    "k": "COOPERATIVA AGRICOLA MISTA GENERAL OSORIO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 6124.51
    },
    {
     "c": "CRA0220093X",
@@ -9283,14 +9220,6 @@
     "k": "INTEGRADA COOPERATIVA AGROINDUSTRIAL",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 6963.8
-   },
-   {
-    "c": "CRA023002XL",
-    "t": "CRA",
-    "emp": "Laticínios São João",
-    "k": "LATICINIOS SAO JOAO",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 4614.56
    },
    {
     "c": "CRA023003UY",
@@ -9479,16 +9408,16 @@
    {
     "c": "CRA02300JR5",
     "t": "CRA",
-    "emp": "Raízen",
-    "k": "RAIZEN",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 95280.0
    },
    {
     "c": "CRA02300JR6",
     "t": "CRA",
-    "emp": "Raízen",
-    "k": "RAIZEN",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 1247442.04
    },
@@ -9523,14 +9452,6 @@
     "k": "HOHL MAQUINAS AGRICOLAS",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 48362772.03
-   },
-   {
-    "c": "CRA02300MJ8",
-    "t": "CRA",
-    "emp": "Banco ABC Brasil",
-    "k": "BANCO ABC BRASIL",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 30597.98
    },
    {
     "c": "CRA02300MJA",
@@ -9635,14 +9556,6 @@
     "k": "RIZA SECURITIZADORA",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 6095.42
-   },
-   {
-    "c": "CRA02300RGX",
-    "t": "CRA",
-    "emp": "Fazendão",
-    "k": "FAZENDAO INDUSTRIA E COMERCIO DE PRODUTOS AGROPECUARIOS",
-    "msg": "tem negócio mas não tem PU par (sem % do par)",
-    "uv": 24300.73
    },
    {
     "c": "CRA02300RS1",
@@ -12173,6 +12086,80 @@
     "uv": 1931163.25
    }
   ],
+  "yield_vs_anbima": [
+   {
+    "c": "22C1235206",
+    "t": "CRI",
+    "emp": "Havan",
+    "k": "HAVAN",
+    "msg": "yield 2.17 × taxa ANBIMA 0.57 com preços iguais (99.8/100.3)",
+    "dif": 1.6
+   },
+   {
+    "c": "AEGPB7",
+    "t": "DEB",
+    "emp": "Aegea",
+    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
+    "msg": "yield 5.75 × taxa ANBIMA 4.00 com preços iguais (97.3/98.9)",
+    "dif": 1.75
+   },
+   {
+    "c": "CRA021002YA",
+    "t": "CRA",
+    "emp": "Caramuru",
+    "k": "CARAMURU ALIMENTOS",
+    "msg": "yield 9.40 × taxa ANBIMA 7.49 com preços iguais (97.6/98.9)",
+    "dif": 1.91
+   },
+   {
+    "c": "ENJG21",
+    "t": "DEB",
+    "emp": "Energética Jaguara",
+    "k": "ENERGETICA JAGUARA",
+    "msg": "yield 7.44 × taxa ANBIMA 4.84 com preços iguais (99.6/100.7)",
+    "dif": 2.6
+   },
+   {
+    "c": "LGEN11",
+    "t": "DEB",
+    "emp": "Lagoa 1 Energia Renovável",
+    "k": "LAGOA 1 ENERGIA RENOVAVEL",
+    "msg": "yield 5.20 × taxa ANBIMA 3.34 com preços iguais (103.5/103.5)",
+    "dif": 1.86
+   },
+   {
+    "c": "MVLV19",
+    "t": "DEB",
+    "emp": "Movida",
+    "k": "MOVIDA PARTICIPACOES",
+    "msg": "yield 4.16 × taxa ANBIMA 2.17 com preços iguais (99.7/100.2)",
+    "dif": 1.99
+   },
+   {
+    "c": "QUAL16",
+    "t": "DEB",
+    "emp": "Qualicorp",
+    "k": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS",
+    "msg": "yield 2.73 × taxa ANBIMA 7.16 com preços iguais (99.6/97.9)",
+    "dif": -4.43
+   },
+   {
+    "c": "UTPS12",
+    "t": "DEB",
+    "emp": "Pampa Sul",
+    "k": "USINA TERMELETRICA PAMPA SUL",
+    "msg": "yield 7.41 × taxa ANBIMA 5.61 com preços iguais (97.4/99.0)",
+    "dif": 1.8
+   },
+   {
+    "c": "VPLT12",
+    "t": "DEB",
+    "emp": "Viapaulista",
+    "k": "VIAPAULISTA",
+    "msg": "yield 6.81 × taxa ANBIMA 5.03 com preços iguais (98.7/99.5)",
+    "dif": 1.78
+   }
+  ],
   "abaixo50_sem_evento": [
    {
     "c": "22K0934889",
@@ -12189,14 +12176,6 @@
     "k": "SIDERURGICA NACIONAL",
     "msg": "46.5% do par sem evento de crédito",
     "ud": "2026-12-14"
-   },
-   {
-    "c": "CSNAA6",
-    "t": "DEB",
-    "emp": "CSN",
-    "k": "SIDERURGICA NACIONAL",
-    "msg": "44.9% do par sem evento de crédito",
-    "ud": "2026-11-12"
    },
    {
     "c": "CSNAB4",
@@ -12253,80 +12232,6 @@
     "k": "OPEA SECURITIZADORA",
     "msg": "50.0% do par sem evento de crédito",
     "ud": "2026-12-10"
-   }
-  ],
-  "yield_vs_anbima": [
-   {
-    "c": "AEGPB7",
-    "t": "DEB",
-    "emp": "Aegea",
-    "k": "AEGEA SANEAMENTO E PARTICIPACOES",
-    "msg": "yield 5.75 × taxa ANBIMA 3.97 com preços iguais (97.3/98.9)",
-    "dif": 1.78
-   },
-   {
-    "c": "CRA021002YA",
-    "t": "CRA",
-    "emp": "Caramuru",
-    "k": "CARAMURU ALIMENTOS",
-    "msg": "yield 9.40 × taxa ANBIMA 7.27 com preços iguais (97.6/99.0)",
-    "dif": 2.13
-   },
-   {
-    "c": "CRA023000GP",
-    "t": "CRA",
-    "emp": "Vamos",
-    "k": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS",
-    "msg": "yield 4.73 × taxa ANBIMA 2.87 com preços iguais (96.5/98.2)",
-    "dif": 1.86
-   },
-   {
-    "c": "ENJG21",
-    "t": "DEB",
-    "emp": "Energética Jaguara",
-    "k": "ENERGETICA JAGUARA",
-    "msg": "yield 7.44 × taxa ANBIMA 4.70 com preços iguais (99.6/100.8)",
-    "dif": 2.74
-   },
-   {
-    "c": "LGEN11",
-    "t": "DEB",
-    "emp": "Lagoa 1 Energia Renovável",
-    "k": "LAGOA 1 ENERGIA RENOVAVEL",
-    "msg": "yield 5.20 × taxa ANBIMA 3.49 com preços iguais (103.5/103.4)",
-    "dif": 1.71
-   },
-   {
-    "c": "MVLV19",
-    "t": "DEB",
-    "emp": "Movida",
-    "k": "MOVIDA PARTICIPACOES",
-    "msg": "yield 4.16 × taxa ANBIMA 2.17 com preços iguais (99.7/100.2)",
-    "dif": 1.99
-   },
-   {
-    "c": "QUAL16",
-    "t": "DEB",
-    "emp": "Qualicorp",
-    "k": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS",
-    "msg": "yield 2.73 × taxa ANBIMA 7.15 com preços iguais (99.6/97.9)",
-    "dif": -4.42
-   },
-   {
-    "c": "UTPS12",
-    "t": "DEB",
-    "emp": "Pampa Sul",
-    "k": "USINA TERMELETRICA PAMPA SUL",
-    "msg": "yield 7.41 × taxa ANBIMA 5.51 com preços iguais (97.4/99.1)",
-    "dif": 1.9
-   },
-   {
-    "c": "VPLT12",
-    "t": "DEB",
-    "emp": "Viapaulista",
-    "k": "VIAPAULISTA",
-    "msg": "yield 6.81 × taxa ANBIMA 4.84 com preços iguais (98.7/99.6)",
-    "dif": 1.97
    }
   ],
   "preco_extremo": [
@@ -12458,22 +12363,22 @@
    {
     "c": "RESA15",
     "t": "DEB",
-    "emp": "Raízen",
-    "k": "RAIZEN",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
     "c": "RESA17",
     "t": "DEB",
-    "emp": "Raízen",
-    "k": "RAIZEN",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
     "c": "RESA27",
     "t": "DEB",
-    "emp": "Raízen",
-    "k": "RAIZEN",
+    "emp": "Raízen Energia",
+    "k": "RAIZEN ENERGIA",
     "msg": "SND diz 'Real', leitura achou ['fiança']"
    },
    {
@@ -12490,27 +12395,27 @@
     "t": "CRA",
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
-    "msg": "negócio 82.8% × ANBIMA 69.9% do par",
+    "msg": "negócio 82.8% × ANBIMA 67.7% do par",
     "ud": "2026-12-23",
     "uv": 453676.9,
-    "dif": 13.0
+    "dif": 15.2
    },
    {
     "c": "CRA0250020E",
     "t": "CRA",
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
-    "msg": "negócio 74.4% × ANBIMA 55.0% do par",
+    "msg": "negócio 74.4% × ANBIMA 55.2% do par",
     "ud": "2026-12-23",
     "uv": 1965917.6,
-    "dif": 19.4
+    "dif": 19.2
    },
    {
     "c": "CRA026002BE",
     "t": "CRA",
     "emp": "MBRF",
     "k": "MARFRIG GLOBAL FOODS",
-    "msg": "negócio 95.2% × ANBIMA 84.3% do par",
+    "msg": "negócio 95.2% × ANBIMA 84.2% do par",
     "ud": "2026-12-23",
     "uv": 1132481.04,
     "dif": 10.9
@@ -12520,10 +12425,10 @@
     "t": "DEB",
     "emp": "CSN",
     "k": "SIDERURGICA NACIONAL",
-    "msg": "negócio 81.5% × ANBIMA 61.9% do par",
+    "msg": "negócio 81.5% × ANBIMA 60.7% do par",
     "ud": "2026-12-11",
     "uv": 3780101.0,
-    "dif": 19.6
+    "dif": 20.8
    }
   ],
   "yield_faltando": [
@@ -12540,6 +12445,23 @@
     "emp": "CPFL Paulista",
     "k": "PAULISTA DE FORCA E LUZ",
     "msg": "100.0% do par sem yield (DI + 0,3%)"
+   },
+   {
+    "c": "VBBR24",
+    "t": "DEB",
+    "emp": "Vibra Energia",
+    "k": "VIBRA ENERGIA",
+    "msg": "101.5% do par sem yield (DI + 1,75%)"
+   }
+  ],
+  "negocio_defasado": [
+   {
+    "c": "CSNAA1",
+    "t": "DEB",
+    "emp": "CSN",
+    "k": "SIDERURGICA NACIONAL",
+    "msg": "último negócio 2026-12-11 a 81.5% × ANBIMA hoje 60.7%",
+    "dif": 20.8
    }
   ],
   "fora_da_curva_emissor": [
@@ -12692,8 +12614,8 @@
     "t": "DEB",
     "emp": "Qualicorp",
     "k": "QUALICORP CONSULTORIA E CORRETORA DE SEGUROS",
-    "msg": "yield 2.73 × mediana do emissor 7.24 (DI+, 3 títulos)",
-    "dif": -4.51
+    "msg": "yield 2.73 × mediana do emissor 7.76 (DI+, 3 títulos)",
+    "dif": -5.03
    },
    {
     "c": "RAIZ14",
@@ -12702,14 +12624,6 @@
     "k": "RAIZEN",
     "msg": "yield 25.35 × mediana do emissor 15.45 (DI+, 3 títulos)",
     "dif": 9.9
-   },
-   {
-    "c": "RAIZ23",
-    "t": "DEB",
-    "emp": "Raízen",
-    "k": "RAIZEN",
-    "msg": "yield 5.50 × mediana do emissor 15.58 (IPCA+, 6 títulos)",
-    "dif": -10.08
    },
    {
     "c": "RBRAI7",
@@ -12763,11 +12677,11 @@
   "na_securitizadora": [
    {
     "k": "RIZA SECURITIZADORA",
-    "n": 208
+    "n": 207
    },
    {
     "k": "OPEA SECURITIZADORA",
-    "n": 95
+    "n": 94
    },
    {
     "k": "CANAL DE SECURITIZACAO",
