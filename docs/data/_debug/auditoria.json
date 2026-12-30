@@ -10,7 +10,7 @@
   "abaixo50_sem_evento": 10,
   "fora_da_curva_emissor": 25,
   "na_securitizadora": 25,
-  "sem_nome_curto": 5
+  "sem_nome_curto": 0
  },
  "cobertura": {
   "itens": 5392,
@@ -19,7 +19,7 @@
   "com_yield": 2085,
   "garantia_lida": 164,
   "com_evento": {
-   "re": 44,
+   "re": 50,
    "rp": 35,
    "rj": 25,
    "va": 3,
@@ -5039,7 +5039,7 @@
    {
     "c": "25A1807919",
     "t": "CRI",
-    "emp": "DOUGLAS CDT CONSTRUCAO E INCORPORACAO HORTUS PARK SPE LTDA",
+    "emp": "Douglas CDT Hortus Park",
     "k": "DOUGLAS CDT CONSTRUCAO E INCORPORACAO HORTUS PARK SPE",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 4989205.44
@@ -6215,7 +6215,7 @@
    {
     "c": "25I0014209",
     "t": "CRI",
-    "emp": "Multiplan",
+    "emp": "Multiplan (cadastro sem razão social)",
     "k": "MULTIPLAN",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 443934.73
@@ -12295,7 +12295,7 @@
    {
     "c": "NC0026005K7",
     "t": "NC",
-    "emp": "LAGO DA PEDRA PARTICIPACOES S/A",
+    "emp": "Lago da Pedra",
     "k": "LAGO DA PEDRA PARTICIPACOES",
     "msg": "tem negócio mas não tem PU par (sem % do par)",
     "uv": 13239677.14
@@ -13042,8 +13042,8 @@
     "t": "DEB",
     "emp": "Vert Companhia Securitizadora",
     "k": "VERT SECURITIZADORA",
-    "msg": "yield -2.61 × mediana do emissor 2.45 (DI+, 27 títulos)",
-    "dif": -5.06
+    "msg": "yield -2.61 × mediana do emissor 2.46 (DI+, 27 títulos)",
+    "dif": -5.07
    },
    {
     "c": "ZXEI11",
@@ -13156,12 +13156,6 @@
     "n": 1
    }
   ],
-  "sem_nome_curto": [
-   "DOUGLAS CDT CONSTRUCAO E INCORPORACAO HORTUS PARK SPE",
-   "GRAUNA TRANSMISSORA DE ENERGIA",
-   "HSL",
-   "IGUATEMI IV",
-   "LAGO DA PEDRA PARTICIPACOES"
-  ]
+  "sem_nome_curto": []
  }
 }
